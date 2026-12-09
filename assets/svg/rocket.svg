@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="火箭插画：升空中的火箭与轨迹">
+  <rect width="800" height="600" fill="#0f2440"/>
+  <g fill="#fdfaf3" opacity=".7">
+    <circle cx="100" cy="110" r="2.4"/><circle cx="210" cy="70" r="1.8"/><circle cx="320" cy="140" r="2"/>
+    <circle cx="640" cy="90" r="2.2"/><circle cx="720" cy="240" r="1.6"/><circle cx="160" cy="420" r="2"/>
+    <path d="M680 380l2.6 7.4 7.4 2.6-7.4 2.6-2.6 7.4-2.6-7.4-7.4-2.6 7.4-2.6z"/>
+  </g>
+  <circle cx="120" cy="480" r="70" fill="#2a8fd8" opacity=".65"/>
+  <path d="M60 450c30-26 70-26 100 0" fill="none" stroke="#8fd0f5" stroke-width="8" opacity=".6"/>
+  <path d="M120 520c90-60 200-80 320-50" fill="none" stroke="#f5b429" stroke-width="3" stroke-dasharray="8 12" opacity=".7"/>
+  <g transform="translate(470 270) rotate(18)">
+    <path d="M0 210c-26-40-36-76-36-112h72c0 36-10 72-36 112z" fill="#f5b429"/>
+    <path d="M0 176c-14-24-20-46-20-66h40c0 20-6 42-20 66z" fill="#ea6a4b"/>
+    <path d="M-46 40h92v56c0 14-10 24-24 24h-44c-14 0-24-10-24-24z" fill="#fdfaf3" stroke="#fdfaf3" stroke-width="3"/>
+    <path d="M-46-40c0-64 18-104 46-132 28 28 46 68 46 132v80h-92z" fill="#fdfaf3"/>
+    <circle cx="0" cy="-26" r="24" fill="#2a8fd8" stroke="#123a63" stroke-width="6"/>
+    <path d="M-46-26-92 26v38l46-26zM46-26 92 26v38L46 38z" fill="#ea6a4b"/>
+    <path d="M-18 140v26M0 146v36M18 140v26" stroke="#f5b429" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <path d="M100 560c180-30 340-10 600-40" fill="none" stroke="#2a6f96" stroke-width="2" opacity=".4"/>
+</svg>

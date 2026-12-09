@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="台风结构剖面示意图：台风眼、眼墙、螺旋雨带与海面水汽上升">
+  <rect width="800" height="440" fill="#e8f2f9"/>
+  <defs>
+    <marker id="ty-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#2a8fd8"/></marker>
+    <marker id="ty-o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#b5741f"/></marker>
+  </defs>
+
+  <!-- 云体 -->
+  <g fill="#ffffff" stroke="#c8d8e5" stroke-width="2" stroke-linejoin="round">
+    <path d="M30 300V222c0-22 14-40 36-46 2-34 28-56 58-54 12-32 48-46 74-28 26-22 64-10 72 22 26 8 46 30 52 60 14 14 34 24 34 48V300z"/>
+    <path d="M770 300V222c0-22-14-40-36-46-2-34-28-56-58-54-12-32-48-46-74-28-26-22-64-10-72 22-26 8-46 30-52 60-14 14-34 24-34 48V300z"/>
+  </g>
+
+  <!-- 上升与下沉气流 -->
+  <path d="M348 292C342 258 344 224 354 196" stroke="#2a8fd8" stroke-width="2.6" fill="none" marker-end="url(#ty-b)"/>
+  <path d="M120 292C110 258 116 224 128 196" stroke="#2a8fd8" stroke-width="2.6" fill="none" marker-end="url(#ty-b)"/>
+  <path d="M452 292C458 258 456 224 446 196" stroke="#2a8fd8" stroke-width="2.6" fill="none" marker-end="url(#ty-b)"/>
+  <path d="M680 292C690 258 684 224 672 196" stroke="#2a8fd8" stroke-width="2.6" fill="none" marker-end="url(#ty-b)"/>
+  <path d="M400 196V292" stroke="#b5741f" stroke-width="2.8" fill="none" marker-end="url(#ty-o)"/>
+  <path d="M356 190C330 164 298 148 264 140" stroke="#2a8fd8" stroke-width="2.4" fill="none" marker-end="url(#ty-b)"/>
+  <path d="M444 190C470 164 502 148 536 140" stroke="#2a8fd8" stroke-width="2.4" fill="none" marker-end="url(#ty-b)"/>
+
+  <!-- 降雨 -->
+  <g stroke="#5b93b8" stroke-width="1.6" stroke-dasharray="2 7" stroke-linecap="round" opacity=".8">
+    <path d="M120 306v34M150 308v34M180 306v34M210 310v32M240 306v34"/>
+    <path d="M530 306v34M560 310v32M590 306v34M620 308v34M650 306v34M680 310v32"/>
+  </g>
+
+  <!-- 海面 -->
+  <rect y="380" width="800" height="60" fill="#2c6b94"/>
+  <g stroke="#5d99bd" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M20 390c14-7 28 7 42 0s28 7 42 0 28 7 42 0"/>
+    <path d="M560 392c14-7 28 7 42 0s28 7 42 0 28 7 42 0"/>
+  </g>
+
+  <!-- 标注 -->
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="400" y="124" text-anchor="middle" font-size="11.5" fill="#2a8fd8">高空辐散</text>
+    <text x="400" y="158" text-anchor="middle" font-size="13" fill="#123a63">台风眼</text>
+    <text x="400" y="176" text-anchor="middle" font-size="9.5" fill="#8b98a8">风弱 · 少云</text>
+  </g>
+  <g stroke="#8b98a8" stroke-width="1.3" stroke-dasharray="4 4" fill="none">
+    <path d="M76 326 106 304"/>
+    <path d="M334 326 352 304"/>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#123a63">
+    <text x="24" y="332">螺旋雨带</text>
+    <text x="330" y="332" text-anchor="end">眼墙（风雨最强）</text>
+  </g>
+  <text x="400" y="426" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#cfe4f0">温暖的海洋不断提供水汽，水汽在眼墙上升凝结，释放的热量又让上升更猛</text>
+</svg>

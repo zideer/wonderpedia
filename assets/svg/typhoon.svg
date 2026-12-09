@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="台风插画：从上方看的热带气旋螺旋云系">
+  <rect width="800" height="600" fill="#0c2c4a"/>
+  <g fill="#fdfaf3" opacity=".5">
+    <circle cx="80" cy="80" r="2"/><circle cx="720" cy="100" r="2.4"/><circle cx="690" cy="500" r="2"/>
+    <circle cx="110" cy="520" r="1.8"/><circle cx="400" cy="60" r="1.6"/>
+  </g>
+  <g transform="translate(400 310)">
+    <g fill="none" stroke="#7cd6e8" stroke-width="3" opacity=".55">
+      <circle r="214"/><circle r="176"/><circle r="138"/><circle r="100"/>
+    </g>
+    <g fill="none" stroke="#eaf5fd" stroke-width="26" stroke-linecap="round" opacity=".9">
+      <path d="M-40-40c40-90 118-128 186-108" />
+      <path d="M40-40c90 30 120 110 96 176"/>
+      <path d="M40 40c-40 90-118 128-186 108"/>
+      <path d="M-40 40c-90-30-120-110-96-176"/>
+    </g>
+    <g fill="none" stroke="#8fd0f5" stroke-width="14" stroke-linecap="round" opacity=".6">
+      <path d="M-26-26c26-60 80-90 132-82"/>
+      <path d="M26-26c64 20 90 78 76 128"/>
+      <path d="M26 26c-26 60-80 90-132 82"/>
+      <path d="M-26 26c-64-20-90-78-76-128"/>
+    </g>
+    <circle r="34" fill="#0c2c4a"/>
+    <circle r="34" fill="none" stroke="#f5b429" stroke-width="4"/>
+  </g>
+  <g stroke="#7cd6e8" stroke-width="4" stroke-linecap="round" opacity=".45">
+    <path d="M110 560h60M250 580h40M560 570h70M680 550h50"/>
+  </g>
+</svg>

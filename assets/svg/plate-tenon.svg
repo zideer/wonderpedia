@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="榫卯结构示意图：直角榫、燕尾榫与斗拱的连接方式">
+  <rect width="800" height="440" fill="#fdfaf3"/>
+  <text x="400" y="30" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#8b98a8">榫卯：不用一根钉子，靠形状互相咬合</text>
+  <defs>
+    <marker id="tn-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#a06a3c"/></marker>
+  </defs>
+
+  <!-- 直角榫 -->
+  <text x="135" y="64" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#123a63">直角榫</text>
+  <rect x="45" y="96" width="180" height="52" fill="#d9a06a" stroke="#a06a3c" stroke-width="2"/>
+  <path d="M58 112h150M58 130h150" stroke="#c08a55" stroke-width="1.2" opacity=".7"/>
+  <rect x="105" y="148" width="50" height="32" fill="#e3b07c" stroke="#a06a3c" stroke-width="2"/>
+  <path d="M135 188v32" stroke="#a06a3c" stroke-width="2" marker-end="url(#tn-a)" fill="none"/>
+  <rect x="45" y="236" width="180" height="78" fill="#d9a06a" stroke="#a06a3c" stroke-width="2"/>
+  <path d="M58 258h130M58 278h150M58 298h120" stroke="#c08a55" stroke-width="1.2" opacity=".7"/>
+  <rect x="105" y="236" width="50" height="28" fill="#8a6544"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#5a3a20">
+    <text x="164" y="168">榫头（凸）</text>
+    <text x="164" y="256">卯眼（凹）</text>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#8b98a8" text-anchor="middle">
+    <text x="135" y="344">榫头插进卯眼</text>
+    <text x="135" y="362">靠摩擦与胶固定</text>
+  </g>
+
+  <!-- 燕尾榫 -->
+  <text x="385" y="64" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#123a63">燕尾榫</text>
+  <rect x="295" y="96" width="180" height="52" fill="#d9a06a" stroke="#a06a3c" stroke-width="2"/>
+  <path d="M308 112h150M308 130h150" stroke="#c08a55" stroke-width="1.2" opacity=".7"/>
+  <path d="M340 148h50l8 34h-66z" fill="#e3b07c" stroke="#a06a3c" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M365 190v30" stroke="#a06a3c" stroke-width="2" marker-end="url(#tn-a)" fill="none"/>
+  <rect x="295" y="236" width="180" height="78" fill="#d9a06a" stroke="#a06a3c" stroke-width="2"/>
+  <path d="M308 264h130M308 286h150" stroke="#c08a55" stroke-width="1.2" opacity=".7"/>
+  <path d="M340 236h50l8 34h-66z" fill="#8a6544"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#8b98a8" text-anchor="middle">
+    <text x="385" y="344">上窄下宽，越拉越紧</text>
+    <text x="385" y="362">常见于抽屉、木箱</text>
+  </g>
+
+  <!-- 斗拱 -->
+  <text x="650" y="64" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#123a63">斗拱</text>
+  <rect x="540" y="96" width="220" height="26" fill="#c98a52" stroke="#a06a3c" stroke-width="2"/>
+  <g fill="#e3b07c" stroke="#a06a3c" stroke-width="1.8">
+    <rect x="562" y="122" width="34" height="24"/><rect x="633" y="122" width="34" height="24"/><rect x="704" y="122" width="34" height="24"/>
+  </g>
+  <rect x="540" y="146" width="220" height="20" fill="#d9a06a" stroke="#a06a3c" stroke-width="2"/>
+  <rect x="610" y="166" width="80" height="28" fill="#e3b07c" stroke="#a06a3c" stroke-width="2"/>
+  <rect x="630" y="194" width="40" height="112" fill="#c98a52" stroke="#a06a3c" stroke-width="2"/>
+  <path d="M644 210v80M658 210v80" stroke="#b0743f" stroke-width="1.2" opacity=".7"/>
+  <rect x="610" y="306" width="80" height="14" fill="#b0743f" stroke="#a06a3c" stroke-width="2"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#8b98a8" text-anchor="middle">
+    <text x="650" y="344">层层叠加，把屋顶重量</text>
+    <text x="650" y="362">分散传递到柱子上</text>
+  </g>
+
+  <text x="400" y="412" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#8b98a8">木头会热胀冷缩，留一点活动余地，反而让房子更结实、更抗震</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="自然与生命图标：叶片">
+  <path d="M50 13C30 13 15 24 15 40c0 6 4 11 10 11 16 0 25-17 25-38z" fill="#d9f0e3"/>
+  <path d="M50 13C30 13 15 24 15 40c0 6 4 11 10 11 16 0 25-17 25-38z" fill="none" stroke="#2f8f62" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M18 50C26 36 36 26 48 16" fill="none" stroke="#2f8f62" stroke-width="3" stroke-linecap="round"/>
+  <path d="M31 37l-1-11M31 37l11 2" fill="none" stroke="#5fae7c" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

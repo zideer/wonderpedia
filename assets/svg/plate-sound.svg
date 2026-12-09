@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="声音波形与泛音示意图：基频与泛音叠加形成不同音色">
+  <rect width="800" height="440" fill="#fdfaf3"/>
+  <g stroke="#e2dccd" stroke-width="1"><path d="M0 110h800M0 220h800M0 330h800M200 0v440M400 0v440M600 0v440"/></g>
+
+  <!-- 左：基频 -->
+  <path d="M60 130h310" stroke="#e2dccd" stroke-width="1.4"/>
+  <path d="M60 130C80 86 100 86 120 130S160 174 180 130 220 86 240 130 280 174 300 130 340 86 360 130" fill="none" stroke="#2a8fd8" stroke-width="3.2" stroke-linecap="round"/>
+  <text x="210" y="66" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#123a63">基频：一种简单的振动</text>
+  <text x="210" y="196" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#8b98a8">听起来是单薄的一个音</text>
+
+  <!-- 右：基频 + 泛音 -->
+  <path d="M440 130h312" stroke="#e2dccd" stroke-width="1.4"/>
+  <path d="M440 130C452 96 464 96 476 130S500 164 512 130C520 108 528 104 536 118S552 146 560 130C568 106 576 102 584 120S600 152 608 130C616 100 624 96 632 126S648 160 656 130C664 104 672 100 680 122S696 154 704 130C712 104 720 100 728 122S742 148 748 130" fill="none" stroke="#ea6a4b" stroke-width="3.2" stroke-linecap="round"/>
+  <text x="592" y="66" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#123a63">基频 + 泛音：复杂的振动</text>
+  <text x="592" y="196" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#8b98a8">听起来更饱满，这就是音色</text>
+
+  <!-- 频谱 -->
+  <text x="60" y="248" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#8b98a8">把声音拆开看：同一个音高，不同乐器泛音的强弱不同</text>
+  <path d="M80 390H760" stroke="#b9a179" stroke-width="1.8"/>
+  <g>
+    <rect x="120" y="272" width="46" height="118" fill="#ea6a4b"/>
+    <rect x="200" y="314" width="46" height="76" fill="#2a8fd8" opacity=".85"/>
+    <rect x="280" y="338" width="46" height="52" fill="#2a8fd8" opacity=".85"/>
+    <rect x="360" y="354" width="46" height="36" fill="#2a8fd8" opacity=".85"/>
+    <rect x="440" y="364" width="46" height="26" fill="#2a8fd8" opacity=".85"/>
+    <rect x="520" y="372" width="46" height="18" fill="#2a8fd8" opacity=".85"/>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#5a6b80" text-anchor="middle">
+    <text x="143" y="408">基频</text>
+    <text x="223" y="408">2 倍频</text>
+    <text x="303" y="408">3 倍频</text>
+    <text x="383" y="408">4 倍频</text>
+    <text x="463" y="408">5 倍频</text>
+    <text x="543" y="408">6 倍频</text>
+  </g>
+  <text x="760" y="366" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#8b98a8">频率越高 →</text>
+
+  <text x="400" y="432" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#8b98a8">泛音的强弱组合决定了音色，所以小提琴和长笛演奏同一个音，也能听出区别</text>
+</svg>

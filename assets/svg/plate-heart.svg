@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="心脏四腔结构与肺循环、体循环示意图">
+  <rect width="800" height="440" fill="#fdfaf3"/>
+  <g stroke="#e2dccd" stroke-width="1"><path d="M0 110h800M0 220h800M0 330h800M400 0v440"/></g>
+  <defs>
+    <marker id="hp-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#2a6fd6"/></marker>
+    <marker id="hp-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#ea6a4b"/></marker>
+  </defs>
+
+  <!-- 左：心脏四腔 -->
+  <path d="M190 126C148 100 100 120 100 170c0 32 16 52 24 80 10 34 34 62 66 80 32-18 56-46 66-80 8-28 24-48 24-80 0-50-48-70-90-44z" fill="#fdece7" stroke="#e8a99a" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M112 200C112 246 128 282 186 312L186 202Z" fill="#dceaf8" stroke="#2a6fd6" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M268 200C268 246 252 282 194 312L194 202Z" fill="#fce3da" stroke="#ea6a4b" stroke-width="2.2" stroke-linejoin="round"/>
+  <ellipse cx="146" cy="170" rx="36" ry="28" fill="#cfe4f7" stroke="#2a6fd6" stroke-width="2.2"/>
+  <ellipse cx="234" cy="170" rx="36" ry="28" fill="#fbded6" stroke="#ea6a4b" stroke-width="2.2"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" fill="#123a63" text-anchor="middle">
+    <text x="146" y="175">右心房</text>
+    <text x="234" y="175">左心房</text>
+    <text x="146" y="258">右心室</text>
+    <text x="234" y="258">左心室</text>
+  </g>
+  <!-- 进出心脏的大血管 -->
+  <path d="M146 52V138" stroke="#2a6fd6" stroke-width="4.5" marker-end="url(#hp-b)" fill="none"/>
+  <path d="M234 52V138" stroke="#ea6a4b" stroke-width="4.5" marker-end="url(#hp-r)" fill="none"/>
+  <path d="M112 236H78V58" stroke="#2a6fd6" stroke-width="4.5" marker-end="url(#hp-b)" fill="none"/>
+  <path d="M268 236H302V58" stroke="#ea6a4b" stroke-width="4.5" marker-end="url(#hp-r)" fill="none"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#5a6b80">
+    <text x="146" y="42" text-anchor="middle">上、下腔静脉</text>
+    <text x="74" y="120" text-anchor="end">肺动脉</text>
+    <text x="246" y="120">肺静脉</text>
+    <text x="308" y="120">主动脉</text>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#6a7d95">
+    <rect x="104" y="392" width="14" height="14" rx="3" fill="#dceaf8" stroke="#2a6fd6"/>
+    <text x="126" y="404">含氧较少的血</text>
+    <rect x="215" y="392" width="14" height="14" rx="3" fill="#fce3da" stroke="#ea6a4b"/>
+    <text x="237" y="404">含氧丰富的血</text>
+  </g>
+
+  <!-- 中：说明 -->
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#8b98a8" text-anchor="middle">
+    <text x="445" y="200">一次完整的血液循环</text>
+    <text x="445" y="220">大约需要 1 分钟</text>
+  </g>
+
+  <!-- 右：双循环 -->
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="560" y="60" width="150" height="62" rx="12" fill="#e6f2fb" stroke="#2a8fd8" stroke-width="2.5"/>
+    <text x="635" y="100" font-size="16" fill="#123a63" text-anchor="middle">肺</text>
+    <rect x="560" y="330" width="150" height="62" rx="12" fill="#eef4e6" stroke="#2f8f62" stroke-width="2.5"/>
+    <text x="635" y="368" font-size="14" fill="#123a63" text-anchor="middle">全身各处</text>
+    <rect x="600" y="200" width="35" height="58" fill="#dceaf8"/>
+    <rect x="635" y="200" width="35" height="58" fill="#fce3da"/>
+    <rect x="600" y="200" width="70" height="58" rx="6" fill="none" stroke="#123a63" stroke-width="2"/>
+    <text x="617" y="234" font-size="11" fill="#2a6fd6" text-anchor="middle">右心</text>
+    <text x="653" y="234" font-size="11" fill="#ea6a4b" text-anchor="middle">左心</text>
+    <text x="635" y="40" font-size="12" fill="#6a7d95" text-anchor="middle">肺循环（小循环）</text>
+    <text x="635" y="420" font-size="12" fill="#6a7d95" text-anchor="middle">体循环（大循环）</text>
+  </g>
+  <path d="M617 196V126" stroke="#2a6fd6" stroke-width="4" marker-end="url(#hp-b)" fill="none"/>
+  <path d="M653 126V196" stroke="#ea6a4b" stroke-width="4" marker-end="url(#hp-r)" fill="none"/>
+  <path d="M653 262V326" stroke="#ea6a4b" stroke-width="4" marker-end="url(#hp-r)" fill="none"/>
+  <path d="M617 330V266" stroke="#2a6fd6" stroke-width="4" marker-end="url(#hp-b)" fill="none"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#5a6b80">
+    <text x="608" y="168" text-anchor="end">肺动脉</text>
+    <text x="662" y="168">肺静脉</text>
+    <text x="662" y="298">主动脉</text>
+    <text x="608" y="298" text-anchor="end">腔静脉</text>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="心脏插画：心脏与心电图波形">
+  <rect width="800" height="600" fill="#fdeee9"/>
+  <circle cx="400" cy="290" r="220" fill="#fbdcd3"/>
+  <g transform="translate(400 300)">
+    <path d="M0-150c40-40 110-30 140 20 30 50 10 110-40 160L0 130l-100-100c-50-50-70-110-40-160 30-50 100-60 140-20z" fill="#ea6a4b" stroke="#123a63" stroke-width="7"/>
+    <path d="M-60-140c-20-50 0-90 34-104 10 44 6 84-14 112M60-140c20-50 0-90-34-104-10 44-6 84 14 112" fill="none" stroke="#123a63" stroke-width="8" stroke-linecap="round"/>
+    <path d="M0-30v80M-46 10h92" stroke="#fdfaf3" stroke-width="8" stroke-linecap="round" opacity=".55"/>
+    <path d="M-150 40h70l24-52 34 96 30-70 22 26h70" fill="none" stroke="#fdfaf3" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="#ea6a4b" opacity=".5">
+    <circle cx="120" cy="150" r="12"/><circle cx="700" cy="180" r="9"/><circle cx="660" cy="470" r="13"/><circle cx="150" cy="460" r="10"/>
+  </g>
+  <g stroke="#123a63" stroke-width="3" opacity=".25">
+    <path d="M60 520h120M620 520h120"/>
+  </g>
+</svg>

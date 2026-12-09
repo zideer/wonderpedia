@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="深海发光生物插画：鮟鱇鱼与水母">
+  <rect width="800" height="600" fill="#051726"/>
+  <path d="M0 0h800v120c-160 40-320 20-480 40S80 180 0 150z" fill="#0d3550" opacity=".8"/>
+  <g stroke="#1c5a7a" stroke-width="2" opacity=".5">
+    <path d="M120 0l30 140M240 0l20 120M600 0l-30 150M700 0l-20 120"/>
+  </g>
+  <g fill="#7cd6e8" opacity=".25">
+    <circle cx="140" cy="360" r="7"/><circle cx="180" cy="320" r="4"/><circle cx="120" cy="420" r="5"/>
+    <circle cx="660" cy="330" r="6"/><circle cx="700" cy="290" r="4"/><circle cx="640" cy="380" r="3"/>
+  </g>
+  <g transform="translate(360 360)">
+    <path d="M-120 20c30-70 120-90 180-50 40 26 56 60 40 92-16 30-70 40-120 24-50-16-88-40-100-66z" fill="#123a63" stroke="#2a6f96" stroke-width="5"/>
+    <path d="M-120 20c-30-20-50-10-58 20 20 4 36 0 48-8z" fill="#123a63" stroke="#2a6f96" stroke-width="5"/>
+    <path d="M-40 30c20 24 60 40 100 36-20 18-50 24-78 14-16-6-24-28-22-50z" fill="#0b2747"/>
+    <g fill="#f2f7fb"><path d="M-60 20l10 18 8-18zM-36 24l10 18 8-18zM-12 28l10 18 8-18z"/></g>
+    <circle cx="20" cy="-20" r="10" fill="#eaf5fd"/>
+    <circle cx="22" cy="-20" r="4" fill="#051726"/>
+    <path d="M30-40c14-42 30-64 46-64" fill="none" stroke="#2a6f96" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="78" cy="-108" r="26" fill="#7cd6e8" opacity=".18"/>
+    <circle cx="78" cy="-108" r="13" fill="#a9f0ff"/>
+    <circle cx="78" cy="-108" r="6" fill="#f2fdff"/>
+  </g>
+  <g transform="translate(620 420)" opacity=".9">
+    <path d="M0-90c34 0 54 26 54 54S34 40 0 52 54 20 54-10 34-90 0-90z" fill="#6f5bd0" opacity=".55"/>
+    <path d="M0-90c-34 0-54 26-54 54s20 76 54 88-54-24-54-54 20-88 54-88z" fill="#9a86f0" opacity=".35"/>
+    <g stroke="#c9bfff" stroke-width="3" fill="none" opacity=".8">
+      <path d="M-20 50c-6 22-2 38 8 48M0 54c0 24 4 40 12 48M20 50c6 22 4 38-4 48"/>
+    </g>
+  </g>
+  <g fill="#7cd6e8" opacity=".55">
+    <circle cx="230" cy="230" r="4"/><circle cx="270" cy="270" r="2.6"/><circle cx="210" cy="300" r="3"/>
+  </g>
+</svg>

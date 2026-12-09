@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wonderpedia 奇妙知识百科 | 面向 6–12 岁的中文儿童百科</title>
+<meta name="description" content="Wonderpedia 奇妙知识百科是面向中国 6–12 岁孩子的原创中文百科：8 大知识分类、28 篇深度文章、原创 SVG 图解、每日知识与趣味问答，陪孩子把好奇心问到底。">
+<meta name="theme-color" content="#123a63">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wonderpedia 奇妙知识百科">
+<meta property="og:title" content="Wonderpedia 奇妙知识百科 | 世界这么大，一起探索吧">
+<meta property="og:description" content="8 大知识分类、28 篇深度中文百科、原创 SVG 图解与互动问答，为 6–12 岁孩子准备的知识探索网站。">
+<meta property="og:image" content="https://yuxinrun.github.io/wonderpedia/assets/images/og/site-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="zh_CN">
+<link rel="icon" href="assets/svg/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/home.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Wonderpedia 奇妙知识百科 首页">
+      <img class="brand__mark" src="assets/svg/logo-mark.svg" alt="" width="64" height="64">
+      <span class="brand__text"><strong>Wonderpedia</strong><em>奇妙知识百科</em></span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="主导航">
+      <ul>
+        <li><a href="index.html" aria-current="page">首页</a></li>
+        <li><a href="encyclopedia.html">全部百科</a></li>
+        <li><a href="category.html">知识分类</a></li>
+        <li><a href="daily.html">每日知识</a></li>
+        <li><a href="quiz.html">趣味问答</a></li>
+        <li><a href="about.html">关于我们</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-search-open aria-label="搜索百科" title="搜索（按 / 键）">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg>
+      </button>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="打开菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow">原创中文儿童百科 · 6–12 岁</p>
+        <h1 class="hero__title">世界这么大，<br><span class="hl">一起探索吧！</span></h1>
+        <p class="hero__lead">从太阳为什么会发光，到蜂蜜为什么放不坏——我们把宇宙、自然、历史和生活中的“为什么”，写成孩子读得懂、记得住的故事。每一篇都配有原创图解和可以动手的小实验。</p>
+        <form class="hero-search" role="search" action="encyclopedia.html" method="get">
+          <label class="visually-hidden" for="hero-q">搜索百科</label>
+          <input id="hero-q" name="q" type="search" placeholder="搜一搜：月亮、火山、蜂蜜……" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="encyclopedia.html">开始探索</a>
+          <a class="btn btn--ghost" href="daily.html">发现今日知识 →</a>
+        </div>
+        <ul class="hero__stats">
+          <li><strong>28</strong><span>篇原创百科</span></li>
+          <li><strong>8</strong><span>大知识领域</span></li>
+          <li><strong>60+</strong><span>幅原创 SVG</span></li>
+        </ul>
+      </div>
+      <div class="hero__visual">
+        <div class="hero__frame">
+          <img src="assets/svg/hero-wonderpedia.svg" alt="科学探索主题插画：星球、望远镜、火箭、显微镜与正在生长的书本" width="760" height="760" fetchpriority="high">
+        </div>
+        <p class="hero__note"><strong>全部插画均为原创 SVG</strong>没有使用任何网络图片，放大也不会模糊。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 今日探索 -->
+  <section class="section section--tight" aria-labelledby="picks-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">今日探索</p>
+          <h2 class="section-head__title" id="picks-title">今天，从一个好问题开始</h2>
+          <p class="section-head__desc">每天轮换三篇，从不同领域挑一个入口。</p>
+        </div>
+        <a class="section-head__more" href="encyclopedia.html">全部百科 →</a>
+      </div>
+      <div class="picks" id="home-picks"></div>
+    </div>
+  </section>
+
+  <!-- 八大分类 -->
+  <section class="section section--paper" aria-labelledby="cats-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">八大知识分类</p>
+          <h2 class="section-head__title" id="cats-title">顺着好奇心，走进八个世界</h2>
+          <p class="section-head__desc">每个分类都有自己的颜色、图标和阅读路径。</p>
+        </div>
+        <a class="section-head__more" href="category.html">分类总览 →</a>
+      </div>
+      <div class="cats" id="home-cats"></div>
+    </div>
+  </section>
+
+  <!-- 每日一个为什么 -->
+  <section class="section section--tight" aria-labelledby="why-title">
+    <div class="container">
+      <div class="why">
+        <div>
+          <p class="why__label" id="why-title">每日一个为什么</p>
+          <h2 class="why__q" id="home-why-q">为什么天空是蓝色的，而不是紫色的？</h2>
+          <p class="why__meta" id="home-why-meta">今日问题 · 每天更新</p>
+        </div>
+        <div class="why__answer">
+          <details>
+            <summary>看答案</summary>
+            <p id="home-why-a">答案加载中……</p>
+            <a class="btn btn--sun btn--sm" id="home-why-link" href="daily.html">去每日知识 →</a>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选百科 -->
+  <section class="section" aria-labelledby="featured-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">精选百科</p>
+          <h2 class="section-head__title" id="featured-title">值得慢慢读的五篇</h2>
+          <p class="section-head__desc">信息量足够，插图能看懂，读完还能讲给别人听。</p>
+        </div>
+        <a class="section-head__more" href="encyclopedia.html">继续浏览 →</a>
+      </div>
+      <div class="featured" id="home-featured"></div>
+    </div>
+  </section>
+
+  <!-- 趣味冷知识 -->
+  <section class="section section--paper" aria-labelledby="trivia-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">趣味冷知识</p>
+          <h2 class="section-head__title" id="trivia-title">适合饭桌上讲的六件小事</h2>
+          <p class="section-head__desc">每条都短，但背后都有正经的科学解释。</p>
+        </div>
+        <a class="section-head__more" href="daily.html">更多冷知识 →</a>
+      </div>
+      <div class="trivia" id="home-trivia"></div>
+      <div class="trivia-actions">
+        <button class="btn btn--ghost btn--sm" type="button" id="trivia-refresh">换一组</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 科学小实验 -->
+  <section class="section" aria-labelledby="labs-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">科学小实验</p>
+          <h2 class="section-head__title" id="labs-title">用身边的材料，验证一个原理</h2>
+          <p class="section-head__desc">每个实验都写清楚了材料、步骤和安全提醒，请和家长一起做。</p>
+        </div>
+      </div>
+      <div class="labs" id="home-labs"></div>
+    </div>
+  </section>
+
+  <!-- 知识挑战 -->
+  <section class="section section--tight" aria-labelledby="challenge-title">
+    <div class="container">
+      <div class="challenge">
+        <div>
+          <p class="eyebrow">知识挑战</p>
+          <h2 class="challenge__title" id="challenge-title">把读到的知识，变成一场小测验</h2>
+          <p class="challenge__desc">每轮 6 道题，覆盖宇宙、自然、历史、科技等主题。答错不扣分，每道题都有解释，还会带你回到相关的那篇百科。</p>
+          <div class="challenge__cta">
+            <a class="btn btn--primary" href="quiz.html">开始答题</a>
+            <span class="challenge__hint">题库共 32 道 · 每次随机 6 道</span>
+          </div>
+        </div>
+        <div class="quiz-mini" id="home-quiz" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section class="section section--tight" aria-labelledby="about-title">
+    <div class="container about-strip">
+      <div>
+        <h2 class="about-strip__quote" id="about-title">我们相信，<em>一个好的问题</em>，比一个标准答案更能让孩子走远。</h2>
+        <p class="about-strip__text">Wonderpedia 由一群喜欢给孩子讲科学的人编写。每篇文章都要通过同一道检验：能不能讲给三年级学生听懂？所以我们先给现象，再给解释，最后给一个可以自己验证的实验。</p>
+        <p style="margin-top:18px"><a class="btn btn--ghost" href="about.html">了解我们怎么写作 →</a></p>
+      </div>
+      <div class="values">
+        <div class="value">
+          <span class="value__icon">准</span>
+          <div><h3>科学准确</h3><p>重要结论都解释原因；有争议的问题会明确标注不确定性。</p></div>
+        </div>
+        <div class="value">
+          <span class="value__icon">图</span>
+          <div><h3>图解优先</h3><p>每篇至少一幅知识图解，把看不见的结构和过程画出来。</p></div>
+        </div>
+        <div class="value">
+          <span class="value__icon">做</span>
+          <div><h3>可以动手</h3><p>安全的小实验，用家里就能找到的材料验证书本上的结论。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-main">
+    <div class="footer-brand">
+      <a class="brand" href="index.html">
+        <img class="brand__mark" src="assets/svg/logo-mark.svg" alt="" width="64" height="64">
+        <span class="brand__text"><strong>Wonderpedia</strong><em>奇妙知识百科</em></span>
+      </a>
+      <p>一个为 6–12 岁孩子准备的中文百科：用准确的知识、原创的图解和可动手的实验，陪孩子把“为什么”问到底。</p>
+    </div>
+    <nav class="footer-col" aria-label="页脚探索">
+      <h2>探索</h2>
+      <ul>
+        <li><a href="encyclopedia.html">全部百科</a></li>
+        <li><a href="category.html">知识分类</a></li>
+        <li><a href="daily.html">每日知识</a></li>
+        <li><a href="quiz.html">趣味问答</a></li>
+        <li><a href="about.html">关于我们</a></li>
+      </ul>
+    </nav>
+    <nav class="footer-col" aria-label="页脚分类">
+      <h2>分类</h2>
+      <ul>
+        <li><a href="category.html?c=space">宇宙与科学</a></li>
+        <li><a href="category.html?c=nature">自然与生命</a></li>
+        <li><a href="category.html?c=earth">地球与地理</a></li>
+        <li><a href="category.html?c=history">历史与文明</a></li>
+        <li><a href="category.html?c=tech">科技与发明</a></li>
+      </ul>
+    </nav>
+    <div class="footer-note">
+      <h2>关于内容</h2>
+      <p>文章为原创中文写作，参考公开科学资料；涉及仍在研究中的问题，会写明“科学家还没有定论”。</p>
+      <p class="safety">安全提示：所有实验需在成人陪同下进行，注意用火、用电和工具安全。</p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 Wonderpedia · 奇妙知识百科</span>
+    <span>内容仅供学习与教学使用 · 欢迎老师和家长使用</span>
+  </div>
+</footer>
+
+<script src="data/categories.js"></script>
+<script src="data/articles-space.js"></script>
+<script src="data/articles-nature.js"></script>
+<script src="data/articles-earth.js"></script>
+<script src="data/articles-history.js"></script>
+<script src="data/articles-tech.js"></script>
+<script src="data/articles-art.js"></script>
+<script src="data/articles-life.js"></script>
+<script src="data/articles-fun.js"></script>
+<script src="data/facts.js"></script>
+<script src="data/quizzes.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>

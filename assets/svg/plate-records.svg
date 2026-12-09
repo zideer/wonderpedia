@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="高度与深度对比图：珠穆朗玛峰、冒纳凯阿火山、客机巡航高度与马里亚纳海沟">
+  <defs>
+    <linearGradient id="rec-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e7f2fb"/>
+      <stop offset=".565" stop-color="#f6fbfe"/>
+      <stop offset=".565" stop-color="#f3ecdc"/>
+      <stop offset="1" stop-color="#efe7d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="440" fill="url(#rec-bg)"/>
+  <text x="400" y="30" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" fill="#123a63">把最高、最深和最高飞的高度画在一起</text>
+
+  <!-- 客机巡航高度 -->
+  <path d="M96 52H770" stroke="#9aa9bb" stroke-width="1.4" stroke-dasharray="7 6"/>
+  <path d="M592 52 612 46 606 52 612 58Z" fill="#8b98a8"/>
+  <text x="770" y="44" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#5a6b80">客机巡航 ≈ 10000 米</text>
+
+  <!-- 海平面 -->
+  <path d="M96 250H770" stroke="#2a8fd8" stroke-width="2"/>
+  <text x="770" y="241" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#2a8fd8">海平面 0 米</text>
+
+  <!-- 珠穆朗玛峰 -->
+  <path d="M150 250 235 73 320 250Z" fill="#64748b"/>
+  <path d="M235 73 320 250H235Z" fill="#55637a" opacity=".45"/>
+  <path d="M235 73 264 133 256 124 247 138 238 126 229 138 220 124 212 136 206 133Z" fill="#f4f9ff"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle">
+    <text x="235" y="172" font-size="11.5" fill="#ffffff">珠穆朗玛峰</text>
+    <text x="235" y="192" font-size="13" fill="#ffffff">8848 米</text>
+  </g>
+
+  <!-- 冒纳凯阿火山 -->
+  <path d="M400 349 432 262Q442 244 450 250L470 186Q480 164 490 186L510 250Q518 244 528 262L560 349Z" fill="#4d5665"/>
+  <path d="M446 250 470 186Q480 164 490 186L514 250Z" fill="#6f7d5a"/>
+  <path d="M562 210 516 204" stroke="#8b98a8" stroke-width="1" stroke-dasharray="3 3"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="566" y="206" font-size="11" fill="#123a63">冒纳凯阿火山</text>
+    <text x="566" y="223" font-size="9.5" fill="#5a6b80">从海底算起约 10200 米</text>
+  </g>
+
+  <!-- 马里亚纳海沟 -->
+  <path d="M610 250 685 418 760 250Z" fill="#2c3a4a"/>
+  <path d="M636 250 685 396 734 250Z" fill="#22303e"/>
+  <path d="M604 378 652 404" stroke="#8b98a8" stroke-width="1" stroke-dasharray="3 3"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" text-anchor="end">
+    <text x="600" y="372" font-size="11" fill="#123a63">马里亚纳海沟</text>
+    <text x="600" y="389" font-size="10" fill="#5a6b80">约 10900 米</text>
+  </g>
+
+  <!-- 对比小知识 -->
+  <rect x="100" y="378" width="310" height="34" rx="9" fill="#fdfaf3" stroke="#e2dccd"/>
+  <text x="255" y="400" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#5a6b80">把珠峰放进海沟，峰顶离海面还有约 2000 米</text>
+
+  <text x="770" y="432" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9" fill="#9aa9bb">纵向未按比例</text>
+</svg>

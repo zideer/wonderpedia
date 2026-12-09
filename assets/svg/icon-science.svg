@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="宇宙与科学图标：原子">
+  <circle cx="32" cy="32" r="6" fill="#2a6fd6"/>
+  <ellipse cx="32" cy="32" rx="24" ry="10" fill="none" stroke="#2a6fd6" stroke-width="3" transform="rotate(30 32 32)"/>
+  <ellipse cx="32" cy="32" rx="24" ry="10" fill="none" stroke="#5b9be8" stroke-width="3" transform="rotate(-30 32 32)"/>
+  <ellipse cx="32" cy="32" rx="24" ry="10" fill="none" stroke="#8fc0f2" stroke-width="3" transform="rotate(90 32 32)"/>
+  <circle cx="50" cy="20" r="3.6" fill="#f5b429"/>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="加色混合与减色混合对比图：RGB 三色光叠加为白色，CMY 颜料混合趋近黑色">
+  <rect width="800" height="440" fill="#fdfaf3"/>
+
+  <!-- 左：加色 -->
+  <text x="210" y="56" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#123a63">加色混合：光是叠加的</text>
+  <text x="210" y="74" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#8b98a8">屏幕、手机、舞台灯</text>
+  <rect x="40" y="88" width="340" height="272" rx="14" fill="#1d2b3a"/>
+  <g>
+    <circle cx="166" cy="202" r="58" fill="#ff2d2d" style="mix-blend-mode:screen"/>
+    <circle cx="254" cy="202" r="58" fill="#25c95a" style="mix-blend-mode:screen"/>
+    <circle cx="210" cy="262" r="58" fill="#2a6bff" style="mix-blend-mode:screen"/>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle">
+    <text x="132" y="176">红 R</text>
+    <text x="288" y="176">绿 G</text>
+    <text x="210" y="330">蓝 B</text>
+  </g>
+  <text x="210" y="386" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#123a63">红 + 绿 + 蓝 = 白</text>
+
+  <!-- 右：减色 -->
+  <text x="590" y="56" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#123a63">减色混合：颜料会吸收光</text>
+  <text x="590" y="74" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#8b98a8">颜料、油墨、彩色打印</text>
+  <rect x="420" y="88" width="340" height="272" rx="14" fill="#ffffff" stroke="#e2dccd" stroke-width="1.6"/>
+  <g>
+    <circle cx="546" cy="202" r="58" fill="#00c0e8" style="mix-blend-mode:multiply"/>
+    <circle cx="634" cy="202" r="58" fill="#ec2f8a" style="mix-blend-mode:multiply"/>
+    <circle cx="590" cy="262" r="58" fill="#ffe11a" style="mix-blend-mode:multiply"/>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#123a63" text-anchor="middle">
+    <text x="512" y="176">青 C</text>
+    <text x="668" y="176">品红 M</text>
+    <text x="590" y="330">黄 Y</text>
+  </g>
+  <text x="590" y="386" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#123a63">青 + 品红 + 黄 = 接近黑</text>
+
+  <text x="400" y="424" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#8b98a8">屏幕自己发光，颜色越叠越亮；颜料靠反射光，颜色越叠越暗</text>
+</svg>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全部百科：28 篇原创中文百科 | Wonderpedia 奇妙知识百科</title>
+<meta name="description" content="浏览 Wonderpedia 全部 28 篇原创中文百科：支持按宇宙、自然、地球、历史、科技、艺术、生活、趣味八个分类筛选，也可以搜索标题、正文关键词和标签。">
+<meta name="theme-color" content="#123a63">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wonderpedia 奇妙知识百科">
+<meta property="og:title" content="全部百科 | Wonderpedia 奇妙知识百科">
+<meta property="og:description" content="28 篇原创中文百科，八大知识分类，支持搜索与筛选。">
+<meta property="og:image" content="https://yuxinrun.github.io/wonderpedia/assets/images/og/site-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="zh_CN">
+<link rel="icon" href="assets/svg/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Wonderpedia 奇妙知识百科 首页">
+      <img class="brand__mark" src="assets/svg/logo-mark.svg" alt="" width="64" height="64">
+      <span class="brand__text"><strong>Wonderpedia</strong><em>奇妙知识百科</em></span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="主导航">
+      <ul>
+        <li><a href="index.html">首页</a></li>
+        <li><a href="encyclopedia.html" aria-current="page">全部百科</a></li>
+        <li><a href="category.html">知识分类</a></li>
+        <li><a href="daily.html">每日知识</a></li>
+        <li><a href="quiz.html">趣味问答</a></li>
+        <li><a href="about.html">关于我们</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-search-open aria-label="搜索百科" title="搜索（按 / 键）">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg>
+      </button>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="打开菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="面包屑">
+      <ol>
+        <li><a href="index.html">首页</a></li>
+        <li aria-current="page">全部百科</li>
+      </ol>
+    </nav>
+  </div>
+
+  <header class="page-head">
+    <div class="container page-head__inner">
+      <p class="eyebrow">全部百科</p>
+      <h1>28 篇原创百科，按主题慢慢读</h1>
+      <p class="page-head__desc">从太阳系到洗手，从长城到机器人。每篇文章都有开篇问题、知识图解、生活联系和小测验，适合 1–6 年级的孩子按兴趣挑选。</p>
+    </div>
+  </header>
+
+  <section class="section section--tight" aria-labelledby="list-title">
+    <div class="container">
+      <h2 class="visually-hidden" id="list-title">百科列表与筛选</h2>
+
+      <div class="filter-bar">
+        <div class="filter-chips" id="filter-chips" role="group" aria-label="按分类筛选"></div>
+        <div class="filter-search">
+          <label class="visually-hidden" for="list-search">在当前结果中搜索</label>
+          <input id="list-search" type="search" placeholder="搜索标题、正文或标签" autocomplete="off">
+        </div>
+      </div>
+
+      <p class="filter-status" id="filter-status" aria-live="polite"></p>
+      <div class="entry-grid" id="article-grid"></div>
+      <div class="empty-state" id="empty-state" hidden></div>
+    </div>
+  </section>
+
+  <section class="section section--paper section--tight">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">怎么读</p>
+          <h2 class="section-head__title">三个使用建议</h2>
+        </div>
+      </div>
+      <div class="principles">
+        <div class="principle">
+          <p class="principle__no">01</p>
+          <h2>按年级挑</h2>
+          <p>每篇文章都标注了建议年级。低年级可以从“入门”开始，高年级可以挑战“进阶”。</p>
+        </div>
+        <div class="principle">
+          <p class="principle__no">02</p>
+          <h2>先看图，再读字</h2>
+          <p>正文里的图解可以先独立看懂，再回到文字，理解会更快。</p>
+        </div>
+        <div class="principle">
+          <p class="principle__no">03</p>
+          <h2>读完做三道题</h2>
+          <p>每篇文末有 3–5 道小测，答错会给出解释，正好检查有没有真正读懂。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-main">
+    <div class="footer-brand">
+      <a class="brand" href="index.html">
+        <img class="brand__mark" src="assets/svg/logo-mark.svg" alt="" width="64" height="64">
+        <span class="brand__text"><strong>Wonderpedia</strong><em>奇妙知识百科</em></span>
+      </a>
+      <p>一个为 6–12 岁孩子准备的中文百科：用准确的知识、原创的图解和可动手的实验，陪孩子把“为什么”问到底。</p>
+    </div>
+    <nav class="footer-col" aria-label="页脚探索">
+      <h2>探索</h2>
+      <ul>
+        <li><a href="encyclopedia.html">全部百科</a></li>
+        <li><a href="category.html">知识分类</a></li>
+        <li><a href="daily.html">每日知识</a></li>
+        <li><a href="quiz.html">趣味问答</a></li>
+        <li><a href="about.html">关于我们</a></li>
+      </ul>
+    </nav>
+    <nav class="footer-col" aria-label="页脚分类">
+      <h2>分类</h2>
+      <ul>
+        <li><a href="category.html?c=space">宇宙与科学</a></li>
+        <li><a href="category.html?c=nature">自然与生命</a></li>
+        <li><a href="category.html?c=earth">地球与地理</a></li>
+        <li><a href="category.html?c=history">历史与文明</a></li>
+        <li><a href="category.html?c=tech">科技与发明</a></li>
+      </ul>
+    </nav>
+    <div class="footer-note">
+      <h2>关于内容</h2>
+      <p>文章为原创中文写作，参考公开科学资料；涉及仍在研究中的问题，会写明“科学家还没有定论”。</p>
+      <p class="safety">安全提示：所有实验需在成人陪同下进行，注意用火、用电和工具安全。</p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 Wonderpedia · 奇妙知识百科</span>
+    <span>内容仅供学习与教学使用 · 欢迎老师和家长使用</span>
+  </div>
+</footer>
+
+<script src="data/categories.js"></script>
+<script src="data/articles-space.js"></script>
+<script src="data/articles-nature.js"></script>
+<script src="data/articles-earth.js"></script>
+<script src="data/articles-history.js"></script>
+<script src="data/articles-tech.js"></script>
+<script src="data/articles-art.js"></script>
+<script src="data/articles-life.js"></script>
+<script src="data/articles-fun.js"></script>
+<script src="data/facts.js"></script>
+<script src="data/quizzes.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/encyclopedia.js"></script>
+</body>
+</html>

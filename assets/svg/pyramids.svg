@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="金字塔插画：吉萨高原上的三座金字塔">
+  <rect width="800" height="600" fill="#f8e6c8"/>
+  <circle cx="220" cy="140" r="52" fill="#f5b429"/>
+  <path d="M0 470h800v130H0z" fill="#e6c894"/>
+  <path d="M120 470 300 230l180 240z" fill="#d3a869"/>
+  <path d="M300 230l60 80-60 30-50-40z" fill="#e8c793"/>
+  <path d="M400 470 540 300l140 170z" fill="#c99a5d"/>
+  <path d="M540 300l44 56-44 22-36-30z" fill="#dcb380"/>
+  <path d="M600 470 690 360l90 110z" fill="#bd8f55"/>
+  <path d="M120 470h180M400 470h140M600 470h90" stroke="#a97c45" stroke-width="4"/>
+  <g fill="#2f8f62">
+    <path d="M100 500c-4-52 8-88 34-108 2 46-10 84-34 108z"/>
+    <path d="M84 486c-18-18-22-38-12-56 16 14 22 34 16 54z"/>
+    <path d="M700 496c-2-44 10-76 34-94 0 42-12 74-34 94z"/>
+  </g>
+  <g fill="#fdfaf3" opacity=".45">
+    <circle cx="640" cy="120" r="4"/><circle cx="700" cy="180" r="2.6"/>
+  </g>
+  <g stroke="#a97c45" stroke-width="3" opacity=".4" stroke-dasharray="6 10">
+    <path d="M40 520h120M640 540h120"/>
+  </g>
+</svg>

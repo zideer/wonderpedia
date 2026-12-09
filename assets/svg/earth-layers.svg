@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="地球分层插画：地壳、地幔、外核与内核">
+  <rect width="800" height="600" fill="#0b2747"/>
+  <g fill="#fdfaf3" opacity=".5">
+    <circle cx="100" cy="90" r="2"/><circle cx="700" cy="120" r="2.4"/><circle cx="660" cy="480" r="1.8"/>
+    <circle cx="140" cy="480" r="2.2"/><circle cx="400" cy="60" r="1.6"/>
+  </g>
+  <circle cx="400" cy="300" r="220" fill="#1d5b86"/>
+  <path d="M400 80a220 220 0 0 1 0 440c-60-70-96-140-96-220s36-150 96-220z" fill="#2f8f62" opacity=".55"/>
+  <circle cx="400" cy="300" r="176" fill="#c96a35"/>
+  <circle cx="400" cy="300" r="108" fill="#ea8c54"/>
+  <circle cx="400" cy="300" r="64" fill="#f5b429"/>
+  <circle cx="400" cy="300" r="30" fill="#ffe089"/>
+  <path d="M400 80v440M180 300h440" stroke="#fdfaf3" stroke-width="2" stroke-dasharray="6 10" opacity=".35"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" fill="#eaf5fd">
+    <text x="520" y="180">地壳</text>
+    <text x="540" y="250">地幔</text>
+    <text x="500" y="360">外核</text>
+    <text x="412" y="306">内核</text>
+  </g>
+  <g stroke="#eaf5fd" stroke-width="1.6" opacity=".5">
+    <path d="M512 174l-80-30M532 244l-92-8M492 354l-62-24"/>
+  </g>
+  <circle cx="400" cy="300" r="262" fill="none" stroke="#7cd6e8" stroke-width="2" opacity=".3"/>
+  <circle cx="660" cy="170" r="7" fill="#f5b429"/>
+</svg>

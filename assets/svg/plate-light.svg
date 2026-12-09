@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="棱镜色散示意图：白光分解为七色光">
+  <rect width="800" height="400" fill="#fdfaf3"/>
+  <g stroke="#e2dccd" stroke-width="1"><path d="M0 100h800M0 200h800M0 300h800M200 0v400M400 0v400M600 0v400"/></g>
+  <path d="M40 200h190" stroke="#123a63" stroke-width="7" stroke-linecap="round"/>
+  <path d="M40 200h190" stroke="#fdfaf3" stroke-width="2" stroke-dasharray="6 8"/>
+  <text x="60" y="180" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" fill="#123a63">白光</text>
+  <path d="M300 110 400 300 200 300z" fill="#dceefb" stroke="#2a8fd8" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M300 110 300 300" stroke="#8fd0f5" stroke-width="2" opacity=".8"/>
+  <g>
+    <path d="M352 200 690 90v26L360 220z" fill="#ea6a4b"/>
+    <path d="M356 214 700 148v22L362 236z" fill="#f5b429"/>
+    <path d="M360 230 706 200v20L364 250z" fill="#7ecb8f"/>
+    <path d="M362 244 708 246v20L364 264z" fill="#2a8fd8"/>
+    <path d="M360 258 706 292v22L358 278z" fill="#4d5fd0"/>
+    <path d="M356 272 700 332v24L352 292z" fill="#8b5bd6"/>
+  </g>
+  <text x="536" y="70" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#ea6a4b">红（偏折最小）</text>
+  <text x="536" y="364" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#8b5bd6">紫（偏折最大）</text>
+  <text x="300" y="336" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" fill="#123a63">三棱镜</text>
+  <text x="400" y="386" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#8b98a8">不同波长的光在玻璃中速度不同，折射率也不同，于是被分开</text>
+</svg>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<script>
+  /* 404 可能在任何子路径被访问：把资源基址对齐到站点根目录（本地 file:// 打开时自动跳过） */
+  (function () {
+    var marker = '/wonderpedia/';
+    var path = window.location.pathname;
+    var index = path.indexOf(marker);
+    if (index > -1) {
+      document.write('<base href="' + path.slice(0, index + marker.length) + '">');
+    }
+  })();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>页面未找到（404） | Wonderpedia 奇妙知识百科</title>
+<meta name="description" content="没有找到这个页面。你可以回到 Wonderpedia 首页，或搜索你想了解的知识。">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wonderpedia 奇妙知识百科">
+<meta property="og:title" content="页面未找到（404） | Wonderpedia 奇妙知识百科">
+<meta property="og:description" content="没有找到这个页面。你可以回到 Wonderpedia 首页，或搜索你想了解的知识。">
+<meta property="og:image" content="https://yuxinrun.github.io/wonderpedia/assets/images/og/site-cover.png">
+<meta property="og:locale" content="zh_CN">
+<meta name="theme-color" content="#123a63">
+<link rel="icon" href="assets/svg/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Wonderpedia 奇妙知识百科 首页">
+      <img class="brand__mark" src="assets/svg/logo-mark.svg" alt="" width="64" height="64">
+      <span class="brand__text"><strong>Wonderpedia</strong><em>奇妙知识百科</em></span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="主导航">
+      <ul>
+        <li><a href="index.html">首页</a></li>
+        <li><a href="encyclopedia.html">全部百科</a></li>
+        <li><a href="category.html">知识分类</a></li>
+        <li><a href="daily.html">每日知识</a></li>
+        <li><a href="quiz.html">趣味问答</a></li>
+        <li><a href="about.html">关于我们</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-search-open aria-label="搜索百科" title="搜索（按 / 键）">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg>
+      </button>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="打开菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="error-page">
+    <div class="container">
+      <p class="error-page__code" aria-hidden="true">4<span>0</span>4</p>
+      <h1>这一页走丢了</h1>
+      <p>可能是链接少了一个字母，或者这个页面还在编写中。<br>别急，先搜索一下你想知道的知识，或者从这里重新出发。</p>
+
+      <form class="error-search" action="encyclopedia.html" method="get" role="search">
+        <label class="visually-hidden" for="error-q">搜索百科</label>
+        <input id="error-q" type="search" name="q" placeholder="搜索文章标题、正文或标签" autocomplete="off">
+        <button class="btn btn--primary" type="submit">搜索</button>
+      </form>
+
+      <div class="error-links">
+        <a class="btn btn--ghost btn--sm" href="index.html">回到首页</a>
+        <a class="btn btn--ghost btn--sm" href="encyclopedia.html">全部百科</a>
+        <a class="btn btn--ghost btn--sm" href="category.html">知识分类</a>
+        <a class="btn btn--ghost btn--sm" href="daily.html">每日知识</a>
+        <a class="btn btn--ghost btn--sm" href="quiz.html">趣味问答</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-main">
+    <div class="footer-brand">
+      <a class="brand" href="index.html">
+        <img class="brand__mark" src="assets/svg/logo-mark.svg" alt="" width="64" height="64">
+        <span class="brand__text"><strong>Wonderpedia</strong><em>奇妙知识百科</em></span>
+      </a>
+      <p>一个为 6–12 岁孩子准备的中文百科：用准确的知识、原创的图解和可动手的实验，陪孩子把“为什么”问到底。</p>
+    </div>
+    <nav class="footer-col" aria-label="页脚探索">
+      <h2>探索</h2>
+      <ul>
+        <li><a href="encyclopedia.html">全部百科</a></li>
+        <li><a href="category.html">知识分类</a></li>
+        <li><a href="daily.html">每日知识</a></li>
+        <li><a href="quiz.html">趣味问答</a></li>
+        <li><a href="about.html">关于我们</a></li>
+      </ul>
+    </nav>
+    <nav class="footer-col" aria-label="页脚分类">
+      <h2>分类</h2>
+      <ul>
+        <li><a href="category.html?c=space">宇宙与科学</a></li>
+        <li><a href="category.html?c=nature">自然与生命</a></li>
+        <li><a href="category.html?c=earth">地球与地理</a></li>
+        <li><a href="category.html?c=history">历史与文明</a></li>
+        <li><a href="category.html?c=tech">科技与发明</a></li>
+      </ul>
+    </nav>
+    <div class="footer-note">
+      <h2>关于内容</h2>
+      <p>文章为原创中文写作，参考公开科学资料；涉及仍在研究中的问题，会写明“科学家还没有定论”。</p>
+      <p class="safety">安全提示：所有实验需在成人陪同下进行，注意用火、用电和工具安全。</p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 Wonderpedia · 奇妙知识百科</span>
+    <span>内容仅供学习与教学使用 · 欢迎老师和家长使用</span>
+  </div>
+</footer>
+
+<script src="data/categories.js"></script>
+<script src="data/articles-space.js"></script>
+<script src="data/articles-nature.js"></script>
+<script src="data/articles-earth.js"></script>
+<script src="data/articles-history.js"></script>
+<script src="data/articles-tech.js"></script>
+<script src="data/articles-art.js"></script>
+<script src="data/articles-life.js"></script>
+<script src="data/articles-fun.js"></script>
+<script src="data/facts.js"></script>
+<script src="data/quizzes.js"></script>
+<script src="assets/js/core.js"></script>
+</body>
+</html>

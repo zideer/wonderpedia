@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="太阳系结构示意图">
+  <rect width="800" height="400" fill="#fdfaf3"/>
+  <g stroke="#e2dccd" stroke-width="1"><path d="M0 100h800M0 200h800M0 300h800M100 0v400M300 0v400M500 0v400M700 0v400"/></g>
+  <text x="400" y="44" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" fill="#6a7d95">内侧：岩石行星　　　　外侧：巨行星</text>
+  <path d="M380 70v250" stroke="#123a63" stroke-width="1.5" stroke-dasharray="5 7" opacity=".35"/>
+  <text x="380" y="80" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#8b98a8">雪线附近</text>
+  <path d="M50 250h700" stroke="#123a63" stroke-width="1.5" stroke-dasharray="2 8" opacity=".3"/>
+  <circle cx="90" cy="250" r="52" fill="#f5b429"/>
+  <circle cx="90" cy="250" r="38" fill="#ffd166"/>
+  <g fill="#123a63">
+    <circle cx="170" cy="250" r="6"/>
+    <circle cx="230" cy="250" r="11" fill="#e0a04a"/>
+    <circle cx="290" cy="250" r="11" fill="#2a8fd8"/>
+    <circle cx="348" cy="250" r="8" fill="#ea8c54"/>
+  </g>
+  <g fill="#8b98a8"><circle cx="390" cy="240" r="2.4"/><circle cx="402" cy="258" r="2"/><circle cx="414" cy="244" r="2.2"/><circle cx="424" cy="260" r="1.8"/></g>
+  <circle cx="478" cy="250" r="27" fill="#d9a05b"/>
+  <path d="M454 240c16 6 34 6 48 0" stroke="#b07b3c" stroke-width="4" fill="none"/>
+  <g><circle cx="566" cy="250" r="21" fill="#e3c07a"/><ellipse cx="566" cy="250" rx="40" ry="10" fill="none" stroke="#c9a25c" stroke-width="4" transform="rotate(-16 566 250)"/></g>
+  <circle cx="650" cy="250" r="15" fill="#8fd0f5"/>
+  <circle cx="722" cy="250" r="14" fill="#5b8fd6"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#3d5471" text-anchor="middle">
+    <text x="170" y="300">水星</text><text x="230" y="300">金星</text><text x="290" y="300">地球</text><text x="348" y="300">火星</text>
+    <text x="478" y="300">木星</text><text x="566" y="300">土星</text><text x="650" y="300">天王星</text><text x="722" y="300">海王星</text>
+  </g>
+  <text x="90" y="330" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" fill="#b5741f">太阳</text>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#8b98a8">
+    <text x="90" y="360">占太阳系总质量约 99.86%</text>
+    <text x="470" y="360">小行星带位于火星与木星之间</text>
+  </g>
+</svg>

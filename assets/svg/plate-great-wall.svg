@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="长城防御体系示意图：城墙沿山脊延伸，连接敌楼、烽火台与关城">
+  <rect width="800" height="440" fill="#eef4f8"/>
+  <text x="30" y="30" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#8b98a8">烽火台传讯：白天放烟，夜间举火，一站接一站</text>
+
+  <!-- 远山 -->
+  <path d="M0 262 120 186 210 232 320 158 420 224 520 150 640 216 740 170 800 206V440H0Z" fill="#ccd9e2"/>
+
+  <!-- 近处山脊 -->
+  <path d="M0 360 90 300 160 318 260 226 340 262 430 206 520 240 610 184 700 218 800 196V440H0Z" fill="#a9bda6"/>
+  <path d="M0 360 90 300 160 318 260 226 340 262 430 206 520 240 610 184 700 218 800 196" fill="none" stroke="#d9c5a2" stroke-width="9" stroke-linejoin="round"/>
+
+  <!-- 城墙垛口 -->
+  <g fill="#d9c5a2">
+    <rect x="40" y="316" width="10" height="9"/><rect x="120" y="295" width="10" height="9"/>
+    <rect x="205" y="258" width="10" height="9"/><rect x="295" y="230" width="10" height="9"/>
+    <rect x="380" y="220" width="10" height="9"/><rect x="470" y="209" width="10" height="9"/>
+    <rect x="560" y="198" width="10" height="9"/><rect x="650" y="187" width="10" height="9"/>
+    <rect x="745" y="193" width="10" height="9"/>
+  </g>
+
+  <!-- 烽火台 -->
+  <g>
+    <rect x="246" y="196" width="28" height="34" fill="#d9c5a2" stroke="#8a6544" stroke-width="2"/>
+    <rect x="246" y="190" width="7" height="8" fill="#d9c5a2" stroke="#8a6544" stroke-width="1.6"/>
+    <rect x="256" y="190" width="7" height="8" fill="#d9c5a2" stroke="#8a6544" stroke-width="1.6"/>
+    <rect x="266" y="190" width="7" height="8" fill="#d9c5a2" stroke="#8a6544" stroke-width="1.6"/>
+    <rect x="255" y="208" width="10" height="11" fill="#6b5648"/>
+    <g fill="#b9c4ce" opacity=".7">
+      <circle cx="260" cy="180" r="6"/><circle cx="256" cy="166" r="7"/><circle cx="264" cy="152" r="8"/><circle cx="258" cy="137" r="9"/>
+    </g>
+  </g>
+
+  <!-- 关城 -->
+  <g>
+    <rect x="300" y="228" width="84" height="50" fill="#d9c5a2" stroke="#8a6544" stroke-width="2"/>
+    <g fill="#cbb894" stroke="#8a6544" stroke-width="1.4">
+      <rect x="300" y="222" width="12" height="8"/><rect x="318" y="222" width="12" height="8"/>
+      <rect x="336" y="222" width="12" height="8"/><rect x="354" y="222" width="12" height="8"/>
+      <rect x="372" y="222" width="12" height="8"/>
+    </g>
+    <path d="M334 278v-18c0-8 16-8 16 0v18z" fill="#6b5648"/>
+  </g>
+
+  <!-- 敌楼 -->
+  <g>
+    <rect x="415" y="178" width="30" height="30" fill="#d9c5a2" stroke="#8a6544" stroke-width="2"/>
+    <rect x="413" y="172" width="34" height="7" fill="#cbb894" stroke="#8a6544" stroke-width="1.6"/>
+    <rect x="424" y="188" width="9" height="11" fill="#6b5648"/>
+  </g>
+  <g>
+    <rect x="595" y="152" width="32" height="34" fill="#d9c5a2" stroke="#8a6544" stroke-width="2"/>
+    <rect x="593" y="145" width="36" height="8" fill="#cbb894" stroke="#8a6544" stroke-width="1.6"/>
+    <rect x="605" y="164" width="10" height="12" fill="#6b5648"/>
+  </g>
+  <g>
+    <rect x="686" y="188" width="28" height="30" fill="#d9c5a2" stroke="#8a6544" stroke-width="2"/>
+    <rect x="684" y="182" width="32" height="7" fill="#cbb894" stroke="#8a6544" stroke-width="1.6"/>
+    <rect x="695" y="198" width="8" height="10" fill="#6b5648"/>
+  </g>
+
+  <!-- 树林 -->
+  <g fill="#6f9a72" opacity=".8">
+    <path d="M60 400l9-18 9 18zM84 414l8-16 8 16zM180 402l9-18 9 18zM206 416l8-16 8 16zM470 408l9-18 9 18zM496 420l8-16 8 16zM620 406l9-18 9 18z"/>
+  </g>
+
+  <!-- 标注 -->
+  <g stroke="#8b98a8" stroke-width="1.3" stroke-dasharray="4 4" fill="none">
+    <path d="M190 206 246 212"/>
+    <path d="M338 124 344 220"/>
+    <path d="M694 108 626 150"/>
+    <path d="M100 246 86 296"/>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#123a63">
+    <text x="150" y="210">烽火台</text>
+    <text x="300" y="120">关城</text>
+    <text x="688" y="104">敌楼</text>
+    <text x="60" y="242">城墙</text>
+  </g>
+</svg>

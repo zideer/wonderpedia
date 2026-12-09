@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="蝴蝶完全变态发育循环示意图">
+  <rect width="800" height="440" fill="#fdfaf3"/>
+  <circle cx="400" cy="220" r="152" fill="none" stroke="#2f8f62" stroke-width="1.6" stroke-dasharray="5 9" opacity=".55"/>
+  <g>
+    <circle cx="400" cy="68" r="46" fill="#e9f6ee" stroke="#2f8f62" stroke-width="2.5"/>
+    <ellipse cx="400" cy="68" rx="13" ry="20" fill="#f5b429" stroke="#b5741f" stroke-width="2"/>
+    <text x="400" y="24" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" fill="#123a63">① 卵</text>
+  </g>
+  <g>
+    <circle cx="618" cy="220" r="46" fill="#e9f6ee" stroke="#2f8f62" stroke-width="2.5"/>
+    <g fill="#4fb37f" stroke="#2f8f62" stroke-width="1.5"><circle cx="598" cy="226" r="10"/><circle cx="612" cy="216" r="11"/><circle cx="628" cy="222" r="11"/><circle cx="640" cy="232" r="9"/></g>
+    <circle cx="606" cy="212" r="2" fill="#123a63"/><circle cx="622" cy="214" r="2" fill="#123a63"/>
+    <text x="618" y="164" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" fill="#123a63">② 幼虫</text>
+  </g>
+  <g>
+    <circle cx="400" cy="372" r="46" fill="#e9f6ee" stroke="#2f8f62" stroke-width="2.5"/>
+    <path d="M400 344c16 8 22 28 14 44-6 12-22 16-32 8-10-10-6-30 8-42 4-4 6-8 10-10z" fill="#7ecb8f" stroke="#2f8f62" stroke-width="2"/>
+    <text x="400" y="436" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" fill="#123a63">③ 蛹</text>
+  </g>
+  <g>
+    <circle cx="182" cy="220" r="46" fill="#e9f6ee" stroke="#2f8f62" stroke-width="2.5"/>
+    <g transform="translate(182 220)">
+      <path d="M0 0c-6-18-22-26-32-16-10 10 0 26 14 28M0 0c6-18 22-26 32-16 10 10 0 26-14 28M0 2c-4 10-14 16-20 10-6-6 0-16 8-16M0 2c4 10 14 16 20 10 6-6 0-16-8-16" fill="#f2a03d" stroke="#123a63" stroke-width="1.6"/>
+      <ellipse cx="0" cy="2" rx="3" ry="14" fill="#123a63"/>
+    </g>
+    <text x="182" y="164" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" fill="#123a63">④ 成虫</text>
+  </g>
+  <g fill="#2f8f62">
+    <path d="M470 96c22 4 38 18 46 36l-16-4-6 14z"/>
+    <path d="M596 300c-4 22-18 38-36 46l4-16-14-6z"/>
+    <path d="M330 332c-22-4-38-18-46-36l16 4 6-14z"/>
+    <path d="M204 140c4-22 18-38 36-46l-4 16 14 6z"/>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#6a7d95">
+    <text x="210" y="400">蛹内发生组织解离</text>
+    <text x="210" y="418">与成虫器官重建</text>
+    <text x="560" y="386">成虫负责飞行、</text>
+    <text x="560" y="404">求偶与产卵</text>
+  </g>
+  <text x="400" y="220" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#8b98a8">完全变态</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="洗手插画：手掌、肥皂泡与微生物小点">
+  <rect width="800" height="600" fill="#e8f4f8"/>
+  <circle cx="400" cy="300" r="230" fill="#d5ecf5"/>
+  <g transform="translate(400 340)">
+    <path d="M-92 60c-10-40-4-80 12-112 8-16 20-24 34-24 10 0 16 6 18 16l-20 66c-2 8 8 12 12 4l34-84c4-12 14-18 26-14 12 4 16 14 12 26l-28 72c-2 8 8 12 12 4l26-58c6-12 16-16 26-12 12 4 16 16 10 28l-30 66c-4 8 6 14 10 6l18-38c6-12 18-16 28-10 10 6 14 18 8 30-18 38-42 70-72 94-24 18-54 24-82 18-26-6-46-24-52-46z" fill="#fdfaf3" stroke="#123a63" stroke-width="6" stroke-linejoin="round"/>
+    <g stroke="#b9d6e4" stroke-width="4" stroke-linecap="round">
+      <path d="M-60 30c40 16 90 14 130-6"/>
+    </g>
+  </g>
+  <g fill="#7cd6e8" opacity=".6">
+    <circle cx="250" cy="180" r="16"/><circle cx="290" cy="140" r="9"/><circle cx="560" cy="180" r="12"/>
+    <circle cx="600" cy="240" r="7"/><circle cx="200" cy="380" r="8"/><circle cx="620" cy="430" r="14"/>
+  </g>
+  <g fill="#ea6a4b" opacity=".55">
+    <circle cx="520" cy="430" r="7"/><circle cx="560" cy="470" r="5"/><circle cx="240" cy="440" r="6"/>
+  </g>
+  <g fill="#2f8f62" opacity=".45">
+    <circle cx="300" cy="460" r="6"/><circle cx="470" cy="150" r="5"/>
+  </g>
+  <g stroke="#123a63" stroke-width="3" opacity=".2">
+    <path d="M100 540h120M600 520h110"/>
+  </g>
+</svg>

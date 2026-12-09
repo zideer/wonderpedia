@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="蜂蜜为什么不容易变质：低水分、高糖浓度和酸性环境三道屏障">
+  <rect width="800" height="440" fill="#fdfaf3"/>
+  <text x="400" y="34" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" fill="#123a63">蜂蜜为什么能放很久？它有三道“屏障”</text>
+
+  <!-- 蜂蜜罐 -->
+  <rect x="168" y="92" width="74" height="24" rx="7" fill="#b5741f" stroke="#8a5220" stroke-width="2"/>
+  <path d="M182 100V108M194 100V108M206 100V108M218 100V108M230 100V108" stroke="#8a5220" stroke-width="1.4"/>
+  <rect x="176" y="116" width="58" height="14" rx="3" fill="#d9a05a" stroke="#b98a5c" stroke-width="1.6"/>
+  <path d="M152 152Q152 130 178 130H232Q258 130 258 152V334Q258 360 232 360H178Q152 360 152 334Z" fill="#f3e2c4" stroke="#c9a06a" stroke-width="2"/>
+  <path d="M160 194H250V334Q250 352 230 352H180Q160 352 160 334Z" fill="#f2b53a"/>
+  <path d="M160 194H250V208H160Z" fill="#f7c65a"/>
+  <path d="M168 216Q168 208 176 208H184V330Q172 322 168 312Z" fill="#ffffff" opacity=".32"/>
+  <rect x="172" y="250" width="66" height="56" rx="8" fill="#fdfaf3" stroke="#d9a86a" stroke-width="1.6"/>
+  <text x="205" y="280" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" fill="#8a5220">蜂蜜</text>
+  <text x="205" y="296" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="7.5" letter-spacing="1.6" fill="#b98a5c">HONEY</text>
+  <text x="205" y="386" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#8b98a8">天然成熟蜂蜜</text>
+
+  <!-- 三道屏障 -->
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <line x1="330" y1="178" x2="770" y2="178" stroke="#e8e2d3"/>
+    <line x1="330" y1="258" x2="770" y2="258" stroke="#e8e2d3"/>
+
+    <circle cx="356" cy="134" r="17" fill="#e8f3fb" stroke="#2a8fd8" stroke-width="1.6"/>
+    <text x="356" y="139" text-anchor="middle" font-size="13" fill="#2a8fd8">1</text>
+    <text x="388" y="130" font-size="13.5" fill="#123a63">水分很少</text>
+    <text x="388" y="150" font-size="10.5" fill="#5a6b80">成熟蜂蜜含水量约 17%，多数细菌没法在这样的环境里繁殖。</text>
+
+    <circle cx="356" cy="214" r="17" fill="#fbeee8" stroke="#ea6a4b" stroke-width="1.6"/>
+    <text x="356" y="219" text-anchor="middle" font-size="13" fill="#ea6a4b">2</text>
+    <text x="388" y="210" font-size="13.5" fill="#123a63">糖浓度很高</text>
+    <text x="388" y="230" font-size="10.5" fill="#5a6b80">高浓度糖形成很高的渗透压，会把细菌身体里的水分吸出来。</text>
+
+    <circle cx="356" cy="294" r="17" fill="#eef7ef" stroke="#2f8f62" stroke-width="1.6"/>
+    <text x="356" y="299" text-anchor="middle" font-size="13" fill="#2f8f62">3</text>
+    <text x="388" y="290" font-size="13.5" fill="#123a63">环境偏酸</text>
+    <text x="388" y="310" font-size="10.5" fill="#5a6b80">pH 约 3.9，还含有葡萄糖氧化酶，能产生少量过氧化氢。</text>
+  </g>
+
+  <!-- 图标：水滴 -->
+  <path d="M722 108c-11 13-17 21-17 28a17 17 0 0 0 34 0c0-7-6-15-17-28z" fill="#dcebf8" stroke="#2a8fd8" stroke-width="1.8"/>
+  <path d="M706 138a16 16 0 0 0 32 0z" fill="#2a8fd8" opacity=".35"/>
+  <text x="722" y="172" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#2a8fd8">17%</text>
+
+  <!-- 图标：细菌失水 -->
+  <g>
+    <ellipse cx="722" cy="214" rx="16" ry="8.5" transform="rotate(-16 722 214)" fill="#f6ded8" stroke="#c9735c" stroke-width="1.6"/>
+    <path d="M704 206q-6 -4 -9 -1M738 222q6 4 9 1" fill="none" stroke="#c9735c" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M722 190V198M746 200 741 206M698 228 703 222" stroke="#8b98a8" stroke-width="1.6" marker-end="url(#hn-x)" fill="none"/>
+  </g>
+  <defs>
+    <marker id="hn-x" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#8b98a8"/>
+    </marker>
+  </defs>
+
+  <!-- 图标：pH -->
+  <text x="722" y="278" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#2f8f62">pH 3.9</text>
+  <rect x="696" y="286" width="52" height="8" rx="4" fill="#e8e2d3"/>
+  <rect x="696" y="286" width="14" height="8" rx="4" fill="#ea6a4b"/>
+  <path d="M708 282l4 10 4-10z" fill="#123a63"/>
+
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" text-anchor="middle">
+    <text x="400" y="414" fill="#5a6b80">蜂蜜要密封、放在阴凉干燥处；一旦吸水，酵母菌就会让它发酵变酸。</text>
+    <text x="400" y="432" fill="#c0492f">注意：1 岁以内的婴儿不能吃蜂蜜，它可能含有肉毒杆菌芽孢。</text>
+  </g>
+</svg>

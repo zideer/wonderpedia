@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="蝴蝶插画：展开双翅的蝴蝶与叶片">
+  <rect width="800" height="600" fill="#e9f6ee"/>
+  <circle cx="400" cy="300" r="210" fill="#d9f0e3"/>
+  <g transform="translate(400 300)">
+    <g fill="#f2a03d" stroke="#123a63" stroke-width="5" stroke-linejoin="round">
+      <path d="M-10-10c-40-96-150-140-196-88-40 46-10 140 74 158 46 10 92 0 122-30z"/>
+      <path d="M10-10c40-96 150-140 196-88 40 46 10 140-74 158-46 10-92 0-122-30z"/>
+      <path d="M-10 10c-30 56-100 96-142 66-34-24-20-84 34-104 34-12 76-2 108 38z"/>
+      <path d="M10 10c30 56 100 96 142 66 34-24 20-84-34-104-34-12-76-2-108 38z"/>
+    </g>
+    <g fill="#fdfaf3" opacity=".85">
+      <circle cx="-140" cy="-80" r="18"/><circle cx="140" cy="-80" r="18"/>
+      <circle cx="-70" cy="60" r="10"/><circle cx="70" cy="60" r="10"/>
+    </g>
+    <ellipse cx="0" cy="6" rx="14" ry="62" fill="#123a63"/>
+    <circle cx="0" cy="-62" r="17" fill="#123a63"/>
+    <path d="M-6-76c-14-26-28-38-44-42M6-76c14-26 28-38 44-42" fill="none" stroke="#123a63" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="-50" cy="-118" r="6" fill="#123a63"/><circle cx="50" cy="-118" r="6" fill="#123a63"/>
+  </g>
+  <g fill="#2f8f62" opacity=".85">
+    <path d="M110 520c0-60 30-100 80-120-6 62-30 104-80 120z"/>
+    <path d="M690 510c0-46-24-80-64-96 6 50 26 84 64 96z"/>
+    <path d="M180 120c0-30 16-52 44-62-4 32-18 54-44 62z"/>
+  </g>
+  <g fill="#f5b429">
+    <circle cx="660" cy="200" r="8"/><circle cx="130" cy="300" r="6"/><circle cx="700" cy="380" r="5"/>
+  </g>
+</svg>

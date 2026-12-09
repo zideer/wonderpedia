@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="世界之最插画：高山、深海与地球">
+  <rect width="800" height="600" fill="#eaf5fd"/>
+  <circle cx="640" cy="150" r="74" fill="#2a8fd8"/>
+  <path d="M590 120c26 14 54 18 80 12M600 180c22 10 46 12 70 6" stroke="#7cc4ef" stroke-width="8" fill="none"/>
+  <path d="M0 470 170 220 330 470z" fill="#5c7f66"/>
+  <path d="M170 220 190 246 160 260 150 244z" fill="#fdfaf3"/>
+  <path d="M240 470 400 280 560 470z" fill="#3f6650"/>
+  <path d="M400 280 416 302 392 312 384 296z" fill="#fdfaf3"/>
+  <path d="M0 470h800v130H0z" fill="#a9d3ea"/>
+  <path d="M0 470h800" stroke="#2a8fd8" stroke-width="4"/>
+  <g stroke="#123a63" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 8" opacity=".5">
+    <path d="M700 470v110M700 500h44"/>
+  </g>
+  <g fill="#123a63" opacity=".55">
+    <circle cx="700" cy="540" r="4"/><circle cx="712" cy="560" r="3"/><circle cx="724" cy="580" r="2.4"/>
+  </g>
+  <g fill="#2f8f62">
+    <path d="M90 470c0-46 14-78 40-94 0 44-14 78-40 94z"/>
+    <path d="M560 470c0-36 12-62 32-76 0 36-12 62-32 76z"/>
+  </g>
+  <g fill="#fdfaf3" opacity=".7">
+    <circle cx="120" cy="110" r="4"/><circle cx="400" cy="80" r="3"/><circle cx="740" cy="300" r="3.6"/>
+  </g>
+</svg>

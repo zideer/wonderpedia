@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="指南针原理示意图：磁针沿地磁场排列，地磁轴与自转轴约有 11 度夹角">
+  <rect width="800" height="440" fill="#fdfaf3"/>
+  <g stroke="#e2dccd" stroke-width="1"><path d="M0 110h800M0 220h800M0 330h800M400 0v440"/></g>
+  <defs>
+    <marker id="cp-f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10z" fill="#2a6fd6"/></marker>
+  </defs>
+
+  <!-- 左：指南针 -->
+  <g stroke="#2a6fd6" stroke-width="2" stroke-dasharray="7 8" fill="none" opacity=".55">
+    <path d="M96 372V68" marker-end="url(#cp-f)"/>
+    <path d="M200 372V68" marker-end="url(#cp-f)"/>
+    <path d="M304 372V68" marker-end="url(#cp-f)"/>
+  </g>
+  <circle cx="200" cy="216" r="112" fill="#f7f2e4" stroke="#b9a179" stroke-width="3"/>
+  <circle cx="200" cy="216" r="98" fill="#fdfaf3" stroke="#d8c9a8" stroke-width="1.6"/>
+  <g stroke="#b9a179" stroke-width="1.6">
+    <path d="M200 104v10M200 318v10M88 216h10M302 216h10"/>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#123a63" text-anchor="middle">
+    <text x="200" y="130">北</text>
+    <text x="200" y="316">南</text>
+    <text x="118" y="221">西</text>
+    <text x="282" y="221">东</text>
+  </g>
+  <g>
+    <path d="M200 140 216 216 200 236 184 216Z" fill="#ea6a4b" stroke="#c2543a" stroke-width="1.6"/>
+    <path d="M200 292 216 216 200 236 184 216Z" fill="#2a6fd6" stroke="#1d5aa8" stroke-width="1.6"/>
+    <circle cx="200" cy="216" r="6" fill="#123a63"/>
+  </g>
+  <text x="200" y="358" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#123a63">磁针沿地磁场方向排列</text>
+  <text x="60" y="400" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#2a6fd6">虚线：地磁场方向（示意）</text>
+
+  <!-- 右：地磁轴与自转轴 -->
+  <circle cx="600" cy="230" r="110" fill="#cfe4f7" stroke="#7aa8cc" stroke-width="2.4"/>
+  <path d="M540 300c14-26 40-30 62-16 18 12 36 10 54-6 6 26-10 40-30 40-30 0-58-6-86-18z" fill="#a8d5a2"/>
+  <path d="M600 108V352" stroke="#123a63" stroke-width="2" stroke-dasharray="7 6" fill="none"/>
+  <path d="M621 122 579 338" stroke="#c2543a" stroke-width="2" stroke-dasharray="7 6" fill="none"/>
+  <g fill="#123a63"><circle cx="600" cy="108" r="4"/><circle cx="600" cy="352" r="4"/></g>
+  <g fill="#c2543a"><circle cx="621" cy="122" r="4"/><circle cx="579" cy="338" r="4"/></g>
+  <path d="M600 110A120 120 0 0 1 623 112" stroke="#c2543a" stroke-width="1.8" fill="none"/>
+
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="600" y="92" text-anchor="middle" font-size="12.5" fill="#123a63">北极（地理）</text>
+    <text x="648" y="152" font-size="12.5" fill="#c2543a">地磁北极</text>
+    <text x="648" y="168" font-size="9.5" fill="#8b98a8">其实是磁场的 S 极</text>
+    <text x="540" y="300" text-anchor="end" font-size="11.5" fill="#123a63">自转轴</text>
+    <text x="700" y="316" font-size="11.5" fill="#c2543a">地磁轴</text>
+    <text x="638" y="112" font-size="11" fill="#c2543a">11°</text>
+  </g>
+  <g stroke="#8b98a8" stroke-width="1.2" stroke-dasharray="4 4" fill="none">
+    <path d="M544 296 596 300"/>
+    <path d="M696 312 640 310"/>
+    <path d="M644 148 626 140"/>
+  </g>
+
+  <text x="400" y="430" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#8b98a8">磁针的 N 极被地磁北极吸引，所以能指向北方；两者相差的角度叫磁偏角</text>
+</svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="陆上丝绸之路路线示意图：长安、河西走廊、敦煌、西域、中亚至地中海">
+  <rect width="800" height="440" fill="#f4eddb"/>
+
+  <!-- 地中海 -->
+  <path d="M700 118h100v244H708c-22-26-30-66-26-110 4-48 10-98 18-134z" fill="#bfe0ef"/>
+  <g stroke="#93c6de" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M716 200c10-6 20 6 30 0s20 6 30 0"/>
+    <path d="M712 236c10-6 20 6 30 0s20 6 30 0"/>
+    <path d="M716 272c10-6 20 6 30 0s20 6 30 0"/>
+  </g>
+  <text x="756" y="108" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#12557d">地中海</text>
+
+  <!-- 天山 -->
+  <g fill="#cfc6b4">
+    <path d="M300 158l34-52 34 52zM360 158l38-58 38 58zM424 158l34-48 34 48zM486 158l38-56 38 56zM548 158l34-50 34 50zM604 158l36-54 36 54z"/>
+  </g>
+  <g fill="#f7f4ec">
+    <path d="M334 106l10 16h-20zM398 100l11 18h-22zM458 110l9 16h-18zM524 102l11 18h-22zM582 108l10 16h-20zM640 104l11 18h-22z"/>
+  </g>
+  <text x="470" y="82" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#8a7a5c">天山</text>
+
+  <!-- 昆仑山 -->
+  <g fill="#c8bfa9">
+    <path d="M220 404l40-56 40 56zM300 404l44-60 44 60zM392 404l40-54 40 54zM470 404l44-58 44 58z"/>
+  </g>
+  <text x="330" y="390" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#8a7a5c">昆仑山</text>
+
+  <!-- 沙漠纹 -->
+  <g stroke="#e0d3b4" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M400 300c14-8 28 8 42 0s28 8 42 0"/>
+    <path d="M420 322c14-8 28 8 42 0s28 8 42 0"/>
+    <path d="M180 186c12-7 24 7 36 0s24 7 36 0"/>
+  </g>
+
+  <!-- 路线 -->
+  <path d="M110 296 200 268 258 250 330 224 450 198 600 178 700 206" fill="none" stroke="#ea6a4b" stroke-width="3.4" stroke-dasharray="10 7" stroke-linecap="round"/>
+  <g fill="#ea6a4b" stroke="#fdfaf3" stroke-width="2">
+    <circle cx="200" cy="268" r="5"/><circle cx="258" cy="250" r="5"/><circle cx="330" cy="224" r="5"/>
+    <circle cx="450" cy="198" r="5"/><circle cx="600" cy="178" r="5"/>
+  </g>
+  <path d="M700 206l16-4-6 15z" fill="#ea6a4b"/>
+
+  <!-- 长安 -->
+  <g>
+    <rect x="76" y="284" width="30" height="24" fill="#e3d5b8" stroke="#8a6544" stroke-width="2"/>
+    <g fill="#cbb894" stroke="#8a6544" stroke-width="1.2">
+      <rect x="76" y="278" width="8" height="7"/><rect x="87" y="278" width="8" height="7"/><rect x="98" y="278" width="8" height="7"/>
+    </g>
+    <rect x="85" y="294" width="12" height="14" fill="#6b5648"/>
+  </g>
+  <text x="72" y="334" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#123a63">长安</text>
+  <text x="72" y="350" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#8b98a8">今西安 · 起点</text>
+
+  <!-- 标注 -->
+  <g stroke="#8b98a8" stroke-width="1.3" stroke-dasharray="4 4" fill="none">
+    <path d="M232 312 232 272"/>
+    <path d="M470 258 452 208"/>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#123a63">
+    <text x="200" y="318" font-size="12">河西走廊</text>
+    <text x="330" y="252" font-size="12" text-anchor="middle">敦煌</text>
+    <text x="330" y="268" font-size="9.5" text-anchor="middle" fill="#8b98a8">莫高窟</text>
+    <text x="450" y="184" font-size="12" text-anchor="middle">西域</text>
+    <text x="600" y="164" font-size="12" text-anchor="middle">中亚</text>
+  </g>
+
+  <!-- 货物往来 -->
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5">
+    <text x="40" y="54" fill="#b5741f">丝绸、瓷器、造纸术 → 向西</text>
+    <text x="40" y="80" fill="#2f8f62">← 葡萄、胡桃、良马、香料 向东</text>
+  </g>
+  <g fill="#b5741f" opacity=".85">
+    <ellipse cx="150" cy="140" rx="20" ry="9"/>
+    <path d="M132 136c2-9 7-9 9 0 2-9 7-9 9 0z"/>
+    <path d="M168 134c5-5 9-12 8-19 4 0 7 3 7 7l-3 2c0 7-4 12-9 14z"/>
+    <path d="M138 148v12M146 148v12M158 148v12M164 148v12" stroke="#b5741f" stroke-width="2.4"/>
+  </g>
+  <text x="196" y="146" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#8a7a5c">商队</text>
+
+  <text x="400" y="430" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#8b98a8">商队往返运送货物，也把技术、宗教和艺术带到了远方</text>
+</svg>

@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 440" role="img" aria-label="七步洗手法示意图：内、外、夹、弓、立、大、腕七步，每步搓洗二十秒">
+  <rect width="800" height="440" fill="#fdfaf3"/>
+  <text x="400" y="30" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" fill="#123a63">七步洗手法：每一步都要搓到</text>
+
+  <defs>
+    <g id="hn-hand">
+      <rect x="-23" y="-2" width="46" height="42" rx="12"/>
+      <rect x="-21.5" y="-30" width="9.5" height="30" rx="4.75"/>
+      <rect x="-10.5" y="-34" width="9.5" height="34" rx="4.75"/>
+      <rect x="0.5" y="-32" width="9.5" height="32" rx="4.75"/>
+      <rect x="11.5" y="-26" width="9.5" height="26" rx="4.75"/>
+      <rect x="-14" y="40" width="28" height="14" rx="6"/>
+      <rect x="-32" y="4" width="10" height="26" rx="5" transform="rotate(-30 -27 17)"/>
+    </g>
+    <marker id="hn-m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#ea6a4b"/>
+    </marker>
+  </defs>
+
+  <!-- 第 1 步 内 -->
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="30" y="50" width="180" height="160" rx="14" fill="#fffdf7" stroke="#e8e0cf"/>
+    <circle cx="52" cy="72" r="12" fill="#123a63"/>
+    <text x="52" y="76.5" text-anchor="middle" font-size="12" fill="#ffffff">1</text>
+    <text x="72" y="77" font-size="13" fill="#123a63">内</text>
+    <g transform="translate(120 142) scale(.86)">
+      <use xlink:href="#hn-hand" fill="#f0d8b8" stroke="#b98a5c" stroke-width="1.8"/>
+      <rect x="-24" y="-34" width="48" height="74" rx="14" fill="#ea6a4b" opacity=".36"/>
+      <path d="M-46 -18Q-58 4 -46 24M46 24Q58 4 46 -18" fill="none" stroke="#ea6a4b" stroke-width="2.2" stroke-linecap="round" marker-end="url(#hn-m)"/>
+    </g>
+    <text x="120" y="198" text-anchor="middle" font-size="9.5" fill="#5a6b80">掌心相对，手指并拢互搓</text>
+  </g>
+
+  <!-- 第 2 步 外 -->
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="220" y="50" width="180" height="160" rx="14" fill="#fffdf7" stroke="#e8e0cf"/>
+    <circle cx="242" cy="72" r="12" fill="#123a63"/>
+    <text x="242" y="76.5" text-anchor="middle" font-size="12" fill="#ffffff">2</text>
+    <text x="262" y="77" font-size="13" fill="#123a63">外</text>
+    <g transform="translate(310 142) scale(.86)">
+      <g transform="scale(-1 1)">
+        <use xlink:href="#hn-hand" fill="#f0d8b8" stroke="#b98a5c" stroke-width="1.8"/>
+        <rect x="-24" y="-34" width="48" height="74" rx="14" fill="#ea6a4b" opacity=".36"/>
+      </g>
+      <path d="M-46 -18Q-58 4 -46 24M46 24Q58 4 46 -18" fill="none" stroke="#ea6a4b" stroke-width="2.2" stroke-linecap="round" marker-end="url(#hn-m)"/>
+    </g>
+    <text x="310" y="198" text-anchor="middle" font-size="9.5" fill="#5a6b80">手心搓手背，沿指缝</text>
+  </g>
+
+  <!-- 第 3 步 夹 -->
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="410" y="50" width="180" height="160" rx="14" fill="#fffdf7" stroke="#e8e0cf"/>
+    <circle cx="432" cy="72" r="12" fill="#123a63"/>
+    <text x="432" y="76.5" text-anchor="middle" font-size="12" fill="#ffffff">3</text>
+    <text x="452" y="77" font-size="13" fill="#123a63">夹</text>
+    <g transform="translate(500 142) scale(.86)">
+      <use xlink:href="#hn-hand" fill="#f0d8b8" stroke="#b98a5c" stroke-width="1.8"/>
+      <rect x="-23.5" y="-34" width="47" height="34" rx="10" fill="#ea6a4b" opacity=".4"/>
+      <path d="M-46 -18Q-58 4 -46 24M46 24Q58 4 46 -18" fill="none" stroke="#ea6a4b" stroke-width="2.2" stroke-linecap="round" marker-end="url(#hn-m)"/>
+    </g>
+    <text x="500" y="198" text-anchor="middle" font-size="9.5" fill="#5a6b80">掌心相对，手指交叉</text>
+  </g>
+
+  <!-- 第 4 步 弓 -->
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="600" y="50" width="180" height="160" rx="14" fill="#fffdf7" stroke="#e8e0cf"/>
+    <circle cx="622" cy="72" r="12" fill="#123a63"/>
+    <text x="622" y="76.5" text-anchor="middle" font-size="12" fill="#ffffff">4</text>
+    <text x="642" y="77" font-size="13" fill="#123a63">弓</text>
+    <g transform="translate(690 142) scale(.86)">
+      <use xlink:href="#hn-hand" fill="#f0d8b8" stroke="#b98a5c" stroke-width="1.8"/>
+      <rect x="-23" y="-26" width="46" height="26" rx="9" fill="#ea6a4b" opacity=".4"/>
+      <path d="M-46 -18Q-58 4 -46 24M46 24Q58 4 46 -18" fill="none" stroke="#ea6a4b" stroke-width="2.2" stroke-linecap="round" marker-end="url(#hn-m)"/>
+    </g>
+    <text x="690" y="198" text-anchor="middle" font-size="9.5" fill="#5a6b80">弯手指，关节在掌心转</text>
+  </g>
+
+  <!-- 第 5 步 立 -->
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="30" y="222" width="180" height="160" rx="14" fill="#fffdf7" stroke="#e8e0cf"/>
+    <circle cx="52" cy="244" r="12" fill="#123a63"/>
+    <text x="52" y="248.5" text-anchor="middle" font-size="12" fill="#ffffff">5</text>
+    <text x="72" y="249" font-size="13" fill="#123a63">立</text>
+    <g transform="translate(120 314) scale(.86)">
+      <use xlink:href="#hn-hand" fill="#f0d8b8" stroke="#b98a5c" stroke-width="1.8"/>
+      <g fill="#ea6a4b" opacity=".45">
+        <circle cx="-16.8" cy="-31" r="5"/>
+        <circle cx="-5.8" cy="-34" r="5"/>
+        <circle cx="5.3" cy="-32" r="5"/>
+        <circle cx="16.3" cy="-26" r="5"/>
+        <ellipse cx="0" cy="18" rx="15" ry="11"/>
+      </g>
+      <path d="M-46 -18Q-58 4 -46 24M46 24Q58 4 46 -18" fill="none" stroke="#ea6a4b" stroke-width="2.2" stroke-linecap="round" marker-end="url(#hn-m)"/>
+    </g>
+    <text x="120" y="370" text-anchor="middle" font-size="9.5" fill="#5a6b80">指尖并拢，在掌心转</text>
+  </g>
+
+  <!-- 第 6 步 大 -->
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="220" y="222" width="180" height="160" rx="14" fill="#fffdf7" stroke="#e8e0cf"/>
+    <circle cx="242" cy="244" r="12" fill="#123a63"/>
+    <text x="242" y="248.5" text-anchor="middle" font-size="12" fill="#ffffff">6</text>
+    <text x="262" y="249" font-size="13" fill="#123a63">大</text>
+    <g transform="translate(310 314) scale(.86)">
+      <use xlink:href="#hn-hand" fill="#f0d8b8" stroke="#b98a5c" stroke-width="1.8"/>
+      <rect x="-32" y="4" width="10" height="26" rx="5" transform="rotate(-30 -27 17)" fill="#ea6a4b" opacity=".45"/>
+      <path d="M-44 0Q-52 14 -38 22" fill="none" stroke="#ea6a4b" stroke-width="2.2" stroke-linecap="round" marker-end="url(#hn-m)"/>
+    </g>
+    <text x="310" y="370" text-anchor="middle" font-size="9.5" fill="#5a6b80">握住拇指，旋转搓洗</text>
+  </g>
+
+  <!-- 第 7 步 腕 -->
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="410" y="222" width="180" height="160" rx="14" fill="#fffdf7" stroke="#e8e0cf"/>
+    <circle cx="432" cy="244" r="12" fill="#123a63"/>
+    <text x="432" y="248.5" text-anchor="middle" font-size="12" fill="#ffffff">7</text>
+    <text x="452" y="249" font-size="13" fill="#123a63">腕</text>
+    <g transform="translate(500 314) scale(.86)">
+      <use xlink:href="#hn-hand" fill="#f0d8b8" stroke="#b98a5c" stroke-width="1.8"/>
+      <rect x="-14" y="39" width="28" height="16" rx="7" fill="#ea6a4b" opacity=".45"/>
+      <path d="M-30 38Q-40 56 -20 60M30 38Q40 56 20 60" fill="none" stroke="#ea6a4b" stroke-width="2.2" stroke-linecap="round" marker-end="url(#hn-m)"/>
+    </g>
+    <text x="500" y="370" text-anchor="middle" font-size="9.5" fill="#5a6b80">握住手腕，转动搓洗</text>
+  </g>
+
+  <!-- 计时 -->
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="600" y="222" width="180" height="160" rx="14" fill="#fffdf7" stroke="#e8e0cf"/>
+    <circle cx="622" cy="244" r="11" fill="none" stroke="#ea6a4b" stroke-width="2"/>
+    <path d="M622 237V244L627 247" fill="none" stroke="#ea6a4b" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="640" y="249" font-size="13" fill="#123a63">计时</text>
+    <circle cx="690" cy="300" r="34" fill="#fdece7" stroke="#ea6a4b" stroke-width="4" stroke-dasharray="170 44" transform="rotate(-90 690 300)"/>
+    <text x="690" y="307" text-anchor="middle" font-size="18" fill="#d9542f">20 秒</text>
+    <text x="690" y="362" text-anchor="middle" font-size="9.5" fill="#5a6b80">≈ 唱两遍《生日歌》</text>
+  </g>
+
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#5a6b80" text-anchor="middle">
+    <text x="400" y="410">用流动水和肥皂搓洗，全程至少 20 秒；指缝、指尖、拇指和手腕最容易被漏掉。</text>
+    <text x="400" y="428" fill="#9aa9bb">洗完用干净毛巾或纸巾擦干，不要和别人共用毛巾。</text>
+  </g>
+</svg>

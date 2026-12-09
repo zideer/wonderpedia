@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="地球内部结构剖面图：地壳、地幔、外核、内核，标注深度与状态">
+  <rect width="800" height="440" fill="#fdfaf3"/>
+  <g stroke="#e2dccd" stroke-width="1"><path d="M0 110h800M0 220h800M0 330h800M200 0v440M400 0v440M600 0v440"/></g>
+
+  <!-- 圈层 -->
+  <g>
+    <circle cx="238" cy="220" r="158" fill="#7fbf8a" stroke="#123a63" stroke-width="1" stroke-opacity=".25"/>
+    <circle cx="238" cy="220" r="149" fill="#e0a06a" stroke="#123a63" stroke-width="1" stroke-opacity=".25"/>
+    <circle cx="238" cy="220" r="86" fill="#ef8b3c" stroke="#123a63" stroke-width="1" stroke-opacity=".25"/>
+    <circle cx="238" cy="220" r="30" fill="#fbd06a" stroke="#123a63" stroke-width="1" stroke-opacity=".25"/>
+  </g>
+  <!-- 地壳高亮环 -->
+  <circle cx="238" cy="220" r="153.5" fill="none" stroke="#2f8f62" stroke-width="1.2" stroke-dasharray="3 5"/>
+  <circle cx="238" cy="220" r="158" fill="none" stroke="#123a63" stroke-width="2.4"/>
+
+  <!-- 引线与标注 -->
+  <g stroke="#8b98a8" stroke-width="1.3" stroke-dasharray="4 4" fill="none">
+    <path d="M312 80 412 56"/>
+    <path d="M378 169 412 150"/>
+    <path d="M294 242 412 244"/>
+    <path d="M238 220 412 336"/>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <circle cx="412" cy="56" r="3" fill="#8b98a8"/>
+    <circle cx="412" cy="150" r="3" fill="#8b98a8"/>
+    <circle cx="412" cy="244" r="3" fill="#8b98a8"/>
+    <circle cx="412" cy="336" r="3" fill="#8b98a8"/>
+
+    <text x="424" y="52" font-size="14" fill="#2f8f62">地壳</text>
+    <text x="424" y="70" font-size="10.5" fill="#5a6b80">0–约 35 千米｜坚硬的岩石，我们生活在上面</text>
+
+    <text x="424" y="146" font-size="14" fill="#b5741f">地幔</text>
+    <text x="424" y="164" font-size="10.5" fill="#5a6b80">35–2900 千米｜高温岩石像沥青一样缓慢流动</text>
+
+    <text x="424" y="240" font-size="14" fill="#c2543a">外核</text>
+    <text x="424" y="258" font-size="10.5" fill="#5a6b80">2900–5150 千米｜液态铁镍，流动产生磁场</text>
+
+    <text x="424" y="332" font-size="14" fill="#b5741f">内核</text>
+    <text x="424" y="350" font-size="10.5" fill="#5a6b80">5150–6371 千米｜固态铁镍，温度可达 5000℃ 以上</text>
+  </g>
+
+  <!-- 图例 -->
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#8b98a8">
+    <text x="238" y="410" text-anchor="middle">各圈层厚度未按比例绘制</text>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#5a6b80">
+    <text x="60" y="62">深度标注</text>
+    <text x="60" y="78" fill="#8b98a8">单位：千米</text>
+  </g>
+</svg>

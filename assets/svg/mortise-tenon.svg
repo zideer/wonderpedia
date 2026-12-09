@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="榫卯插画：木构件的凹凸咬合">
+  <rect width="800" height="600" fill="#f6f0e4"/>
+  <g stroke="#c9b48d" stroke-width="2" opacity=".5">
+    <path d="M0 150h800M0 300h800M0 450h800M200 0v600M400 0v600M600 0v600"/>
+  </g>
+  <g transform="translate(400 320) rotate(-6)">
+    <rect x="-260" y="-96" width="300" height="96" rx="10" fill="#c98f56" stroke="#7a4f28" stroke-width="5"/>
+    <path d="M40-96h96v96h-96z" fill="#c98f56" stroke="#7a4f28" stroke-width="5"/>
+    <rect x="60" y="-64" width="56" height="64" fill="#f6f0e4" stroke="#7a4f28" stroke-width="4"/>
+    <rect x="-40" y="-190" width="96" height="300" rx="10" fill="#e0b07a" stroke="#7a4f28" stroke-width="5"/>
+    <path d="M-40-20h40v60h-40z" fill="#f6f0e4" stroke="#7a4f28" stroke-width="4"/>
+    <path d="M20-70h40v40H20z" fill="#a9713f" stroke="#7a4f28" stroke-width="4"/>
+    <path d="M84-60v48M84 20v40" stroke="#7a4f28" stroke-width="3" opacity=".5"/>
+  </g>
+  <g fill="#2f8f62">
+    <path d="M100 480c0-40 12-68 34-84 2 38-10 68-34 84z"/>
+    <path d="M680 470c0-36 12-62 32-78 2 34-10 62-32 78z"/>
+  </g>
+  <g fill="#7a4f28" opacity=".35">
+    <circle cx="180" cy="170" r="5"/><circle cx="640" cy="200" r="4"/><circle cx="660" cy="420" r="6"/>
+  </g>
+  <g stroke="#7a4f28" stroke-width="3" opacity=".3">
+    <path d="M110 520h90M600 530h100"/>
+  </g>
+</svg>

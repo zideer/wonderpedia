@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="恐龙时代时间轴与两大类恐龙示意图：三叠纪、侏罗纪、白垩纪">
+  <rect width="800" height="440" fill="#fdfaf3"/>
+  <g stroke="#e2dccd" stroke-width="1"><path d="M0 110h800M0 220h800M0 330h800M200 0v440M400 0v440M600 0v440"/></g>
+
+  <!-- 时间轴 -->
+  <text x="84" y="94" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#8b98a8">中生代开始</text>
+  <text x="400" y="94" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#123a63">中生代 · 恐龙时代</text>
+  <text x="716" y="94" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#c2543a">小行星撞击，非鸟恐龙灭绝</text>
+  <g>
+    <rect x="80" y="112" width="175" height="56" fill="#b5741f"/>
+    <rect x="255" y="112" width="193" height="56" fill="#2f8f62"/>
+    <rect x="448" y="112" width="272" height="56" fill="#0f8b8d"/>
+    <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" fill="#ffffff" text-anchor="middle">
+      <text x="167" y="147">三叠纪</text>
+      <text x="351" y="147">侏罗纪</text>
+      <text x="584" y="147">白垩纪</text>
+    </g>
+  </g>
+  <g stroke="#123a63" stroke-width="1.4" opacity=".5">
+    <path d="M255 112v56M448 112v56"/>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#5a6b80" text-anchor="middle">
+    <text x="80" y="190">2.52 亿年前</text>
+    <text x="255" y="190">2.01 亿年前</text>
+    <text x="448" y="190">1.45 亿年前</text>
+    <text x="720" y="190">6600 万年前</text>
+  </g>
+  <path d="M724 142h36" stroke="#8b98a8" stroke-width="1.6" marker-end="url(#dn-a)" fill="none"/>
+  <defs><marker id="dn-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8b98a8"/></marker></defs>
+  <text x="764" y="146" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#8b98a8">现在</text>
+
+  <!-- 两大类别 -->
+  <rect x="60" y="222" width="330" height="184" rx="12" fill="#f6f3ea" stroke="#e2dccd" stroke-width="1.5"/>
+  <rect x="410" y="222" width="330" height="184" rx="12" fill="#f6f3ea" stroke="#e2dccd" stroke-width="1.5"/>
+  <text x="78" y="252" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" fill="#b5741f">蜥臀目：骨盆像蜥蜴</text>
+  <text x="428" y="252" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" fill="#2f8f62">鸟臀目：骨盆像鸟</text>
+
+  <!-- 兽脚类足迹 -->
+  <g transform="translate(100 292)" stroke="#b5741f" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M-9-10-4 2M0-13V2M9-10 4 2"/>
+    <path d="M-5 5h10" stroke-width="4.5"/>
+  </g>
+  <text x="128" y="288" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#123a63">兽脚类：霸王龙、迅猛龙，鸟类是它们的后代</text>
+  <text x="128" y="304" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#8b98a8">两足行走，多数是肉食者</text>
+
+  <!-- 蜥脚类 -->
+  <g transform="translate(100 350)" fill="#b5741f">
+    <ellipse cx="-2" cy="4" rx="10" ry="6"/>
+    <path d="M-8 2C-6-6 2-9 6-13c2-2 5-2 6 0 1 2-2 4-4 4-4 0-6 4-6 8" stroke="#b5741f" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M-12 5l-13 7 13-3z"/>
+    <path d="M-6 10v5M4 10v5" stroke="#b5741f" stroke-width="2.4"/>
+  </g>
+  <text x="128" y="346" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#123a63">蜥脚类：梁龙、腕龙，长脖子吃高处树叶</text>
+  <text x="128" y="362" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#8b98a8">四足行走，体型最大的陆生动物</text>
+
+  <!-- 角龙 -->
+  <g transform="translate(450 292)" fill="#2f8f62">
+    <path d="M-14 0c0-13 13-18 22-11 4 3 5 8 2 11-6 6-18 6-24 0z"/>
+    <path d="M9-2l9 1M7-6l8-4" stroke="#2f8f62" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="12" cy="2" r="1.6" fill="#123a63"/>
+  </g>
+  <text x="478" y="288" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#123a63">角龙类：三角龙的颈盾和角用来防御</text>
+  <text x="478" y="304" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#8b98a8">吃植物的“装甲兵”</text>
+
+  <!-- 剑龙 -->
+  <g transform="translate(450 350)" fill="#2f8f62">
+    <path d="M-16 4c0-6 6-10 14-10s14 4 14 10z"/>
+    <path d="M-12 0l3-9 3 9zM-4 0l3-11 3 11zM4 0l3-8 3 8z" fill="#7ecb8f"/>
+    <path d="M-16 4h32" stroke="#2f8f62" stroke-width="2"/>
+    <path d="M14 2l8-8M14 4l9 2" stroke="#2f8f62" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <text x="478" y="346" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#123a63">剑龙、甲龙：背板与尾锤用来防身</text>
+  <text x="478" y="362" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#8b98a8">骨盆结构不同，是分类的重要依据</text>
+
+  <text x="400" y="430" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#8b98a8">恐龙并没有全部消失：鸟类就是兽脚类恐龙延续至今的一支</text>
+</svg>

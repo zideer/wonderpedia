@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# 搜索类页面无需收录
+Disallow: /wonderpedia/404.html
+
+Sitemap: https://yuxinrun.github.io/wonderpedia/sitemap.xml

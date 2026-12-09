@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="生活与社会图标：房子与爱心">
+  <path d="M10 30 32 12l22 18" fill="none" stroke="#d9691f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16 28v24h32V28" fill="#fdeadb" stroke="#d9691f" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M32 43c-6-4-9-7-9-11 0-3 2-5 5-5 2 0 3 1 4 3 1-2 2-3 4-3 3 0 5 2 5 5 0 4-3 7-9 11z" fill="#ea6a4b"/>
+  <path d="M40 18V12h5v10" fill="none" stroke="#d9691f" stroke-width="3" stroke-linejoin="round"/>
+</svg>

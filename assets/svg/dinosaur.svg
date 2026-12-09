@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="恐龙插画：长颈恐龙、火山与蕨类植物">
+  <rect width="800" height="600" fill="#f3ecd7"/>
+  <circle cx="650" cy="120" r="56" fill="#ea8c54" opacity=".85"/>
+  <path d="M520 400 610 240 700 400z" fill="#6b7f8f"/>
+  <path d="M596 286l14-46 16 46z" fill="#8fa3b2"/>
+  <path d="M610 240l-10 24c6 6 14 6 20 0z" fill="#ea6a4b"/>
+  <g fill="#ea6a4b" opacity=".25">
+    <circle cx="610" cy="200" r="16"/><circle cx="634" cy="176" r="11"/><circle cx="590" cy="170" r="9"/>
+  </g>
+  <path d="M0 470c120-40 220 10 340-10s220-50 460-10v150H0z" fill="#b9cfa0"/>
+  <path d="M0 520c180-40 320 20 520-10s200-20 280 0v90H0z" fill="#93b077"/>
+  <g transform="translate(300 380)">
+    <path d="M-140 60c10-40 60-56 110-50 30 4 40-30 30-70-8-32 4-56 26-56 24 0 34 26 26 60-8 30-4 56 16 62 30 10 44 34 34 62-12 32-60 44-124 40-70-4-124-22-118-48z" fill="#2f8f62"/>
+    <path d="M-140 60c10-40 60-56 110-50" fill="none" stroke="#1f6b48" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-126 66c-14 30-10 52 4 64M-40 84c-6 26 0 44 10 54M40 76c6 24 2 42-8 54" stroke="#1f6b48" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="80" cy="-98" r="5" fill="#123a63"/>
+  </g>
+  <g fill="#2f8f62">
+    <path d="M60 520c0-70 20-116 56-140-4 66-22 112-56 140z"/>
+    <path d="M100 530c-2-48 12-84 36-104 0 46-12 82-36 104z"/>
+    <path d="M690 520c0-56 16-94 44-114-2 54-18 92-44 114z"/>
+    <path d="M146 470c30-8 46-30 48-56-30 4-48 22-48 56z"/>
+  </g>
+  <g fill="#123a63" opacity=".18">
+    <circle cx="150" cy="120" r="4"/><circle cx="420" cy="90" r="3"/><circle cx="740" cy="260" r="5"/>
+  </g>
+</svg>

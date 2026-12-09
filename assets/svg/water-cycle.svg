@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="水循环插画：太阳、海洋、云、降雨与山脉">
+  <rect width="800" height="600" fill="#eaf5fd"/>
+  <circle cx="128" cy="120" r="50" fill="#f5b429"/>
+  <g stroke="#f5b429" stroke-width="5" stroke-linecap="round">
+    <path d="M128 40v-16M128 200v16M48 120H32M208 120h16"/>
+  </g>
+  <path d="M0 470c120-56 240-16 360-40s300-10 440 20v150H0z" fill="#8fd0f5"/>
+  <path d="M0 470c120-56 240-16 360-40s300-10 440 20" fill="none" stroke="#2a8fd8" stroke-width="4"/>
+  <path d="M470 430 590 250l130 180z" fill="#2f6b9e"/>
+  <path d="M548 322l42-72 44 74-30-12-16 22-18-20z" fill="#eaf5fd"/>
+  <g fill="#fdfaf3" stroke="#c3dcef" stroke-width="3">
+    <path d="M190 250c0-24 20-44 44-44 9 0 18 3 24 8 8-14 23-24 40-24 26 0 47 21 47 47 0 5-1 9-2 13H192c-1-2-2-4-2-6z"/>
+    <path d="M500 180c0-18 15-33 33-33 7 0 13 2 18 6 6-10 17-17 30-17 19 0 34 15 34 34 0 3-1 6-2 9h-112c-1-2-1-4-1-5z" opacity=".8"/>
+  </g>
+  <g stroke="#2a8fd8" stroke-width="4" stroke-linecap="round">
+    <path d="M210 290v18M238 290v26M266 290v18M294 290v26M322 290v18"/>
+    <path d="M526 226v14M552 226v22M578 226v14"/>
+  </g>
+  <g fill="#2f8f62">
+    <path d="M60 470c0-46 16-78 44-96-2 44-16 78-44 96z"/>
+    <path d="M100 474c0-32 12-56 34-68-2 32-14 56-34 68z"/>
+    <path d="M720 470c0-50 16-84 46-102-2 46-18 82-46 102z"/>
+  </g>
+  <path d="M340 500c40-10 70 0 90 26" fill="none" stroke="#fdfaf3" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="火山插画：喷发中的火山与熔岩流">
+  <rect width="800" height="600" fill="#f6e9dc"/>
+  <circle cx="160" cy="140" r="54" fill="#f5b429"/>
+  <path d="M0 470h800v130H0z" fill="#d8c3a9"/>
+  <path d="M120 470 360 170l260 300z" fill="#5c5348"/>
+  <path d="M360 170l52 72-30 20-28-24-36 30-18-22z" fill="#ea6a4b"/>
+  <path d="M300 300c-14 60 6 100 40 130-10-40 0-72 30-100-18 4-42-8-70-30z" fill="#ea6a4b" opacity=".9"/>
+  <g fill="#9b8b79">
+    <ellipse cx="240" cy="420" rx="40" ry="16"/><ellipse cx="470" cy="440" rx="52" ry="18"/>
+  </g>
+  <g fill="#8b8175" opacity=".7">
+    <circle cx="360" cy="110" r="26"/><circle cx="420" cy="70" r="18"/><circle cx="310" cy="60" r="14"/>
+    <circle cx="480" cy="120" r="22"/><circle cx="250" cy="110" r="12"/>
+  </g>
+  <path d="M360 180c-6-50 4-80 20-100M360 180c14-40 34-60 56-70" stroke="#ea6a4b" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <g fill="#c96a35" opacity=".55">
+    <circle cx="180" cy="470" r="10"/><circle cx="520" cy="500" r="14"/><circle cx="640" cy="480" r="8"/>
+  </g>
+  <g stroke="#fdfaf3" stroke-width="4" opacity=".35">
+    <path d="M60 520h90M660 540h80"/>
+  </g>
+</svg>

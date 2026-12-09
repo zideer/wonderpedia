@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="光的色散插画：白光通过三棱镜分解为彩虹色">
+  <rect width="800" height="600" fill="#f2f8fd"/>
+  <circle cx="690" cy="110" r="46" fill="#f5b429"/>
+  <path d="M40 300h250" stroke="#fdfaf3" stroke-width="10" stroke-linecap="round"/>
+  <path d="M40 300h250" stroke="#123a63" stroke-width="2" stroke-dasharray="8 8" opacity=".5"/>
+  <path d="M300 190 430 420H170z" fill="#dceefb" stroke="#2a8fd8" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M300 190 300 420" stroke="#8fd0f5" stroke-width="3" opacity=".7"/>
+  <g opacity=".92">
+    <path d="M392 300 600 210v34L402 322z" fill="#ea6a4b"/>
+    <path d="M400 314 612 258v30L406 336z" fill="#f5b429"/>
+    <path d="M404 330 620 300v26L408 348z" fill="#7ecb8f"/>
+    <path d="M406 344 624 338v24L408 362z" fill="#2a8fd8"/>
+    <path d="M406 358 624 372v24L408 376z" fill="#4d5fd0"/>
+    <path d="M404 372 620 404v26L402 390z" fill="#8b5bd6"/>
+  </g>
+  <g fill="#123a63" opacity=".2">
+    <circle cx="120" cy="140" r="4"/><circle cx="660" cy="480" r="5"/><circle cx="720" cy="260" r="3"/>
+  </g>
+  <text x="400" y="530" text-anchor="middle" fill="#123a63" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" letter-spacing="6" opacity=".65">白光 · 色散</text>
+</svg>

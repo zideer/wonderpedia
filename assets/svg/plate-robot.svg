@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="机器人视觉流程示意图：摄像头获取像素、神经网络提取特征、输出识别结果">
+  <rect width="800" height="440" fill="#fdfaf3"/>
+  <g stroke="#e2dccd" stroke-width="1"><path d="M0 110h800M0 220h800M0 330h800M200 0v440M400 0v440M600 0v440"/></g>
+  <defs>
+    <marker id="rb-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8b98a8"/></marker>
+    <linearGradient id="rb-px" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef4f8"/><stop offset="1" stop-color="#43566a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 摄像头 -->
+  <g>
+    <rect x="94" y="168" width="22" height="13" rx="3" fill="#b8c8d6" stroke="#6a7d95" stroke-width="1.6"/>
+    <rect x="74" y="180" width="72" height="44" rx="7" fill="#dbe6ef" stroke="#6a7d95" stroke-width="2"/>
+    <circle cx="110" cy="202" r="14" fill="#fdfaf3" stroke="#123a63" stroke-width="2.4"/>
+    <circle cx="110" cy="202" r="5" fill="#123a63"/>
+  </g>
+
+  <!-- 像素矩阵 -->
+  <rect x="230" y="150" width="100" height="100" fill="url(#rb-px)" stroke="#6a7d95" stroke-width="1.6"/>
+  <g stroke="#fdfaf3" stroke-width="1.2">
+    <path d="M250 150v100M270 150v100M290 150v100M310 150v100"/>
+    <path d="M230 170h100M230 190h100M230 210h100M230 230h100"/>
+  </g>
+
+  <!-- 神经网络 -->
+  <g stroke="#a8bdcb" stroke-width="1" fill="none">
+    <path d="M420 145L480 145M420 145L480 185M420 145L480 225M420 145L480 265M420 185L480 145M420 185L480 185M420 185L480 225M420 185L480 265M420 225L480 145M420 225L480 185M420 225L480 225M420 225L480 265M420 265L480 145M420 265L480 185M420 265L480 225M420 265L480 265"/>
+    <path d="M480 145L540 185M480 145L540 225M480 185L540 185M480 185L540 225M480 225L540 185M480 225L540 225M480 265L540 185M480 265L540 225"/>
+  </g>
+  <g fill="#cfe4f7" stroke="#2a6fd6" stroke-width="1.8">
+    <circle cx="420" cy="145" r="9"/><circle cx="420" cy="185" r="9"/><circle cx="420" cy="225" r="9"/><circle cx="420" cy="265" r="9"/>
+    <circle cx="480" cy="145" r="9"/><circle cx="480" cy="185" r="9"/><circle cx="480" cy="225" r="9"/><circle cx="480" cy="265" r="9"/>
+  </g>
+  <g stroke-width="1.8">
+    <circle cx="540" cy="185" r="9" fill="#ea6a4b" stroke="#c2543a"/>
+    <circle cx="540" cy="225" r="9" fill="#eef2f6" stroke="#8b98a8"/>
+  </g>
+
+  <!-- 结果 -->
+  <rect x="620" y="158" width="140" height="86" rx="10" fill="#fdfaf3" stroke="#2f8f62" stroke-width="2.4"/>
+  <text x="690" y="198" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="20" fill="#123a63">猫</text>
+  <text x="690" y="224" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" fill="#2f8f62">98%</text>
+
+  <!-- 箭头 -->
+  <g stroke="#8b98a8" stroke-width="2" fill="none" marker-end="url(#rb-a)">
+    <path d="M160 202h42"/>
+    <path d="M338 202h40"/>
+    <path d="M552 205h54"/>
+  </g>
+
+  <!-- 标签 -->
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle">
+    <text x="110" y="120" font-size="11.5" fill="#5a6b80">摄像头</text>
+    <text x="280" y="120" font-size="11.5" fill="#5a6b80">像素矩阵</text>
+    <text x="480" y="120" font-size="11.5" fill="#5a6b80">神经网络</text>
+    <text x="690" y="120" font-size="11.5" fill="#5a6b80">识别结果</text>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#123a63">
+    <text x="110" y="292" font-size="12.5">① 拍摄</text>
+    <text x="280" y="292" font-size="12.5">② 变成数字</text>
+    <text x="480" y="292" font-size="12.5">③ 提取特征</text>
+    <text x="690" y="292" font-size="12.5">④ 输出判断</text>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-size="9.5" fill="#8b98a8">
+    <text x="110" y="310">光变成电信号</text>
+    <text x="280" y="310">每个格子一个 0~255 的数</text>
+    <text x="480" y="310">从边缘、形状到物体</text>
+    <text x="690" y="310">给出最可能的答案</text>
+  </g>
+
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-size="10.5" fill="#8b98a8">
+    <text x="400" y="392">网络中的连线表示“权重”，训练时看成千上万张图片，不断调整这些权重</text>
+    <text x="400" y="414">层数越多，能认出的特征就越复杂；但再聪明的模型，也只认识它学过的东西</text>
+  </g>
+</svg>

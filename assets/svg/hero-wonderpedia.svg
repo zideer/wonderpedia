@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" role="img" aria-label="科学探索主题插画：星球、望远镜、火箭与生长中的书本">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eaf5fd"/>
+      <stop offset="1" stop-color="#d8ecfa"/>
+    </linearGradient>
+    <linearGradient id="planet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#54aae4"/>
+      <stop offset="1" stop-color="#1d6fb5"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="760" height="760" rx="40" fill="url(#sky)"/>
+  <circle cx="380" cy="340" r="292" fill="#ffffff" opacity=".38"/>
+  <circle cx="380" cy="340" r="292" fill="none" stroke="#123a63" stroke-opacity=".08" stroke-width="2"/>
+
+  <!-- 轨道 -->
+  <ellipse cx="360" cy="350" rx="330" ry="252" fill="none" stroke="#123a63" stroke-opacity=".14" stroke-width="2" stroke-dasharray="3 12"/>
+  <ellipse cx="360" cy="350" rx="238" ry="178" fill="none" stroke="#123a63" stroke-opacity=".1" stroke-width="2"/>
+
+  <!-- 太阳 -->
+  <g stroke="#f5b429" stroke-width="7" stroke-linecap="round">
+    <path d="M620 62v22M620 216v22M543 150h22M675 150h22M566 96l15 15M659 189l15 15M674 96l-15 15M581 189l-15 15"/>
+  </g>
+  <circle cx="620" cy="150" r="54" fill="#f5b429"/>
+  <circle cx="620" cy="150" r="40" fill="#ffd166" opacity=".55"/>
+
+  <!-- 带环行星 -->
+  <g>
+    <circle cx="306" cy="252" r="94" fill="url(#planet)"/>
+    <path d="M222 226c26 12 54 18 84 18s58-6 84-18" fill="none" stroke="#8fd0f5" stroke-width="9" opacity=".55"/>
+    <path d="M230 292c24 14 50 21 76 21s52-7 76-21" fill="none" stroke="#0f4f85" stroke-width="8" opacity=".35"/>
+    <circle cx="276" cy="214" r="16" fill="#8fd0f5" opacity=".5"/>
+    <circle cx="332" cy="292" r="10" fill="#8fd0f5" opacity=".4"/>
+    <ellipse cx="306" cy="252" rx="158" ry="40" fill="none" stroke="#123a63" stroke-width="9" transform="rotate(-18 306 252)"/>
+    <ellipse cx="306" cy="252" rx="176" ry="50" fill="none" stroke="#fdfaf3" stroke-width="4" opacity=".7" transform="rotate(-18 306 252)"/>
+  </g>
+
+  <!-- 小卫星 -->
+  <circle cx="470" cy="118" r="21" fill="#fdfaf3"/>
+  <circle cx="464" cy="112" r="5" fill="#d8e2ec"/>
+  <circle cx="477" cy="124" r="3" fill="#d8e2ec"/>
+
+  <!-- 星点 -->
+  <g fill="#123a63" opacity=".7">
+    <path d="M96 210l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/>
+    <path d="M690 300l2.4 7 7 2.4-7 2.4-2.4 7-2.4-7-7-2.4 7-2.4z"/>
+    <path d="M520 60l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>
+    <circle cx="130" cy="120" r="4"/>
+    <circle cx="700" cy="420" r="4"/>
+  </g>
+
+  <!-- 云 -->
+  <g fill="#ffffff" opacity=".85">
+    <path d="M92 330c0-16 13-29 29-29 6 0 12 2 16 6 5-9 15-15 26-15 17 0 31 14 31 31 0 4-1 7-2 10H94c-1-1-2-2-2-3z"/>
+    <path d="M596 470c0-12 10-22 22-22 5 0 9 2 12 5 4-7 11-11 19-11 13 0 23 10 23 23 0 3-1 5-2 7h-72c-1-1-2-1-2-2z" opacity=".7"/>
+  </g>
+
+  <!-- 蝴蝶 -->
+  <g transform="translate(126 392) rotate(-12)">
+    <path d="M0 0c-18-26-42-28-46-10-4 16 16 30 40 24" fill="#ea6a4b" opacity=".9"/>
+    <path d="M0 0c18-26 42-28 46-10 4 16-16 30-40 24" fill="#f5b429" opacity=".9"/>
+    <path d="M0-2c-10 14-12 28-2 30" fill="none" stroke="#123a63" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- 山 -->
+  <path d="M-20 664 150 496 248 588 372 462 486 606 604 512 780 664V780H-20z" fill="#123a63" opacity=".94"/>
+  <path d="M-20 700 130 610 240 668 360 596 500 690 620 630 780 706V780H-20z" fill="#0b2747"/>
+  <path d="M120 540 150 496 182 528 168 536 152 522 138 540z" fill="#eaf5fd" opacity=".8"/>
+  <path d="M340 506 372 462 404 498 388 506 372 486 356 504z" fill="#eaf5fd" opacity=".7"/>
+
+  <!-- 望远镜 -->
+  <g>
+    <g stroke="#0b2747" stroke-width="7" stroke-linecap="round">
+      <path d="M208 584 176 686"/>
+      <path d="M208 584 250 682"/>
+      <path d="M208 584 214 690"/>
+    </g>
+    <g transform="translate(206 552) rotate(-34)">
+      <rect x="-78" y="-17" width="150" height="34" rx="14" fill="#fdfaf3" stroke="#123a63" stroke-width="6"/>
+      <rect x="44" y="-21" width="30" height="42" rx="8" fill="#f5b429" stroke="#123a63" stroke-width="6"/>
+      <circle cx="62" cy="0" r="7" fill="#123a63"/>
+      <rect x="-64" y="-9" width="52" height="18" rx="9" fill="#8fd0f5" opacity=".7"/>
+    </g>
+    <circle cx="208" cy="548" r="10" fill="#123a63"/>
+  </g>
+
+  <!-- 书本与嫩芽 -->
+  <g>
+    <path d="M300 682c34-18 68-18 100 0v-58c-32-18-66-18-100 0z" fill="#fdfaf3" stroke="#123a63" stroke-width="5"/>
+    <path d="M400 682c32-18 66-18 100 0v-58c-34-18-68-18-100 0z" fill="#fdfaf3" stroke="#123a63" stroke-width="5"/>
+    <path d="M400 624v58" stroke="#123a63" stroke-width="5"/>
+    <g stroke="#7ea2c2" stroke-width="3">
+      <path d="M318 646h56M318 660h56M426 646h56M426 660h56"/>
+    </g>
+    <path d="M400 626c0-30 4-52 12-68" fill="none" stroke="#2f8f62" stroke-width="5" stroke-linecap="round"/>
+    <path d="M412 570c-20-6-30-22-26-38 18 0 32 12 36 28" fill="#2f8f62"/>
+    <path d="M414 592c20-4 32-18 32-34-18-2-32 8-38 24" fill="#4fb37f"/>
+    <path d="M410 554c2-16 12-28 26-32 4 16-4 30-18 36" fill="#2f8f62"/>
+  </g>
+
+  <!-- 火箭 -->
+  <g transform="translate(628 412) rotate(22)">
+    <path d="M0 96c-10-18-14-34-14-50h28c0 16-4 32-14 50z" fill="#f5b429"/>
+    <path d="M0 78c-6-12-8-22-8-32h16c0 10-2 20-8 32z" fill="#ea6a4b"/>
+    <path d="M-20 20h40v34c0 8-6 14-14 14h-12c-8 0-14-6-14-14z" fill="#fdfaf3" stroke="#123a63" stroke-width="5"/>
+    <path d="M-20-24C-20-58-10-78 0-92c10 14 20 34 20 68v44h-40z" fill="#fdfaf3" stroke="#123a63" stroke-width="5"/>
+    <circle cx="0" cy="-6" r="11" fill="#8fd0f5" stroke="#123a63" stroke-width="4"/>
+    <path d="M-20-6-40 16v18l20-10zM20-6 40 16v18L20 24z" fill="#ea6a4b" stroke="#123a63" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M-8 68v14M0 70v20M8 68v14" stroke="#f5b429" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- 地面细节 -->
+  <g fill="#2f8f62">
+    <path d="M84 690c8-26 10-44 8-60 12 14 18 34 16 60z"/>
+    <path d="M110 694c4-20 12-34 24-44-2 18-8 34-16 44z"/>
+  </g>
+  <g stroke="#8fd0f5" stroke-width="4" stroke-linecap="round" opacity=".8">
+    <path d="M540 700h44M556 716h20M612 704h30"/>
+  </g>
+</svg>

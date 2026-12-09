@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="趣味知识图标：闪光星">
+  <path d="M30 10l5.6 13.4L49 29l-13.4 5.6L30 48l-5.6-13.4L11 29l13.4-5.6z" fill="#fdf3d8" stroke="#d4a017" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M48 40l2.6 6.4L57 49l-6.4 2.6L48 58l-2.6-6.4L39 49l6.4-2.6z" fill="#f5b429" stroke="#d4a017" stroke-width="2.4" stroke-linejoin="round"/>
+  <circle cx="48" cy="18" r="2.8" fill="#d4a017"/>
+  <circle cx="16" cy="47" r="2.4" fill="#d4a017"/>
+</svg>

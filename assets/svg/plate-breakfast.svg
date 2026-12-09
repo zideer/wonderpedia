@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="均衡早餐示意图：主食占一半，蛋白质与蔬果各占四分之一">
+  <rect width="800" height="440" fill="#fdfaf3"/>
+  <text x="400" y="52" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#123a63">把早餐的盘子分成三份</text>
+
+  <!-- 盘子 -->
+  <circle cx="240" cy="225" r="134" fill="none" stroke="#e2dccd" stroke-width="2"/>
+  <path d="M240 225 240 95A130 130 0 0 0 240 355Z" fill="#f7dfae" stroke="#fdfaf3" stroke-width="4"/>
+  <path d="M240 225 240 95A130 130 0 0 1 370 225Z" fill="#f8c2b0" stroke="#fdfaf3" stroke-width="4"/>
+  <path d="M240 225 370 225A130 130 0 0 1 240 355Z" fill="#c2e0ae" stroke="#fdfaf3" stroke-width="4"/>
+  <circle cx="240" cy="225" r="130" fill="none" stroke="#e8dcc4" stroke-width="1.6"/>
+
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#123a63">
+    <text x="184" y="222" font-size="15">主食</text>
+    <text x="184" y="246" font-size="12" fill="#8a6544">1/2</text>
+    <text x="298" y="168" font-size="12.5">蛋白质</text>
+    <text x="298" y="188" font-size="11" fill="#a05a45">1/4</text>
+    <text x="298" y="290" font-size="12.5">蔬果</text>
+    <text x="298" y="310" font-size="11" fill="#4a7a3a">1/4</text>
+  </g>
+
+  <!-- 说明 -->
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="430" y="98" width="15" height="15" rx="3" fill="#f7dfae" stroke="#e0c48a"/>
+    <text x="456" y="111" font-size="13" fill="#123a63">主食</text>
+    <text x="456" y="131" font-size="10.5" fill="#5a6b80">米饭、面条、全麦面包、燕麦</text>
+    <text x="456" y="149" font-size="10.5" fill="#8b98a8">提供能量，大脑和肌肉都靠它</text>
+
+    <rect x="430" y="202" width="15" height="15" rx="3" fill="#f8c2b0" stroke="#e0a08a"/>
+    <text x="456" y="215" font-size="13" fill="#123a63">蛋白质</text>
+    <text x="456" y="235" font-size="10.5" fill="#5a6b80">鸡蛋、牛奶、豆浆、瘦肉、鱼</text>
+    <text x="456" y="253" font-size="10.5" fill="#8b98a8">长身体、修补组织，也更耐饿</text>
+
+    <rect x="430" y="306" width="15" height="15" rx="3" fill="#c2e0ae" stroke="#9ec78a"/>
+    <text x="456" y="319" font-size="13" fill="#123a63">蔬果</text>
+    <text x="456" y="339" font-size="10.5" fill="#5a6b80">青菜、番茄、苹果、橙子</text>
+    <text x="456" y="357" font-size="10.5" fill="#8b98a8">维生素、矿物质和膳食纤维</text>
+  </g>
+
+  <text x="400" y="412" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#8b98a8">比例只是参考：一根油条加一杯含糖饮料，并不算一顿好早餐</text>
+</svg>

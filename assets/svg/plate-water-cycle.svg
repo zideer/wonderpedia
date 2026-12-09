@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="水循环示意图：海面蒸发、植物蒸腾、云的形成、降水、地表径流与地下水">
+  <rect width="800" height="440" fill="#eef7fc"/>
+  <defs>
+    <marker id="wc-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#2a8fd8"/></marker>
+  </defs>
+
+  <!-- 太阳 -->
+  <g>
+    <circle cx="712" cy="58" r="26" fill="#f5b429"/>
+    <g stroke="#f5b429" stroke-width="2.4" stroke-linecap="round">
+      <path d="M712 18v-8M712 98v8M672 58h-8M752 58h8M684 30l-6-6M740 86l6 6M740 30l6-6M684 86l-6 6"/>
+    </g>
+  </g>
+
+  <!-- 云 -->
+  <g fill="#ffffff" stroke="#d6e4ef" stroke-width="1.6">
+    <g><circle cx="392" cy="126" r="30"/><circle cx="428" cy="110" r="38"/><circle cx="466" cy="128" r="26"/><rect x="382" y="126" width="94" height="24" rx="12"/></g>
+    <g><circle cx="252" cy="94" r="20"/><circle cx="280" cy="82" r="26"/><circle cx="308" cy="96" r="18"/><rect x="244" y="94" width="72" height="18" rx="9"/></g>
+  </g>
+  <text x="428" y="52" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#123a63">水汽遇冷凝结成云</text>
+
+  <!-- 降水 -->
+  <g stroke="#2a8fd8" stroke-width="2.4" stroke-linecap="round" marker-end="url(#wc-a)">
+    <path d="M388 156V242"/><path d="M410 158V246"/><path d="M432 158V246"/><path d="M454 160V242"/>
+  </g>
+  <text x="470" y="204" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#2a8fd8">降水</text>
+
+  <!-- 海洋 -->
+  <rect y="262" width="215" height="178" fill="#bfe3f7"/>
+  <g stroke="#8fc9ec" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M14 274c14-8 28 8 42 0s28 8 42 0 28 8 42 0 28 8 42 0"/>
+    <path d="M14 296c14-8 28 8 42 0s28 8 42 0 28 8 42 0"/>
+  </g>
+  <text x="46" y="330" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#12557d">海洋</text>
+
+  <!-- 蒸发 -->
+  <path d="M116 254C104 222 108 190 122 168" stroke="#2a8fd8" stroke-width="2.4" stroke-dasharray="6 5" fill="none" marker-end="url(#wc-a)"/>
+  <text x="132" y="206" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#2a8fd8">蒸发</text>
+
+  <!-- 陆地 -->
+  <path d="M215 308H800V440H215Z" fill="#e6dfcd"/>
+  <rect x="215" y="308" width="585" height="9" fill="#cfdcb8"/>
+  <path d="M560 312C570 250 600 190 640 168c40 22 70 82 80 144z" fill="#cfc9ba" stroke="#a89e8a" stroke-width="2"/>
+  <path d="M640 168c10 7 20 19 27 33-9-6-18-8-27-2-9-6-18-4-27 2 7-14 17-26 27-33z" fill="#ffffff"/>
+
+  <!-- 河流 -->
+  <path d="M600 312C540 328 460 316 390 334 340 348 280 348 216 342" stroke="#2a8fd8" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <text x="392" y="368" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#2a8fd8">地表径流</text>
+
+  <!-- 树 -->
+  <g fill="#4f9e6e">
+    <path d="M292 306v-22" stroke="#8a6544" stroke-width="4"/>
+    <circle cx="292" cy="276" r="12"/><circle cx="282" cy="286" r="9"/><circle cx="302" cy="286" r="9"/>
+    <path d="M334 306v-16" stroke="#8a6544" stroke-width="3.5"/>
+    <circle cx="334" cy="282" r="10"/><circle cx="325" cy="290" r="8"/><circle cx="343" cy="290" r="8"/>
+  </g>
+  <path d="M300 264C294 244 294 226 302 212" stroke="#2f8f62" stroke-width="2.2" stroke-dasharray="5 5" fill="none" marker-end="url(#wc-a)"/>
+  <text x="286" y="198" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#2f8f62">植物蒸腾</text>
+
+  <!-- 下渗与地下水 -->
+  <path d="M470 330v58" stroke="#2a8fd8" stroke-width="2.4" stroke-dasharray="6 5" fill="none" marker-end="url(#wc-a)"/>
+  <text x="482" y="354" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#2a8fd8">下渗</text>
+  <rect x="250" y="400" width="550" height="40" fill="#dceef8"/>
+  <path d="M754 400H262" stroke="#2a8fd8" stroke-width="2" stroke-dasharray="7 5" fill="none" marker-end="url(#wc-a)"/>
+  <text x="560" y="426" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#12557d">地下水</text>
+
+  <text x="790" y="434" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#8b98a8">剖面示意，比例经过夸张</text>
+</svg>

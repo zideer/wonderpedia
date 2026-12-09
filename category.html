@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>知识分类：八大领域总览 | Wonderpedia 奇妙知识百科</title>
+<meta name="description" content="Wonderpedia 的八大知识分类：宇宙与科学、自然与生命、地球与地理、历史与文明、科技与发明、人文与艺术、生活与社会、趣味知识。每个分类都有独立的介绍、配色和文章列表。">
+<meta name="theme-color" content="#123a63">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wonderpedia 奇妙知识百科">
+<meta property="og:title" content="知识分类 | Wonderpedia 奇妙知识百科">
+<meta property="og:description" content="八大知识分类，每个分类都有自己的颜色、图标和阅读路径。">
+<meta property="og:image" content="https://yuxinrun.github.io/wonderpedia/assets/images/og/site-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="zh_CN">
+<link rel="icon" href="assets/svg/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Wonderpedia 奇妙知识百科 首页">
+      <img class="brand__mark" src="assets/svg/logo-mark.svg" alt="" width="64" height="64">
+      <span class="brand__text"><strong>Wonderpedia</strong><em>奇妙知识百科</em></span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="主导航">
+      <ul>
+        <li><a href="index.html">首页</a></li>
+        <li><a href="encyclopedia.html">全部百科</a></li>
+        <li><a href="category.html" aria-current="page">知识分类</a></li>
+        <li><a href="daily.html">每日知识</a></li>
+        <li><a href="quiz.html">趣味问答</a></li>
+        <li><a href="about.html">关于我们</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-search-open aria-label="搜索百科" title="搜索（按 / 键）">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg>
+      </button>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="打开菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="面包屑">
+      <ol>
+        <li><a href="index.html">首页</a></li>
+        <li aria-current="page" id="cat-crumb">知识分类</li>
+      </ol>
+    </nav>
+  </div>
+
+  <header class="cat-hero" id="cat-hero" data-cat="space">
+    <div class="container cat-hero__inner">
+      <div class="cat-hero__icon">
+        <img id="cat-icon" src="assets/svg/icon-science.svg" alt="" width="64" height="64">
+      </div>
+      <div>
+        <p class="eyebrow" id="cat-en">Categories</p>
+        <h1 id="cat-name">八大知识分类</h1>
+        <p class="cat-hero__tagline" id="cat-tagline">八个方向，八种好奇心</p>
+        <p class="cat-hero__desc" id="cat-desc">每个分类都有自己的颜色、图标和介绍。选择一个方向，顺着问题一路读下去。</p>
+        <ul class="cat-hero__topics" id="cat-topics"></ul>
+      </div>
+    </div>
+  </header>
+
+  <section class="section section--tight" aria-labelledby="cat-count-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-head__title" id="cat-count-title">分类文章</h2>
+          <p class="section-head__desc" id="cat-count-desc"></p>
+        </div>
+        <a class="section-head__more" href="encyclopedia.html">浏览全部百科 →</a>
+      </div>
+      <div class="entry-grid" id="cat-grid"></div>
+    </div>
+  </section>
+
+  <section class="section section--paper section--tight" id="cat-other">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">继续探索</p>
+          <h2 class="section-head__title">其他分类</h2>
+        </div>
+        <a class="section-head__more" href="category.html">分类总览 →</a>
+      </div>
+      <div class="cat-overview" id="cat-overview"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-main">
+    <div class="footer-brand">
+      <a class="brand" href="index.html">
+        <img class="brand__mark" src="assets/svg/logo-mark.svg" alt="" width="64" height="64">
+        <span class="brand__text"><strong>Wonderpedia</strong><em>奇妙知识百科</em></span>
+      </a>
+      <p>一个为 6–12 岁孩子准备的中文百科：用准确的知识、原创的图解和可动手的实验，陪孩子把“为什么”问到底。</p>
+    </div>
+    <nav class="footer-col" aria-label="页脚探索">
+      <h2>探索</h2>
+      <ul>
+        <li><a href="encyclopedia.html">全部百科</a></li>
+        <li><a href="category.html">知识分类</a></li>
+        <li><a href="daily.html">每日知识</a></li>
+        <li><a href="quiz.html">趣味问答</a></li>
+        <li><a href="about.html">关于我们</a></li>
+      </ul>
+    </nav>
+    <nav class="footer-col" aria-label="页脚分类">
+      <h2>分类</h2>
+      <ul>
+        <li><a href="category.html?c=space">宇宙与科学</a></li>
+        <li><a href="category.html?c=nature">自然与生命</a></li>
+        <li><a href="category.html?c=earth">地球与地理</a></li>
+        <li><a href="category.html?c=history">历史与文明</a></li>
+        <li><a href="category.html?c=tech">科技与发明</a></li>
+      </ul>
+    </nav>
+    <div class="footer-note">
+      <h2>关于内容</h2>
+      <p>文章为原创中文写作，参考公开科学资料；涉及仍在研究中的问题，会写明“科学家还没有定论”。</p>
+      <p class="safety">安全提示：所有实验需在成人陪同下进行，注意用火、用电和工具安全。</p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 Wonderpedia · 奇妙知识百科</span>
+    <span>内容仅供学习与教学使用 · 欢迎老师和家长使用</span>
+  </div>
+</footer>
+
+<script src="data/categories.js"></script>
+<script src="data/articles-space.js"></script>
+<script src="data/articles-nature.js"></script>
+<script src="data/articles-earth.js"></script>
+<script src="data/articles-history.js"></script>
+<script src="data/articles-tech.js"></script>
+<script src="data/articles-art.js"></script>
+<script src="data/articles-life.js"></script>
+<script src="data/articles-fun.js"></script>
+<script src="data/facts.js"></script>
+<script src="data/quizzes.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/category.js"></script>
+</body>
+</html>

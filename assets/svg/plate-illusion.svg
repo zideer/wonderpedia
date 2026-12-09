@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="两种经典视错觉：缪勒-莱尔错觉与艾宾浩斯错觉">
+  <rect width="800" height="440" fill="#fdfaf3"/>
+  <text x="400" y="36" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" fill="#123a63">眼睛没坏，是大脑在“猜”</text>
+
+  <!-- 左：缪勒-莱尔 -->
+  <text x="200" y="76" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#8b98a8">① 两条横线一样长吗？</text>
+  <g stroke="#123a63" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M110 150H290"/>
+    <path d="M86 132 110 150 86 168"/>
+    <path d="M314 132 290 150 314 168"/>
+    <path d="M110 230H290"/>
+    <path d="M110 230 134 212"/>
+    <path d="M110 230 134 248"/>
+    <path d="M290 230 266 212"/>
+    <path d="M290 230 266 248"/>
+  </g>
+  <g stroke="#c2cbd6" stroke-width="1.2" stroke-dasharray="4 4">
+    <path d="M110 140V240M290 140V240"/>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#5a6b80" text-anchor="middle">
+    <text x="200" y="282">看上去上面那条更长</text>
+    <text x="200" y="302" fill="#9aa9bb">用尺子量：两条线完全一样长</text>
+  </g>
+
+  <!-- 右：艾宾浩斯 -->
+  <text x="590" y="76" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#8b98a8">② 中间的圆哪个更大？</text>
+  <g fill="#cfd9e6" stroke="#a9b8cc" stroke-width="1.6">
+    <circle cx="555" cy="180" r="31"/>
+    <circle cx="527.5" cy="227.6" r="31"/>
+    <circle cx="472.5" cy="227.6" r="31"/>
+    <circle cx="445" cy="180" r="31"/>
+    <circle cx="472.5" cy="132.4" r="31"/>
+    <circle cx="527.5" cy="132.4" r="31"/>
+  </g>
+  <g fill="#f5b429" stroke="#cf8f10" stroke-width="1.8">
+    <circle cx="500" cy="180" r="21"/>
+  </g>
+  <g fill="#cfd9e6" stroke="#a9b8cc" stroke-width="1.6">
+    <circle cx="702" cy="180" r="12"/>
+    <circle cx="691.2" cy="206.2" r="12"/>
+    <circle cx="665" cy="217" r="12"/>
+    <circle cx="638.8" cy="206.2" r="12"/>
+    <circle cx="628" cy="180" r="12"/>
+    <circle cx="638.8" cy="153.8" r="12"/>
+    <circle cx="665" cy="143" r="12"/>
+    <circle cx="691.2" cy="153.8" r="12"/>
+  </g>
+  <g fill="#f5b429" stroke="#cf8f10" stroke-width="1.8">
+    <circle cx="665" cy="180" r="21"/>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#5a6b80" text-anchor="middle">
+    <text x="590" y="282">看上去右边中间的圆更大</text>
+    <text x="590" y="302" fill="#9aa9bb">其实两个中心圆一样大</text>
+  </g>
+
+  <!-- 解释 -->
+  <rect x="100" y="322" width="600" height="72" rx="12" fill="#f1ecdf"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#5a6b80" text-anchor="middle">
+    <text x="400" y="348">大脑不会精确测量，而是拿周围的东西当参照：</text>
+    <text x="400" y="372">参照物越大，中间的圆看起来就越小；参照物越小，它就看起来越大。</text>
+  </g>
+  <text x="400" y="424" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#8b98a8">这类“看错”的现象叫视错觉，是大脑为了快速看懂世界而走的捷径</text>
+</svg>

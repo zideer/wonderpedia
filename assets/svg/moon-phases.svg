@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="月相插画：从新月到满月的月亮变化">
+  <rect width="800" height="600" fill="#101f3a"/>
+  <g fill="#fdfaf3" opacity=".65">
+    <circle cx="100" cy="90" r="2.2"/><circle cx="250" cy="60" r="1.6"/><circle cx="420" cy="110" r="2"/>
+    <circle cx="600" cy="70" r="2.4"/><circle cx="720" cy="150" r="1.8"/><circle cx="690" cy="480" r="2"/>
+    <circle cx="80" cy="470" r="1.8"/><circle cx="380" cy="520" r="2.2"/>
+    <path d="M150 180l2.4 7 7 2.4-7 2.4-2.4 7-2.4-7-7-2.4 7-2.4z"/>
+  </g>
+  <g>
+    <circle cx="120" cy="330" r="42" fill="#2a3d5e" stroke="#5b7295" stroke-width="2"/>
+    <g>
+      <circle cx="222" cy="318" r="42" fill="#f4e7c8"/>
+      <circle cx="244" cy="302" r="42" fill="#101f3a"/>
+    </g>
+    <g>
+      <circle cx="324" cy="308" r="42" fill="#f4e7c8"/>
+      <rect x="324" y="266" width="42" height="84" fill="#101f3a"/>
+    </g>
+    <g>
+      <circle cx="426" cy="302" r="42" fill="#f4e7c8"/>
+      <circle cx="446" cy="296" r="36" fill="#101f3a"/>
+    </g>
+    <circle cx="528" cy="300" r="44" fill="#f7efd8"/>
+    <g>
+      <circle cx="630" cy="308" r="42" fill="#f4e7c8"/>
+      <circle cx="610" cy="302" r="36" fill="#101f3a"/>
+    </g>
+  </g>
+  <g fill="#7c8fb0">
+    <circle cx="210" cy="330" r="6" opacity=".5"/><circle cx="315" cy="300" r="5" opacity=".5"/>
+    <circle cx="520" cy="312" r="7" opacity=".7"/><circle cx="540" cy="288" r="4" opacity=".6"/>
+  </g>
+  <path d="M80 430c160 60 480 60 640 0" fill="none" stroke="#2a3d5e" stroke-width="2" stroke-dasharray="4 10"/>
+  <text x="400" y="490" text-anchor="middle" fill="#7c8fb0" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="20" letter-spacing="4">朔 · 上弦 · 望 · 下弦</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="人工智能插画：由电路构成的机械大脑">
+  <rect width="800" height="600" fill="#eef0fb"/>
+  <g stroke="#c9cbf0" stroke-width="2">
+    <path d="M0 120h800M0 240h800M0 360h800M0 480h800M140 0v600M300 0v600M460 0v600M620 0v600"/>
+  </g>
+  <g>
+    <path d="M400 130c50-30 110-10 120 40 44 4 70 40 62 80 34 22 34 70 2 92 12 42-16 82-58 82-10 40-56 62-92 40-34 24-84 8-94-32-42-2-68-40-58-80-36-20-40-70-8-94-10-42 18-82 60-84 8-34 42-54 66-44z" fill="#dfe2fa" stroke="#5a5bd6" stroke-width="6" stroke-linejoin="round"/>
+    <g stroke="#5a5bd6" stroke-width="3" fill="none" opacity=".8">
+      <path d="M330 210h70v-58M470 210h-70v-58M330 250h110M330 290h70v58M470 290h-70v58M330 330h140"/>
+    </g>
+    <g fill="#5a5bd6">
+      <circle cx="330" cy="210" r="6"/><circle cx="400" cy="152" r="6"/><circle cx="470" cy="210" r="6"/>
+      <circle cx="330" cy="250" r="6"/><circle cx="440" cy="250" r="6"/><circle cx="330" cy="290" r="6"/>
+      <circle cx="400" cy="348" r="6"/><circle cx="470" cy="290" r="6"/><circle cx="330" cy="330" r="6"/>
+      <circle cx="470" cy="330" r="6"/>
+    </g>
+    <circle cx="400" cy="250" r="14" fill="#f5b429"/>
+  </g>
+  <g fill="#5a5bd6" opacity=".5">
+    <rect x="120" y="420" width="60" height="60" rx="8"/>
+    <rect x="660" y="120" width="44" height="44" rx="6"/>
+  </g>
+  <g stroke="#5a5bd6" stroke-width="3" stroke-linecap="round" opacity=".5">
+    <path d="M150 480v40M690 164v60M680 164h-40M690 164h30"/>
+  </g>
+  <circle cx="150" cy="530" r="6" fill="#f5b429"/>
+  <circle cx="630" cy="224" r="6" fill="#f5b429"/>
+</svg>

@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="海洋深度分层示意图：透光带、弱光带、无光带、深渊带与深海生物">
+  <rect width="800" height="440" fill="#fdfaf3"/>
+  <rect y="0" width="800" height="110" fill="#bfe3f7"/>
+  <rect y="110" width="800" height="80" fill="#86bada"/>
+  <rect y="190" width="800" height="100" fill="#46759e"/>
+  <rect y="290" width="800" height="70" fill="#2a4a68"/>
+  <rect y="360" width="800" height="80" fill="#17293b"/>
+
+  <!-- 深度标尺 -->
+  <g stroke="#123a63" stroke-width="1.6" opacity=".55">
+    <path d="M64 2V438"/>
+    <path d="M56 0h8M56 110h8M56 190h8M56 290h8M56 360h8M56 438h8"/>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#123a63" text-anchor="end" opacity=".8">
+    <text x="48" y="8">0 米</text>
+    <text x="48" y="114">200</text>
+    <text x="48" y="194">1000</text>
+    <text x="48" y="294">4000</text>
+    <text x="48" y="364">6000</text>
+    <text x="48" y="436">11000</text>
+  </g>
+
+  <!-- 分层名称 -->
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="78" y="44" font-size="15" fill="#123a63">透光带</text>
+    <text x="78" y="64" font-size="10.5" fill="#0f3a5c">阳光充足，浮游植物在这里进行光合作用</text>
+    <text x="78" y="148" font-size="15" fill="#123a63">弱光带</text>
+    <text x="78" y="168" font-size="10.5" fill="#0f3a5c">光线很暗，眼睛变大，身体常会发光</text>
+    <text x="78" y="226" font-size="15" fill="#eaf4fa">无光带</text>
+    <text x="78" y="246" font-size="10.5" fill="#bcd3e6">几乎没有阳光，食物稀少</text>
+    <text x="78" y="326" font-size="15" fill="#eaf4fa">深渊带</text>
+    <text x="78" y="346" font-size="10.5" fill="#bcd3e6">水压巨大，热液喷口附近另有生机</text>
+    <text x="78" y="396" font-size="15" fill="#dceaf4">超深渊带</text>
+    <text x="78" y="416" font-size="10.5" fill="#a9c3d6">只存在于深海沟中，最深处约 10900 米</text>
+  </g>
+
+  <!-- 鱼群 -->
+  <g fill="#12557d">
+    <g transform="translate(290 56)"><ellipse rx="10" ry="5"/><path d="M-9 0l-7-5v10z"/></g>
+    <g transform="translate(316 72)"><ellipse rx="9" ry="4.6"/><path d="M-8 0l-6-4.6v9.2z"/></g>
+    <g transform="translate(272 78)"><ellipse rx="8" ry="4.2"/><path d="M-7 0l-5.5-4.2v8.4z"/></g>
+    <g transform="translate(336 48)"><ellipse rx="8" ry="4.2"/><path d="M-7 0l-5.5-4.2v8.4z"/></g>
+  </g>
+  <text x="308" y="98" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#0f3a5c">鱼群</text>
+
+  <!-- 灯笼鱼（发光） -->
+  <g>
+    <circle cx="330" cy="152" r="26" fill="#f5b429" opacity=".25"/>
+    <g transform="translate(330 152)">
+      <ellipse rx="16" ry="8" fill="#0b2a3d"/>
+      <path d="M-14 0l-9-6v12z" fill="#0b2a3d"/>
+      <circle cx="12" cy="-2" r="2.6" fill="#eaf4fa"/>
+      <g fill="#f7e08a">
+        <circle cx="-4" cy="8" r="2"/><circle cx="2" cy="9" r="2"/><circle cx="8" cy="8" r="2"/>
+      </g>
+    </g>
+    <text x="330" y="188" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#0f3a5c">灯笼鱼（腹部发光）</text>
+  </g>
+
+  <!-- 水母 -->
+  <g>
+    <circle cx="596" cy="146" r="24" fill="#7fd6d0" opacity=".3"/>
+    <g transform="translate(596 146)" stroke="#9fe3dd" stroke-width="2" fill="none">
+      <path d="M-15 2c0-10 7-16 15-16s15 6 15 16z" fill="#bfeee9" fill-opacity=".7"/>
+      <path d="M-9 2c-2 8 2 12-1 18M0 2c0 8 2 12 0 18M9 2c2 8-2 12 1 18"/>
+    </g>
+    <text x="596" y="188" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#0f3a5c">水母</text>
+  </g>
+
+  <!-- 鮟鱇鱼 -->
+  <g>
+    <circle cx="352" cy="238" r="22" fill="#f5b429" opacity=".3"/>
+    <g transform="translate(348 242)">
+      <path d="M-18 0c0-14 12-22 24-18 8 3 12 10 12 18s-4 16-12 18c-12 4-24-4-24-18z" fill="#22405c"/>
+      <path d="M-18 4 8 16-18 12z" fill="#22405c"/>
+      <path d="M-4-16c2-10 8-14 14-12" stroke="#22405c" stroke-width="2.4" fill="none"/>
+      <circle cx="12" cy="-30" r="4" fill="#f7e08a"/>
+      <circle cx="12" cy="-30" r="8" fill="#f5b429" opacity=".3"/>
+      <circle cx="2" cy="-8" r="2.4" fill="#eaf4fa"/>
+      <g fill="#eaf4fa"><path d="M-6 6h14l-2 4H-4z"/></g>
+    </g>
+    <text x="352" y="280" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#bcd3e6">鮟鱇鱼（用“钓竿”引诱猎物）</text>
+  </g>
+
+  <!-- 热液喷口 -->
+  <g>
+    <g transform="translate(616 328)">
+      <path d="M-16 12h32l-6-40h-20z" fill="#4a3b33" stroke="#6b5648" stroke-width="2"/>
+      <path d="M-8-26h16l-3-10h-10z" fill="#6b5648"/>
+      <g fill="#c9a97a" opacity=".8">
+        <circle cx="-4" cy="-44" r="4"/><circle cx="6" cy="-54" r="5"/><circle cx="-2" cy="-64" r="4"/><circle cx="8" cy="-72" r="3"/>
+      </g>
+      <g fill="#f5b429" opacity=".85"><circle cx="-10" cy="4" r="3"/><circle cx="10" cy="6" r="2.4"/><circle cx="0" cy="8" r="2"/></g>
+    </g>
+    <text x="616" y="300" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#bcd3e6">热液喷口</text>
+  </g>
+
+  <!-- 狮子鱼 -->
+  <g>
+    <g transform="translate(360 404)">
+      <ellipse rx="18" ry="9" fill="#e6eef5" opacity=".9"/>
+      <path d="M-16 0l-10-7v14z" fill="#e6eef5" opacity=".9"/>
+      <circle cx="13" cy="-2" r="2.2" fill="#17293b"/>
+      <path d="M-4-8c2-8 6-10 10-8" stroke="#e6eef5" stroke-width="2" fill="none"/>
+    </g>
+    <text x="360" y="432" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#a9c3d6">狮子鱼（深海鱼类，能承受极高水压）</text>
+  </g>
+
+  <!-- 说明 -->
+  <text x="772" y="430" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#a9c3d6">深度标尺未按比例绘制</text>
+</svg>

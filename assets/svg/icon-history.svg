@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="历史与文明图标：古典立柱">
+  <path d="M12 52h40M16 46h32" stroke="#b5741f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M19 20h26v26H19z" fill="#f6e6ce" stroke="#b5741f" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M14 20h36l-4-8H18z" fill="#e9c893" stroke="#b5741f" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M25 26v14M32 26v14M39 26v14" stroke="#b5741f" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="32" cy="8" r="2.6" fill="#f5b429"/>
+</svg>

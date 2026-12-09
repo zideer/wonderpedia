@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="神经网络结构示意图：输入层、隐藏层与输出层">
+  <rect width="800" height="400" fill="#fdfaf3"/>
+  <g stroke="#e2dccd" stroke-width="1"><path d="M0 100h800M0 200h800M0 300h800M200 0v400M400 0v400M600 0v400"/></g>
+  <g stroke="#c9cbf0" stroke-width="1.2">
+    <path d="M150 110 380 80M150 110 380 140M150 110 380 200M150 110 380 260M150 110 380 320"/>
+    <path d="M150 180 380 80M150 180 380 140M150 180 380 200M150 180 380 260M150 180 380 320"/>
+    <path d="M150 250 380 80M150 250 380 140M150 250 380 200M150 250 380 260M150 250 380 320"/>
+    <path d="M150 320 380 80M150 320 380 140M150 320 380 200M150 320 380 260M150 320 380 320"/>
+    <path d="M420 80 620 160M420 80 620 250M420 140 620 160M420 140 620 250M420 200 620 160M420 200 620 250M420 260 620 160M420 260 620 250M420 320 620 160M420 320 620 250"/>
+  </g>
+  <g stroke="#5a5bd6" stroke-width="2" opacity=".55">
+    <path d="M150 180 380 200 620 250"/>
+  </g>
+  <g fill="#fdfaf3" stroke="#5a5bd6" stroke-width="3">
+    <circle cx="150" cy="110" r="17"/><circle cx="150" cy="180" r="17"/><circle cx="150" cy="250" r="17"/><circle cx="150" cy="320" r="17"/>
+    <circle cx="400" cy="80" r="17"/><circle cx="400" cy="140" r="17"/><circle cx="400" cy="200" r="17"/><circle cx="400" cy="260" r="17"/><circle cx="400" cy="320" r="17"/>
+    <circle cx="620" cy="160" r="17"/><circle cx="620" cy="250" r="17"/>
+  </g>
+  <g fill="#5a5bd6"><circle cx="150" cy="110" r="5"/><circle cx="150" cy="180" r="5"/><circle cx="150" cy="250" r="5"/><circle cx="150" cy="320" r="5"/><circle cx="400" cy="80" r="5"/><circle cx="400" cy="140" r="5"/><circle cx="400" cy="200" r="5"/><circle cx="400" cy="260" r="5"/><circle cx="400" cy="320" r="5"/><circle cx="620" cy="160" r="5"/><circle cx="620" cy="250" r="5"/></g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" fill="#123a63" text-anchor="middle">
+    <text x="150" y="370">输入层</text><text x="400" y="370">隐藏层</text><text x="620" y="370">输出层</text>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#6a7d95" text-anchor="middle">
+    <text x="150" y="80">像素数值</text><text x="400" y="50">逐层提取特征</text><text x="620" y="120">判断结果</text>
+  </g>
+  <text x="700" y="164" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#ea6a4b">猫 0.92</text>
+  <text x="700" y="254" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#8b98a8">狗 0.08</text>
+</svg>
