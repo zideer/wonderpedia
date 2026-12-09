@@ -67,7 +67,10 @@ const required = [
   '.github/workflows/deploy.yml', 'docs/screenshots/home-desktop.png',
   'docs/screenshots/home-mobile.png', 'docs/screenshots/category.png',
   'docs/screenshots/article-desktop.png', 'docs/screenshots/quiz.png',
-  'docs/screenshots/og-cover.png'
+  'docs/screenshots/og-cover.png',
+  'assets/images/brand/zideer-icon.png', 'assets/images/brand/favicon.png',
+  'assets/images/brand/apple-touch-icon.png', 'assets/images/brand/zideer-lockup.png',
+  'assets/images/brand/zideer-mark-light.png'
 ];
 for (const file of required) {
   if (!fs.existsSync(path.join(root, file))) problems.push(`缺少交付文件：${file}`);

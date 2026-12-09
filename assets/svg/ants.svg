@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="蚂蚁沿气味路径排队搬运食物的插画">
+  <rect width="800" height="600" fill="#f7f2e7"/>
+  <path d="M0 470c120-30 210 24 330-8s250-52 470-16v154H0z" fill="#dcebdc"/>
+  <path d="M0 520c150-26 260 18 380-6s260-30 420-8v94H0z" fill="#c6dfc6"/>
+  <path d="M120 540c90-60 130-160 250-180s180 60 290 20" fill="none" stroke="#2f8f62" stroke-width="5" stroke-dasharray="2 14" stroke-linecap="round" opacity=".65"/>
+  <g fill="#8c5a2b" stroke="#5f3b1a" stroke-width="3">
+    <ellipse cx="150" cy="522" rx="13" ry="10"/>
+    <ellipse cx="166" cy="516" rx="9" ry="7"/>
+    <ellipse cx="178" cy="510" rx="7" ry="6"/>
+    <circle cx="188" cy="504" r="6"/>
+  </g>
+  <g stroke="#5f3b1a" stroke-width="2.4" stroke-linecap="round" fill="none">
+    <path d="M160 525l-10 12M170 520l-4 14M176 514l6 12"/>
+    <path d="M186 500l-6-10M190 499l4-11"/>
+  </g>
+  <g fill="#8c5a2b" stroke="#5f3b1a" stroke-width="3">
+    <ellipse cx="380" cy="420" rx="14" ry="11"/>
+    <ellipse cx="398" cy="413" rx="10" ry="8"/>
+    <ellipse cx="412" cy="406" rx="8" ry="7"/>
+    <circle cx="423" cy="399" r="6.5"/>
+  </g>
+  <g stroke="#5f3b1a" stroke-width="2.4" stroke-linecap="round" fill="none">
+    <path d="M392 424l-10 13M404 418l-3 15M410 410l8 12"/>
+    <path d="M421 394l-7-10M426 393l4-11"/>
+  </g>
+  <g fill="#8c5a2b" stroke="#5f3b1a" stroke-width="3">
+    <ellipse cx="620" cy="380" rx="15" ry="12"/>
+    <ellipse cx="640" cy="372" rx="11" ry="9"/>
+    <ellipse cx="656" cy="364" rx="8" ry="7"/>
+    <circle cx="668" cy="356" r="7"/>
+  </g>
+  <g stroke="#5f3b1a" stroke-width="2.4" stroke-linecap="round" fill="none">
+    <path d="M633 384l-11 14M646 377l-4 16M653 368l9 13"/>
+    <path d="M666 350l-8-11M672 349l4-12"/>
+  </g>
+  <circle cx="672" cy="248" r="58" fill="#ea6a4b"/>
+  <path d="M672 196c8 12 6 22-2 28 14-2 24 6 24 18 0 10-8 16-16 18 8 4 12 10 12 18 0 12-12 20-24 20s-24-8-24-20c0-8 4-14 12-18-8-2-16-8-16-18 0-12 10-20 24-18-8-6-10-16-2-28z" fill="#c94b32" opacity=".55"/>
+  <path d="M640 214c-14-10-18-22-10-30" stroke="#2f8f62" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M648 206c-8-14-6-26 4-32" stroke="#2f8f62" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#3d5471">
+    <text x="96" y="120" font-size="20" fill="#2f8f62">气味在这里留下投票</text>
+    <text x="96" y="152" font-size="14" fill="#6c7b90">走最短路的蚂蚁往返更快，气味更浓，队伍就会自然跟上。</text>
+  </g>
+</svg>

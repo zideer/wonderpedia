@@ -283,6 +283,7 @@ blockquote {
 .brand__mark {
   width: 38px;
   height: 38px;
+  border-radius: 9px;
 }
 
 .brand__text {
@@ -883,6 +884,16 @@ blockquote {
   justify-content: space-between;
   font-size: 12.5px;
   color: #8fa8c2;
+}
+
+.footer-bottom a {
+  color: #c3d4e4;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-bottom a:hover {
+  color: #ffffff;
 }
 
 @media (max-width: 900px) {

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="甲骨文插画：刻有占卜文字的龟甲">
+  <rect width="800" height="600" fill="#f2e6d2"/>
+  <g opacity=".5" fill="none" stroke="#c8a86f" stroke-width="1.4">
+    <path d="M60 90h680M60 140h680M60 190h680"/>
+  </g>
+  <g transform="translate(400 300)">
+    <path d="M-210-160c60-30 130-40 210-40s150 10 210 40c26 60 30 130 20 200-10 66-40 100-70 120-50 30-110 34-160 34s-110-4-160-34c-30-20-60-54-70-120-10-70-6-140 20-200z" fill="#d9b98a" stroke="#8a6a3c" stroke-width="5"/>
+    <path d="M-190-120c50-24 116-32 190-32s140 8 190 32c22 50 24 110 16 170-8 56-32 84-58 100-44 26-96 30-148 30s-104-4-148-30c-26-16-50-44-58-100-8-60-6-120 16-170z" fill="#e8cfa5" opacity=".55"/>
+    <g stroke="#6f5326" stroke-width="2.4" fill="none" opacity=".8">
+      <path d="M-140 60c26 12 40 34 40 66"/>
+      <path d="M110-50c-18 18-24 42-16 70"/>
+      <path d="M-40 130h56"/>
+      <path d="M-60-100l30 26"/>
+    </g>
+    <g stroke="#5c4a2a" stroke-width="5" fill="none" stroke-linecap="round">
+      <circle cx="-110" cy="-60" r="22"/><circle cx="-110" cy="-60" r="4" fill="#5c4a2a"/>
+      <path d="M-30-88c-16 10-24 28-24 46 12-6 24-6 34 2"/>
+      <path d="M40-30l-18 34M40-30l18 34M40-30v-30M22 4h36"/>
+      <path d="M108-70c-12 14-12 30 0 44M126-70c-12 14-12 30 0 44M144-70c-12 14-12 30 0 44"/>
+    </g>
+    <g stroke="#5c4a2a" stroke-width="4" fill="none" stroke-linecap="round" opacity=".9">
+      <path d="M-118 82c16-10 34-10 50 0M-93 82v26M-70 94c14 6 26 6 38-2M-52 94v24"/>
+    </g>
+    <rect x="150" y="98" width="40" height="40" rx="4" fill="none" stroke="#c94b32" stroke-width="3"/>
+    <path d="M158 118h24M170 106v24" stroke="#c94b32" stroke-width="3"/>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#5c4a2a">
+    <text x="70" y="520" font-size="20">刻在龟甲上的“问题清单”</text>
+    <text x="70" y="548" font-size="13" fill="#7a6238">商王占卜后，把日期、问题与结果留在甲骨上——这是汉字最早的样子之一。</text>
+  </g>
+</svg>

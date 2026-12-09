@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="雪花形态与温度关系示意图：片状、针状、枝晶、柱状">
+  <rect width="800" height="400" fill="#fdfaf3"/>
+  <text x="40" y="40" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" fill="#33455f">温度决定雪花的“长相”，湿度决定它的细节</text>
+
+  <g stroke="#b9d3ea" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M60 296h676"/>
+    <path d="M728 288l12 8-12 8"/>
+    <path d="M120 290v12M300 290v12M480 290v12M660 290v12"/>
+  </g>
+
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <path d="M120 135l35 20v40l-35 20-35-20v-40z" fill="#dcebf8" stroke="#5b8fc7" stroke-width="3"/>
+    <path d="M120 155l17 10v20l-17 10-17-10v-20z" fill="none" stroke="#7fa9d3" stroke-width="2"/>
+
+    <g stroke="#5b8fc7" stroke-width="7" stroke-linecap="round" fill="none">
+      <path d="M248 175h104M274 220l52-90M274 130l52 90"/>
+    </g>
+    <circle cx="300" cy="175" r="6" fill="#5b8fc7"/>
+
+    <g transform="translate(480 178)" stroke="#5b8fc7" stroke-width="3" stroke-linecap="round" fill="none">
+      <path d="M0 0V-58M0-30l-14-10M0-30l14-10M0-46l-9-7M0-46l9-7"/>
+      <path d="M0 0V-58M0-30l-14-10M0-30l14-10M0-46l-9-7M0-46l9-7" transform="rotate(60)"/>
+      <path d="M0 0V-58M0-30l-14-10M0-30l14-10M0-46l-9-7M0-46l9-7" transform="rotate(120)"/>
+      <path d="M0 0V-58M0-30l-14-10M0-30l14-10M0-46l-9-7M0-46l9-7" transform="rotate(180)"/>
+      <path d="M0 0V-58M0-30l-14-10M0-30l14-10M0-46l-9-7M0-46l9-7" transform="rotate(240)"/>
+      <path d="M0 0V-58M0-30l-14-10M0-30l14-10M0-46l-9-7M0-46l9-7" transform="rotate(300)"/>
+    </g>
+
+    <path d="M638 152l22-14 22 14v44l-22 14-22-14z" fill="#dcebf8" stroke="#5b8fc7" stroke-width="3"/>
+    <path d="M638 152l22 14 22-14M660 166v44" fill="none" stroke="#7fa9d3" stroke-width="2"/>
+  </g>
+
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#4a7096" text-anchor="middle">
+    <text x="120" y="282">−2°C</text><text x="300" y="282">−5°C</text><text x="480" y="282">−15°C</text><text x="660" y="282">−25°C</text>
+    <text x="120" y="330" font-size="13" fill="#33455f">片状（薄板）</text>
+    <text x="300" y="330" font-size="13" fill="#33455f">针状</text>
+    <text x="480" y="330" font-size="13" fill="#33455f">枝晶（六瓣星）</text>
+    <text x="660" y="330" font-size="13" fill="#33455f">柱状</text>
+    <text x="740" y="322" text-anchor="end" font-size="11" fill="#8b98a8">越冷</text>
+    <text x="480" y="240" font-size="10.5" fill="#8b98a8">水汽越足，枝杈越密</text>
+  </g>
+
+  <text x="40" y="378" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#8b98a8">雪花在下落中不断长大，每片经历的温湿度路线都不同，所以几乎找不到两片完全一样的雪花。</text>
+</svg>

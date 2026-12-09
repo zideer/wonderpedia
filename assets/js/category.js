@@ -42,7 +42,7 @@
       hero.style.background = 'linear-gradient(120deg,#eaf4fc,#fdf6e7)';
     }
     var icon = qs('#cat-icon');
-    if (icon) icon.src = 'assets/svg/logo-mark.svg';
+    if (icon) icon.src = 'assets/images/brand/zideer-icon.png';
     setText('#cat-en', 'Categories');
     setText('#cat-name', '八大知识分类');
     setText('#cat-tagline', '八个方向，八种好奇心');

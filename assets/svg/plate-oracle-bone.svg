@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="甲骨文与今天汉字对比图：日、月、山、水">
+  <rect width="800" height="400" fill="#fdfaf3"/>
+  <g stroke="#e2dccd" stroke-width="1"><path d="M0 100h800M0 200h800M0 300h800M200 0v400M400 0v400M600 0v400"/></g>
+  <text x="400" y="40" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" fill="#33455f">汉字的“小时候”与“现在”</text>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <g transform="translate(60 76)">
+      <rect width="150" height="240" rx="14" fill="#f7f2e7" stroke="#e2dccd"/>
+      <text x="75" y="26" text-anchor="middle" font-size="13" fill="#b5741f">甲骨文</text>
+      <circle cx="75" cy="110" r="34" fill="none" stroke="#5c4a2a" stroke-width="4"/>
+      <circle cx="75" cy="110" r="5" fill="#5c4a2a"/>
+      <text x="75" y="210" text-anchor="middle" font-size="40" fill="#33455f">日</text>
+    </g>
+    <g transform="translate(240 76)">
+      <rect width="150" height="240" rx="14" fill="#f7f2e7" stroke="#e2dccd"/>
+      <text x="75" y="26" text-anchor="middle" font-size="13" fill="#b5741f">甲骨文</text>
+      <path d="M48 84c-20 18-20 50 0 68 14-14 30-20 50-18-14-14-20-32-16-54" fill="none" stroke="#5c4a2a" stroke-width="4" stroke-linecap="round"/>
+      <text x="75" y="210" text-anchor="middle" font-size="40" fill="#33455f">月</text>
+    </g>
+    <g transform="translate(420 76)">
+      <rect width="150" height="240" rx="14" fill="#f7f2e7" stroke="#e2dccd"/>
+      <text x="75" y="26" text-anchor="middle" font-size="13" fill="#b5741f">甲骨文</text>
+      <path d="M30 140l22-44 18 30 18-30 22 44z" fill="none" stroke="#5c4a2a" stroke-width="4" stroke-linejoin="round"/>
+      <text x="75" y="210" text-anchor="middle" font-size="40" fill="#33455f">山</text>
+    </g>
+    <g transform="translate(600 76)">
+      <rect width="150" height="240" rx="14" fill="#f7f2e7" stroke="#e2dccd"/>
+      <text x="75" y="26" text-anchor="middle" font-size="13" fill="#b5741f">甲骨文</text>
+      <path d="M48 84c-10 16-10 34 0 50M75 76c-10 18-10 38 0 56M102 84c-10 16-10 34 0 50" fill="none" stroke="#5c4a2a" stroke-width="4" stroke-linecap="round"/>
+      <g stroke="#5c4a2a" stroke-width="2.4" fill="none" stroke-linecap="round">
+        <path d="M42 96l-12-8M54 128l-12 8M69 88l-12-8M81 132l-12 8M96 96l12-8M108 128l12 8"/>
+      </g>
+      <text x="75" y="210" text-anchor="middle" font-size="40" fill="#33455f">水</text>
+    </g>
+    <text x="400" y="352" text-anchor="middle" font-size="13" fill="#8b98a8">象形的线条一路简化，但“日、月、山、水”的来处仍然清晰。</text>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="蚂蚁信息素路径示意图：从蚁巢到食物">
+  <rect width="800" height="400" fill="#fdfaf3"/>
+  <g stroke="#e2dccd" stroke-width="1"><path d="M0 100h800M0 200h800M0 300h800M200 0v400M400 0v400M600 0v400"/></g>
+  <text x="400" y="40" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" fill="#33455f">气味铺出来的“高速公路”</text>
+  <path d="M132 278c96-64 118-150 230-152s150 86 236 34" fill="none" stroke="#2f8f62" stroke-width="4" stroke-dasharray="1 12" stroke-linecap="round" opacity=".8"/>
+  <path d="M132 278c96-64 118-150 230-152" fill="none" stroke="#2f8f62" stroke-width="10" opacity=".14" stroke-linecap="round"/>
+  <ellipse cx="120" cy="300" rx="46" ry="26" fill="#8c5a2b"/>
+  <ellipse cx="120" cy="300" rx="24" ry="13" fill="#3d2814"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#33455f">
+    <text x="92" y="352">蚁巢</text>
+  </g>
+  <circle cx="640" cy="146" r="34" fill="#ea6a4b"/>
+  <path d="M610 140c6-12 18-18 30-16" stroke="#2f8f62" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#33455f">
+    <text x="616" y="204">食物</text>
+  </g>
+  <g fill="#8c5a2b" stroke="#5f3b1a" stroke-width="2">
+    <ellipse cx="260" cy="238" rx="9" ry="7"/><ellipse cx="272" cy="233" rx="6" ry="5"/><circle cx="281" cy="229" r="4"/>
+    <ellipse cx="420" cy="152" rx="9" ry="7"/><ellipse cx="432" cy="147" rx="6" ry="5"/><circle cx="441" cy="143" r="4"/>
+    <ellipse cx="538" cy="214" rx="9" ry="7"/><ellipse cx="550" cy="209" rx="6" ry="5"/><circle cx="559" cy="205" r="4"/>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#6c7b90">
+    <path d="M330 300h140" stroke="#2f8f62" stroke-width="2" stroke-dasharray="4 4"/>
+    <text x="250" y="322">信息素路径：越常走，气味越浓</text>
+    <text x="250" y="346" fill="#8b98a8">食物吃完后，没有蚂蚁再补充气味，这条路会慢慢消失。</text>
+  </g>
+</svg>

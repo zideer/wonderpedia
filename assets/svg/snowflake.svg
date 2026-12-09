@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="雪花插画：巨大的六角晶体与不同形态的小雪花">
+  <rect width="800" height="600" fill="#e7f0fa"/>
+  <circle cx="140" cy="470" r="160" fill="#ffffff" opacity=".35"/>
+  <circle cx="660" cy="150" r="140" fill="#ffffff" opacity=".3"/>
+  <circle cx="700" cy="510" r="120" fill="#ffffff" opacity=".25"/>
+
+  <defs>
+    <g id="wp-branch" fill="none" stroke-linecap="round">
+      <path d="M400 286V116" stroke="#4a7fb5" stroke-width="6"/>
+      <path d="M400 218l-46-28M400 218l46-28" stroke="#4a7fb5" stroke-width="4.5"/>
+      <path d="M400 178l-36-22M400 178l36-22" stroke="#4a7fb5" stroke-width="4"/>
+      <path d="M400 142l-24-15M400 142l24-15" stroke="#4a7fb5" stroke-width="3.5"/>
+      <path d="M354 190l-12-4M446 190l12-4" stroke="#7fa9d3" stroke-width="3"/>
+      <path d="M400 286V116" stroke="#a9cbe8" stroke-width="1.6" opacity=".9"/>
+      <circle cx="400" cy="116" r="4" fill="#4a7fb5" stroke="none"/>
+    </g>
+  </defs>
+
+  <g>
+    <use href="#wp-branch"/>
+    <use href="#wp-branch" transform="rotate(60 400 286)"/>
+    <use href="#wp-branch" transform="rotate(120 400 286)"/>
+    <use href="#wp-branch" transform="rotate(180 400 286)"/>
+    <use href="#wp-branch" transform="rotate(240 400 286)"/>
+    <use href="#wp-branch" transform="rotate(300 400 286)"/>
+  </g>
+  <path d="M400 262l21 12v24l-21 12-21-12v-24z" fill="#f8fcff" stroke="#4a7fb5" stroke-width="3"/>
+  <circle cx="400" cy="286" r="5" fill="#4a7fb5"/>
+
+  <g stroke="#6f9fcd" stroke-width="3" stroke-linecap="round" fill="none">
+    <g transform="translate(150 160)"><path d="M0-34V34M-29-17L29 17M-29 17L29-17"/><circle cx="0" cy="0" r="4" fill="#6f9fcd" stroke="none"/></g>
+    <g transform="translate(652 142)"><path d="M0-30V30M-26-15L26 15M-26 15L26-15"/><path d="M0-18l-7-6M0-18l7-6M0 18l-7 6M0 18l7 6" stroke-width="2"/></g>
+    <g transform="translate(148 468)"><path d="M0-30V30M-26-15L26 15M-26 15L26-15"/><circle cx="0" cy="-30" r="3" fill="#6f9fcd" stroke="none"/><circle cx="0" cy="30" r="3" fill="#6f9fcd" stroke="none"/></g>
+  </g>
+  <g transform="translate(650 476)" fill="none" stroke="#6f9fcd" stroke-width="3">
+    <path d="M0-32l28 16v32L0 64l-28-16v-32z" fill="#ffffff" opacity=".5"/>
+    <path d="M0-14l14 8v16L0 26l-14-8V-6z"/>
+  </g>
+
+  <g stroke="#bcd7ee" stroke-width="2.5" stroke-linecap="round">
+    <path d="M300 92v18M291 101h18M296 97l8 8M304 97l-8 8"/>
+    <path d="M540 520v16M532 528h16"/>
+    <path d="M700 330v14M693 337h14"/>
+  </g>
+
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="56" y="88" font-size="26" fill="#1f4a73">雪花为什么没有两片完全一样</text>
+    <text x="56" y="120" font-size="14" fill="#4a7096">每一片，都是水汽在云里写下的独特日记。</text>
+    <rect x="56" y="136" width="64" height="3" rx="1.5" fill="#d4a017"/>
+    <text x="56" y="548" font-size="14" fill="#33628d">六角形的秘密，藏在水分子的“握手”方式里。</text>
+  </g>
+</svg>

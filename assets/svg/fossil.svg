@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="地层中的化石插画：菊石与叶片印痕">
+  <rect width="800" height="600" fill="#f2e6d2"/>
+  <g>
+    <path d="M0 140h800v86H0z" fill="#e4cfa9"/>
+    <path d="M0 226h800v104H0z" fill="#d8bd8d"/>
+    <path d="M0 330h800v96H0z" fill="#c8a86f"/>
+    <path d="M0 426h800v100H0z" fill="#b9955c"/>
+    <path d="M0 526h800v74H0z" fill="#a9834f"/>
+  </g>
+  <g fill="none" stroke="#a9834f" stroke-width="2" opacity=".5">
+    <path d="M0 190h800M0 270h800M0 380h800M0 470h800"/>
+  </g>
+  <g transform="translate(250 330)">
+    <circle r="86" fill="#e8d9bd" stroke="#8a6a3c" stroke-width="4"/>
+    <path d="M0 0a16 16 0 0 1 16 16 26 26 0 0 1-26 26 38 38 0 0 1-38-38 52 52 0 0 1 52-52 66 66 0 0 1 66 66" fill="none" stroke="#8a6a3c" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-2 2l26-26M6 8l34-20M-8 6l14-34" stroke="#8a6a3c" stroke-width="3" opacity=".6"/>
+    <circle r="6" fill="#8a6a3c"/>
+  </g>
+  <g transform="translate(520 210) rotate(-18)">
+    <path d="M0 0c40-26 96-24 128 4 22 20 18 44-6 50-26 7-46-12-36-30 6-11 22-12 30-2" fill="none" stroke="#6f5a35" stroke-width="4" stroke-linecap="round"/>
+    <path d="M14 8l-14-12M34 2l-10-18M58 0l2-20M84 8l12-16" stroke="#6f5a35" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  </g>
+  <g transform="translate(470 470) rotate(8)">
+    <path d="M0 0c52-18 110-14 156 10" fill="none" stroke="#7a6238" stroke-width="5" stroke-linecap="round"/>
+    <path d="M26 4l-10-16M54-2l-6-18M84-4l-2-18M116 0l6-18M146 8l10-16" stroke="#7a6238" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#5c4a2a">
+    <text x="64" y="84" font-size="20">时间把生命压进石头里</text>
+    <text x="64" y="112" font-size="13" fill="#7a6238">每一层沉积岩，都是地球写下的一页日记。</text>
+    <text x="250" y="470" font-size="13" fill="#7a6238" text-anchor="middle">菊石化石</text>
+    <text x="540" y="300" font-size="13" fill="#7a6238">叶片印痕</text>
+  </g>
+</svg>

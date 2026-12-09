@@ -1751,3 +1751,89 @@
     border-radius: 16px;
   }
 }
+
+/* ---------- 关于页 · 品牌 ---------- */
+.brand-story {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  background: #0b1c30;
+  border-radius: var(--radius-l);
+  overflow: hidden;
+  box-shadow: var(--shadow-m);
+}
+
+.brand-story__figure {
+  margin: 0;
+  min-height: 100%;
+  background: #071324;
+}
+
+.brand-story__figure img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.brand-story__copy {
+  padding: 42px 44px;
+  color: #c2d3e5;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.brand-story__stamp {
+  width: 66px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.brand-story__copy .eyebrow {
+  color: var(--sun);
+  letter-spacing: 0.14em;
+}
+
+.brand-story__copy h2 {
+  color: var(--paper);
+  font-size: clamp(24px, 2.6vw, 32px);
+  line-height: 1.3;
+  margin: 4px 0 14px;
+}
+
+.brand-story__copy p {
+  margin: 0 0 12px;
+  font-size: 14.5px;
+  line-height: 1.9;
+}
+
+.brand-story__copy .brand-story__note {
+  font-size: 12px;
+  line-height: 1.8;
+  color: #8fa8c2;
+}
+
+.brand-story__copy .btn--ghost {
+  margin-top: 8px;
+  color: var(--paper);
+  border-color: rgba(253, 250, 243, 0.35);
+}
+
+.brand-story__copy .btn--ghost:hover {
+  background: rgba(253, 250, 243, 0.12);
+  border-color: var(--paper);
+}
+
+@media (max-width: 900px) {
+  .brand-story {
+    grid-template-columns: 1fr;
+  }
+  .brand-story__figure img {
+    aspect-ratio: 3 / 2;
+    height: auto;
+  }
+  .brand-story__copy {
+    padding: 30px 26px 34px;
+  }
+}

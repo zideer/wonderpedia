@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="化石形成四步示意图">
+  <rect width="800" height="400" fill="#fdfaf3"/>
+  <g stroke="#e2dccd" stroke-width="1"><path d="M0 100h800M0 200h800M0 300h800M200 0v400M400 0v400M600 0v400"/></g>
+  <text x="400" y="40" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" fill="#33455f">一块化石要闯过的四道关</text>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#33455f">
+    <g transform="translate(40 76)">
+      <rect width="160" height="230" rx="14" fill="#f7f2e7" stroke="#e2dccd"/>
+      <text x="80" y="28" text-anchor="middle" font-size="14" fill="#0f8b8d">1. 死亡</text>
+      <path d="M34 112c14-18 34-24 54-16 8 3 12 10 10 18-2 10-14 16-26 16-16 0-30-8-38-18z" fill="#b9955c"/>
+      <path d="M98 120h20l8 12h-28z" fill="#b9955c"/>
+      <text x="80" y="180" text-anchor="middle" font-size="12" fill="#6c7b90">软体很快腐烂</text>
+      <text x="80" y="202" text-anchor="middle" font-size="12" fill="#6c7b90">硬壳与骨骼更有机会</text>
+    </g>
+    <g transform="translate(220 76)">
+      <rect width="160" height="230" rx="14" fill="#f7f2e7" stroke="#e2dccd"/>
+      <text x="80" y="28" text-anchor="middle" font-size="14" fill="#0f8b8d">2. 掩埋</text>
+      <path d="M24 120h112v22H24z" fill="#d8bd8d"/>
+      <path d="M24 142h112v20H24z" fill="#c8a86f"/>
+      <path d="M24 162h112v20H24z" fill="#b9955c"/>
+      <path d="M64 112c10-8 26-8 36 0" fill="none" stroke="#7a6238" stroke-width="4" stroke-linecap="round"/>
+      <text x="80" y="212" text-anchor="middle" font-size="12" fill="#6c7b90">泥沙隔绝氧气</text>
+      <text x="80" y="234" text-anchor="middle" font-size="12" fill="#6c7b90">食腐动物进不来</text>
+    </g>
+    <g transform="translate(400 76)">
+      <rect width="160" height="230" rx="14" fill="#f7f2e7" stroke="#e2dccd"/>
+      <text x="80" y="28" text-anchor="middle" font-size="14" fill="#0f8b8d">3. 矿化</text>
+      <path d="M24 120h112v46H24z" fill="#c8a86f"/>
+      <path d="M58 132c10-10 26-10 36 0 8 8 6 20-4 22-12 3-24-4-24-12" fill="none" stroke="#fdfaf3" stroke-width="5" stroke-linecap="round"/>
+      <g fill="#8b98a8"><circle cx="44" cy="150" r="2"/><circle cx="92" cy="144" r="2.4"/><circle cx="106" cy="158" r="2"/></g>
+      <text x="80" y="196" text-anchor="middle" font-size="12" fill="#6c7b90">矿物质替换有机质</text>
+      <text x="80" y="218" text-anchor="middle" font-size="12" fill="#6c7b90">骨头慢慢变成石头</text>
+    </g>
+    <g transform="translate(580 76)">
+      <rect width="160" height="230" rx="14" fill="#f7f2e7" stroke="#e2dccd"/>
+      <text x="80" y="28" text-anchor="middle" font-size="14" fill="#0f8b8d">4. 抬升暴露</text>
+      <path d="M24 160l36-44 30 34 22-24 28 34v14H24z" fill="#a9834f"/>
+      <path d="M58 116l12-14 10 12" fill="none" stroke="#7a6238" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="98" cy="138" r="5" fill="#fdfaf3"/>
+      <text x="80" y="212" text-anchor="middle" font-size="12" fill="#6c7b90">地壳抬升、风化</text>
+      <text x="80" y="234" text-anchor="middle" font-size="12" fill="#6c7b90">化石才有机会被发现</text>
+    </g>
+    <g stroke="#8b98a8" stroke-width="3" fill="none" stroke-linecap="round">
+      <path d="M202 190h14m-6-6 6 6-6 6M382 190h14m-6-6 6 6-6 6M562 190h14m-6-6 6 6-6 6"/>
+    </g>
+    <text x="400" y="352" text-anchor="middle" font-size="13" fill="#8b98a8">大多数生物倒在第一步，所以化石记录才如此珍贵而残缺。</text>
+  </g>
+</svg>

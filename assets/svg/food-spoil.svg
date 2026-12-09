@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="食物变质插画：长霉的面包、发软的橘子、变酸的牛奶与放大镜下的微生物">
+  <rect width="800" height="600" fill="#f8ecdd"/>
+  <circle cx="680" cy="110" r="110" fill="#fdf5e8" opacity=".9"/>
+  <path d="M0 400h800v200H0z" fill="#e8c9a2"/>
+  <path d="M0 400h800v14H0z" fill="#d3ab7c"/>
+  <g stroke="#d3ab7c" stroke-width="1.6" opacity=".55"><path d="M60 470h200M320 524h180M622 480h150M100 552h160M480 562h140"/></g>
+
+  <g transform="translate(90 336)">
+    <path d="M0 60c0-34 22-58 56-58s56 24 56 58v54H0z" fill="#ecc07c" stroke="#c98a4a" stroke-width="3"/>
+    <path d="M0 60h112" stroke="#c98a4a" stroke-width="3"/>
+    <g fill="#6f9b72"><circle cx="30" cy="34" r="9"/><circle cx="52" cy="18" r="6"/><circle cx="74" cy="40" r="11"/><circle cx="92" cy="20" r="5"/><circle cx="96" cy="58" r="7"/></g>
+    <g fill="#8fb791" opacity=".95"><circle cx="38" cy="52" r="4"/><circle cx="62" cy="62" r="5"/><circle cx="84" cy="70" r="4"/><circle cx="22" cy="18" r="4"/></g>
+    <g stroke="#7aa87d" stroke-width="1.5" opacity=".8"><path d="M30 25v-6M74 30v-7M52 12v-5M92 15v-5"/></g>
+  </g>
+
+  <g>
+    <circle cx="420" cy="418" r="54" fill="#e8862f" stroke="#c96a1f" stroke-width="3"/>
+    <g fill="#c96a1f" opacity=".5"><circle cx="400" cy="400" r="2"/><circle cx="430" cy="392" r="2"/><circle cx="444" cy="414" r="2"/><circle cx="392" cy="430" r="2"/><circle cx="418" cy="446" r="2"/></g>
+    <path d="M404 366c2-14 10-22 22-24-2 12-10 20-22 24z" fill="#5f9b5f"/>
+    <path d="M404 366c-6-12-4-24 4-32 4 10 2 22-4 32z" fill="#4f8a4f"/>
+    <ellipse cx="446" cy="438" rx="14" ry="11" fill="#b96a26" opacity=".85"/>
+  </g>
+
+  <g transform="translate(600 300)">
+    <path d="M0 28L20 0h70l20 28z" fill="#fdfaf3" stroke="#cbb79a" stroke-width="2"/>
+    <rect x="0" y="28" width="110" height="142" fill="#fdfaf3" stroke="#cbb79a" stroke-width="2"/>
+    <rect x="0" y="70" width="110" height="46" fill="#6b8fbf"/>
+    <text x="55" y="100" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" fill="#fdfaf3">牛奶</text>
+    <text x="55" y="150" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9" fill="#8b98a8">保质期 7 天</text>
+  </g>
+
+  <g transform="translate(630 164)">
+    <path d="M-48 52l-44 46" stroke="#8a6a3c" stroke-width="15" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="74" fill="#eef6f2" opacity=".95" stroke="#8a6a3c" stroke-width="7"/>
+    <g>
+      <rect x="-46" y="-24" width="44" height="17" rx="8.5" fill="#7aa87d" transform="rotate(-18)"/>
+      <circle cx="-6" cy="-10" r="2" fill="#eaf4e8"/><circle cx="-20" cy="-8" r="2" fill="#eaf4e8"/>
+      <path d="M-50-14c-10 2-16 8-18 16" stroke="#7aa87d" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <circle cx="26" cy="18" r="13" fill="#8fb8de"/>
+      <circle cx="26" cy="18" r="4" fill="#eaf2fa"/>
+      <circle cx="-18" cy="42" r="9" fill="#d98a5f"/>
+      <circle cx="-18" cy="42" r="3" fill="#fbeee6"/>
+      <path d="M36-28c6-4 12-4 18 0M42-38c4-3 8-3 12 0" stroke="#b9c9bf" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+  <text x="694" y="262" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#8b98a8">放大 1000 倍</text>
+
+  <g fill="#c98a4a" opacity=".45">
+    <circle cx="330" cy="120" r="5"/><circle cx="366" cy="96" r="3.5"/><circle cx="512" cy="540" r="4.5"/>
+  </g>
+
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="56" y="86" font-size="24" fill="#7a4a22">食物为什么会“坏”？</text>
+    <text x="56" y="118" font-size="13" fill="#9a6c3f">看不见的微生物，正在开一场盛宴。</text>
+    <rect x="56" y="134" width="64" height="3" rx="1.5" fill="#d9691f"/>
+    <text x="56" y="552" font-size="14" fill="#7a4a22">绿点、软斑、酸味——都是微生物“吃饭”的痕迹。</text>
+  </g>
+</svg>

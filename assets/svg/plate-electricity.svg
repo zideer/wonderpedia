@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="电力系统流程示意图：发电、升压、输电、降压、家庭用电">
+  <rect width="800" height="400" fill="#fdfaf3"/>
+  <g stroke="#e2dccd" stroke-width="1"><path d="M0 100h800M0 200h800M0 300h800M200 0v400M400 0v400M600 0v400"/></g>
+  <text x="400" y="40" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" fill="#33455f">电从电厂到你家：一场升压与降压的接力</text>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#33455f">
+    <g transform="translate(36 92)">
+      <rect width="128" height="200" rx="12" fill="#f7f2e7" stroke="#e2dccd"/>
+      <text x="64" y="26" text-anchor="middle" fill="#5a5bd6">1. 发电厂</text>
+      <rect x="28" y="66" width="72" height="46" fill="#8b98a8"/>
+      <path d="M40 66V48h16v18M68 66V40h16v26" fill="#6c7b90"/>
+      <path d="M36 48c-8-8-4-16 4-18M60 40c-8-8-4-16 4-18" stroke="#8b98a8" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7"/>
+      <rect x="36" y="120" width="56" height="30" fill="#d8d0bd"/>
+      <text x="64" y="186" text-anchor="middle" font-size="11" fill="#8b98a8">烧水或水流推动</text>
+      <text x="64" y="204" text-anchor="middle" font-size="11" fill="#8b98a8">汽轮机旋转</text>
+    </g>
+    <g transform="translate(184 92)">
+      <rect width="128" height="200" rx="12" fill="#f7f2e7" stroke="#e2dccd"/>
+      <text x="64" y="26" text-anchor="middle" fill="#5a5bd6">2. 升压</text>
+      <g stroke="#5a5bd6" stroke-width="4" fill="none">
+        <path d="M64 70v66M44 80h40M44 100h40M44 120h40"/>
+        <circle cx="64" cy="70" r="10"/><circle cx="64" cy="136" r="10"/>
+      </g>
+      <text x="64" y="180" text-anchor="middle" font-size="11" fill="#8b98a8">变压器升高电压</text>
+      <text x="64" y="198" text-anchor="middle" font-size="11" fill="#8b98a8">电流随之变小</text>
+    </g>
+    <g transform="translate(332 92)">
+      <rect width="136" height="200" rx="12" fill="#f7f2e7" stroke="#e2dccd"/>
+      <text x="68" y="26" text-anchor="middle" fill="#5a5bd6">3. 高压输电</text>
+      <g stroke="#5a5bd6" stroke-width="4" fill="none">
+        <path d="M48 160l14-86h12l14 86M60 116h20M56 138h28"/>
+        <path d="M96 160l14-86h12l14 86M108 116h20M104 138h28"/>
+        <path d="M68 96c14-16 38-16 52 0M116 96c14-16 34-14 48 0" opacity=".6"/>
+      </g>
+      <text x="68" y="184" text-anchor="middle" font-size="11" fill="#8b98a8">几十万伏</text>
+      <text x="68" y="202" text-anchor="middle" font-size="11" fill="#8b98a8">跨省输送</text>
+    </g>
+    <g transform="translate(488 92)">
+      <rect width="128" height="200" rx="12" fill="#f7f2e7" stroke="#e2dccd"/>
+      <text x="64" y="26" text-anchor="middle" fill="#5a5bd6">4. 降压</text>
+      <g stroke="#5a5bd6" stroke-width="4" fill="none">
+        <path d="M64 70v66M44 80h40M44 100h40M44 120h40"/>
+        <circle cx="64" cy="70" r="10"/><circle cx="64" cy="136" r="10"/>
+      </g>
+      <text x="64" y="180" text-anchor="middle" font-size="11" fill="#8b98a8">变电站逐级降压</text>
+      <text x="64" y="198" text-anchor="middle" font-size="11" fill="#8b98a8">变成 220 伏</text>
+    </g>
+    <g transform="translate(636 92)">
+      <rect width="128" height="200" rx="12" fill="#f7f2e7" stroke="#e2dccd"/>
+      <text x="64" y="26" text-anchor="middle" fill="#5a5bd6">5. 家庭用电</text>
+      <path d="M30 140V96l34-26 34 26v44z" fill="#d8d0bd" stroke="#8b98a8" stroke-width="2"/>
+      <rect x="52" y="112" width="16" height="16" fill="#f5b429"/>
+      <path d="M90 118h14v10h-6v16h-6v-16h-2z" fill="#123a63"/>
+      <path d="M92 118v-14M102 118v-14" stroke="#123a63" stroke-width="3"/>
+      <text x="64" y="180" text-anchor="middle" font-size="11" fill="#8b98a8">插座里的电</text>
+      <text x="64" y="198" text-anchor="middle" font-size="11" fill="#8b98a8">点亮灯与屏幕</text>
+    </g>
+    <g stroke="#8b98a8" stroke-width="3" fill="none" stroke-linecap="round">
+      <path d="M166 190h12m-6-6 6 6-6 6M314 190h12m-6-6 6 6-6 6M470 190h12m-6-6 6 6-6 6M618 190h12m-6-6 6 6-6 6"/>
+    </g>
+    <text x="400" y="352" text-anchor="middle" font-size="13" fill="#8b98a8">发电和用电必须实时平衡，电网的频率要稳定在 50 赫兹。</text>
+  </g>
+</svg>

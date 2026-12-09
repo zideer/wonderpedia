@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Wonderpedia 标志">
-  <rect width="64" height="64" rx="16" fill="#123a63"/>
-  <circle cx="32" cy="33" r="13" fill="#f5b429"/>
-  <path d="M32 20c7 0 13 6 13 13s-6 13-13 13c4-3 6-8 6-13s-2-10-6-13z" fill="#ea6a4b" opacity=".85"/>
-  <ellipse cx="32" cy="33" rx="26" ry="9" fill="none" stroke="#8fd0f5" stroke-width="3" transform="rotate(-22 32 33)"/>
-  <circle cx="52" cy="20" r="2.6" fill="#fdfaf3"/>
-  <path d="M50 44l1.4 3.1 3.4.4-2.5 2.3.7 3.3-3-1.7-3 1.7.7-3.3-2.5-2.3 3.4-.4z" fill="#fdfaf3" opacity=".9"/>
-</svg>

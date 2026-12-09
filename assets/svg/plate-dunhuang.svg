@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="壁画制作分层示意图：岩壁、粗泥层、细泥层、白粉层与彩绘">
+  <rect width="800" height="400" fill="#fdfaf3"/>
+  <g stroke="#e2dccd" stroke-width="1" opacity=".8"><path d="M0 100h800M0 200h800M0 300h800"/></g>
+  <text x="40" y="40" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" fill="#33455f">一面壁画墙的“五层结构”：从岩壁到彩绘</text>
+
+  <g>
+    <rect x="64" y="272" width="400" height="72" fill="#b3ab9c"/>
+    <g stroke="#8f8778" stroke-width="1.4" fill="none" opacity=".7">
+      <path d="M96 300c14-8 28-8 42 0M180 322c12-6 24-6 36 0M250 292l14-8 14 8M320 330c10-6 22-6 32 0M380 300c12-8 26-8 38 0M424 330l12-6 12 6"/>
+      <ellipse cx="140" cy="332" rx="10" ry="5"/><ellipse cx="300" cy="306" rx="8" ry="4"/><ellipse cx="430" cy="318" rx="9" ry="4"/>
+    </g>
+
+    <rect x="64" y="196" width="400" height="76" fill="#cfa76c"/>
+    <g stroke="#a8803f" stroke-width="2" stroke-linecap="round" opacity=".85">
+      <path d="M84 216l26-8M120 236l30-6M170 210l24 6M210 244l28-8M256 218l26-6M300 240l30-8M350 214l24 6M390 242l28-8M430 220l26-6M104 256l28-6M196 262l26-6M286 262l28-6M384 262l26-6"/>
+    </g>
+
+    <rect x="64" y="134" width="400" height="62" fill="#e4cba6"/>
+    <g stroke="#cdae83" stroke-width="1.6" fill="none" opacity=".8">
+      <path d="M70 158c40-8 80 8 120 0s80-10 120 0 80 8 120 0"/>
+      <path d="M70 182c40-8 80 8 120 0s80-10 120 0 80 8 120 0"/>
+    </g>
+
+    <rect x="64" y="106" width="400" height="28" fill="#f7f2e7"/>
+    <g fill="#ded5c2" opacity=".9"><circle cx="120" cy="120" r="1.6"/><circle cx="200" cy="116" r="1.4"/><circle cx="300" cy="122" r="1.8"/><circle cx="380" cy="118" r="1.4"/><circle cx="430" cy="124" r="1.5"/></g>
+
+    <rect x="64" y="76" width="400" height="30" fill="#c98a5a"/>
+    <g opacity=".9">
+      <circle cx="140" cy="91" r="7" fill="#c94b32"/><circle cx="162" cy="91" r="5" fill="#2f6f6a"/><circle cx="182" cy="91" r="6" fill="#e8b64c"/>
+      <path d="M250 99c-8-8-8-16 0-20 8 4 8 12 0 20zM262 79c8-4 14 2 14 8-6 4-14 0-14-8z" fill="#7a3f2a"/>
+      <path d="M330 82h40M334 92h44" stroke="#7a3f2a" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="410" cy="90" r="6" fill="#e8b64c"/><circle cx="430" cy="88" r="4" fill="#2f6f6a"/>
+    </g>
+  </g>
+
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <g stroke="#b9ae95" stroke-width="1.4" stroke-dasharray="3 4">
+      <path d="M466 92h20M466 120h20M466 166h20M466 234h20M466 308h20"/>
+    </g>
+    <g font-size="13" fill="#33455f">
+      <text x="494" y="88">彩绘层</text><text x="494" y="124">白粉层</text><text x="494" y="170">细泥层</text><text x="494" y="238">粗泥层</text><text x="494" y="312">岩壁</text>
+    </g>
+    <g font-size="11" fill="#8b98a8">
+      <text x="494" y="106">矿物颜料画的佛像与故事</text>
+      <text x="494" y="142">刷白打底，让颜色更透亮</text>
+      <text x="494" y="188">细腻泥浆，抹平裂缝</text>
+      <text x="494" y="256">掺进麦草，像钢筋拉住墙面</text>
+      <text x="494" y="330">洞窟原本的砂砾岩</text>
+    </g>
+  </g>
+
+  <text x="64" y="380" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#8b98a8">颜料来自矿物：石青、石绿、朱砂——磨成粉、调上胶，就能鲜艳上千年。</text>
+</svg>

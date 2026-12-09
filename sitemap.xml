@@ -1,83 +1,91 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://yuxinrun.github.io/wonderpedia/</loc>
+    <loc>https://zideer.github.io/wonderpedia/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://yuxinrun.github.io/wonderpedia/encyclopedia.html</loc>
+    <loc>https://zideer.github.io/wonderpedia/encyclopedia.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://yuxinrun.github.io/wonderpedia/category.html</loc>
+    <loc>https://zideer.github.io/wonderpedia/category.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://yuxinrun.github.io/wonderpedia/daily.html</loc>
+    <loc>https://zideer.github.io/wonderpedia/daily.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://yuxinrun.github.io/wonderpedia/quiz.html</loc>
+    <loc>https://zideer.github.io/wonderpedia/quiz.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://yuxinrun.github.io/wonderpedia/about.html</loc>
+    <loc>https://zideer.github.io/wonderpedia/about.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
 
   <!-- 宇宙与科学 -->
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=solar-system</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=moon-phases</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=rainbow-prism</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=ai-thinking</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=solar-system</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=moon-phases</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=rainbow-prism</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=ai-thinking</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=black-hole</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
 
   <!-- 自然与生命 -->
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=butterfly-life-cycle</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=human-heart</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=food-chain</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=deep-sea-glow</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=dinosaur</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=butterfly-life-cycle</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=human-heart</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=food-chain</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=deep-sea-glow</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=dinosaur</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=ants</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
 
   <!-- 地球与地理 -->
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=earth-layers</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=volcano</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=water-cycle</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=typhoon</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=earth-layers</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=volcano</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=water-cycle</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=typhoon</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=fossil</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
 
   <!-- 历史与文明 -->
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=great-wall</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=silk-road</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=pyramids</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=great-wall</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=silk-road</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=pyramids</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=oracle-bone</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
 
   <!-- 科技与发明 -->
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=compass</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=rocket</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=robot-vision</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=compass</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=rocket</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=robot-vision</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=electricity</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
 
   <!-- 人文与艺术 -->
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=sound-music</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=color-light</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=mortise-tenon</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=sound-music</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=color-light</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=mortise-tenon</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=dunhuang</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
 
   <!-- 生活与社会 -->
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=breakfast-fuel</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=sleep-brain</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=hand-microbes</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=breakfast-fuel</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=sleep-brain</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=hand-microbes</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=food-spoil</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
 
   <!-- 趣味知识 -->
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=illusions</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=honey</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://yuxinrun.github.io/wonderpedia/article.html?id=world-records</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=illusions</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=honey</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=world-records</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zideer.github.io/wonderpedia/article.html?id=snowflake</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
 </urlset>

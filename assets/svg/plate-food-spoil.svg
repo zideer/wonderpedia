@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="食物变质示意图：温度、水分、氧气三个条件与微生物繁殖">
+  <rect width="800" height="400" fill="#fdfaf3"/>
+  <text x="40" y="40" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" fill="#33455f">微生物繁殖的三个“开关”：温度、水分、氧气</text>
+
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <g transform="translate(32 64)">
+      <rect width="232" height="252" rx="14" fill="#f7f2e7" stroke="#e2dccd"/>
+      <text x="116" y="32" text-anchor="middle" font-size="15" fill="#d9691f">1. 温度</text>
+      <g>
+        <rect x="104" y="58" width="24" height="96" rx="12" fill="#fdfaf3" stroke="#d9691f" stroke-width="2.5"/>
+        <rect x="110" y="86" width="12" height="72" rx="6" fill="#e8862f"/>
+        <circle cx="116" cy="168" r="20" fill="#e8862f"/>
+        <g stroke="#c98a4a" stroke-width="2" stroke-linecap="round" opacity=".8"><path d="M146 70h18M146 92h18M146 114h18"/></g>
+        <g font-size="11" fill="#8b98a8"><text x="170" y="74">热</text><text x="170" y="96">温</text><text x="170" y="118">冷</text></g>
+      </g>
+      <g font-size="11.5" fill="#5a6c84">
+        <text x="28" y="214">4°C 冰箱：慢</text>
+        <text x="28" y="232">20–40°C：最快</text>
+        <text x="28" y="250">60°C 以上：大多被杀死</text>
+      </g>
+    </g>
+
+    <g transform="translate(284 64)">
+      <rect width="232" height="252" rx="14" fill="#f7f2e7" stroke="#e2dccd"/>
+      <text x="116" y="32" text-anchor="middle" font-size="15" fill="#d9691f">2. 水分</text>
+      <path d="M116 52c24 32 40 52 40 72a40 40 0 0 1-80 0c0-20 16-40 40-72z" fill="#8fb8de"/>
+      <path d="M100 108c-6 8-8 16-6 24" stroke="#d6e8f7" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <text x="116" y="136" text-anchor="middle" font-size="12" fill="#fdfaf3">H₂O</text>
+      <g font-size="11.5" fill="#5a6c84">
+        <text x="28" y="214">细菌也要“喝水”</text>
+        <text x="28" y="232">晒干、腌渍、加糖</text>
+        <text x="28" y="250">都是在抢走水分</text>
+      </g>
+    </g>
+
+    <g transform="translate(536 64)">
+      <rect width="232" height="252" rx="14" fill="#f7f2e7" stroke="#e2dccd"/>
+      <text x="116" y="32" text-anchor="middle" font-size="15" fill="#d9691f">3. 氧气</text>
+      <g>
+        <circle cx="92" cy="84" r="26" fill="#fdfaf3" stroke="#8b98a8" stroke-width="2"/>
+        <text x="92" y="89" text-anchor="middle" font-size="12" fill="#5a6c84">O₂</text>
+        <circle cx="148" cy="112" r="21" fill="#fdfaf3" stroke="#8b98a8" stroke-width="2"/>
+        <text x="148" y="117" text-anchor="middle" font-size="11" fill="#5a6c84">O₂</text>
+        <circle cx="102" cy="142" r="17" fill="#fdfaf3" stroke="#8b98a8" stroke-width="2"/>
+        <circle cx="150" cy="158" r="9" fill="#fdfaf3" stroke="#8b98a8" stroke-width="2"/>
+      </g>
+      <g font-size="11.5" fill="#5a6c84">
+        <text x="28" y="214">霉菌和多数细菌爱氧气</text>
+        <text x="28" y="232">抽真空、充氮气</text>
+        <text x="28" y="250">让它们“憋住”</text>
+      </g>
+    </g>
+  </g>
+
+  <text x="40" y="356" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#8b98a8">细菌大约每 20 分钟分裂一次：6 小时后，1 个可能变成约 26 万个。</text>
+</svg>

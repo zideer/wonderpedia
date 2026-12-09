@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="电力输送插画：高压电塔、闪电与城市灯火">
+  <rect width="800" height="600" fill="#eef1fb"/>
+  <g fill="#ffffff" opacity=".7">
+    <ellipse cx="180" cy="120" rx="80" ry="26"/><ellipse cx="620" cy="90" rx="96" ry="30"/>
+    <ellipse cx="700" cy="160" rx="60" ry="20"/>
+  </g>
+  <g stroke="#5a5bd6" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M250 470L330 150h80L490 470"/>
+    <path d="M290 340h180M272 410h216M310 250h140"/>
+    <path d="M330 150l-46 60h172l-46-60"/>
+  </g>
+  <g stroke="#5a5bd6" stroke-width="3.4" fill="none" opacity=".65">
+    <path d="M310 250c-60 16-120 20-190 12"/>
+    <path d="M450 250c60 16 120 20 190 12"/>
+    <path d="M284 330c-70 20-140 26-220 18"/>
+    <path d="M476 330c70 20 140 26 220 18"/>
+  </g>
+  <g transform="translate(400 300)">
+    <path d="M18-96L-44 6h46l-22 92 74-116H8l30-78z" fill="#f5b429" stroke="#c98f13" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="0" cy="0" r="118" fill="#f5b429" opacity=".12"/>
+  </g>
+  <g fill="#123a63">
+    <path d="M80 470h640v14H80z"/>
+    <path d="M120 420h56v50h-56zM210 400h70v70h-70zM310 430h50v40h-50zM400 390h78v80h-78zM520 420h56v50h-56zM612 405h64v65h-64z"/>
+  </g>
+  <g fill="#f5b429">
+    <rect x="132" y="432" width="12" height="12"/><rect x="152" y="432" width="12" height="12"/>
+    <rect x="224" y="414" width="14" height="14"/><rect x="250" y="414" width="14" height="14"/>
+    <rect x="416" y="404" width="16" height="16"/><rect x="444" y="404" width="16" height="16"/>
+    <rect x="532" y="432" width="12" height="12"/><rect x="552" y="432" width="12" height="12"/>
+    <rect x="626" y="418" width="14" height="14"/><rect x="652" y="418" width="14" height="14"/>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#33455f">
+    <text x="80" y="120" font-size="20" fill="#5a5bd6">电，走了一条很远的路</text>
+    <text x="80" y="148" font-size="13" fill="#6c7b90">从旋转的磁铁，到你家墙上的插座。</text>
+    <text x="80" y="540" font-size="12" fill="#8b98a8">高压输电可以减少线路发热损耗，变电站再把它降到 220 伏。</text>
+  </g>
+</svg>

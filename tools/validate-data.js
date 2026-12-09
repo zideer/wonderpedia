@@ -116,7 +116,9 @@ for (const f of whyFacts) {
 
 const hero = path.join(root, 'assets', 'svg', 'hero-wonderpedia.svg');
 if (!fs.existsSync(hero)) warn('Hero 插画缺失');
-if (!fs.existsSync(path.join(root, 'assets', 'svg', 'logo-mark.svg'))) warn('Logo 缺失');
+for (const file of ['zideer-icon.png', 'favicon.png', 'apple-touch-icon.png', 'zideer-lockup.png', 'zideer-mark-light.png']) {
+  if (!fs.existsSync(path.join(root, 'assets', 'images', 'brand', file))) warn(`品牌资源缺失：${file}`);
+}
 
 if (problems.length) {
   console.log(`\n发现 ${problems.length} 个问题：`);

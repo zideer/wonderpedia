@@ -3,10 +3,10 @@
 > 世界这么大，一起探索吧！
 
 Wonderpedia 是一个为 **中国小学 1–6 年级学生（6–12 岁）** 打造的中文儿童百科全书网站，同时兼顾家长与教师的使用场景。
-它不是模板站：**28 篇真正有正文深度的中文百科、8 大知识分类、66 幅原创 SVG 插画与科学图解、可交互的每日知识与趣味问答**，全部内容与页面都随项目一起交付。
+它不是模板站：**36 篇真正有正文深度的中文百科、8 大知识分类、81 幅原创 SVG 插画与科学图解、可交互的每日知识与趣味问答**，全部内容与页面都随项目一起交付。
 
-- **在线演示**：<https://yuxinrun.github.io/wonderpedia/>
-- **仓库地址**：<https://github.com/yuxinrun/wonderpedia>
+- **在线演示**：<https://zideer.github.io/wonderpedia/>
+- **仓库地址**：<https://github.com/zideer/wonderpedia>
 
 ---
 
@@ -55,6 +55,12 @@ Wonderpedia 是一个为 **中国小学 1–6 年级学生（6–12 岁）** 打
 - **语气**：有趣但不低幼，像一本认真做的儿童科学杂志，而不是卡通游戏。
 - **原则**：准确优先于有趣；解释“为什么”而不只给结论；遇到尚无定论的问题，明确告诉孩子“科学家还在研究”。
 
+## 品牌与出品
+
+![Zideer 知鹿品牌标识](assets/images/brand/zideer-lockup.png)
+
+Wonderpedia 由 **Zideer 知鹿** 出品。“知鹿”取“知道”的谐音：一只戴着学士帽、坐在月亮上读书的小鹿。品牌图标同时用作站点头部标识、页脚标识与 favicon；关于页设有独立的品牌介绍。
+
 ## 主要功能
 
 | 功能 | 说明 |
@@ -71,12 +77,12 @@ Wonderpedia 是一个为 **中国小学 1–6 年级学生（6–12 岁）** 打
 
 ## 内容规模
 
-- **28 篇百科文章**，每类 3–5 篇，正文合计约 **2.9 万字**。
+- **36 篇百科文章**，每类 4–6 篇，正文合计约 **3.8 万字**。
   每篇包含：开篇问题、基础知识、深度解释、科学机制、知识图解、生活联系、冷知识、总结、3–5 道互动选择题、相关推荐、带安全提示的小实验。
 - **8 大分类**：宇宙与科学、自然与生命、地球与地理、历史与文明、科技与发明、人文与艺术、生活与社会、趣味知识。
-- **32 道问答题库**、**18 条每日问题**、**20 条冷知识**，均与文章内容互相引用。
-- **66 个原创 SVG**：Logo、Hero 主视觉、8 个分类图标、28 张文章封面、28 张知识图解。
-- **29 张 OG 分享图**（PNG），由原创 SVG 封面本地栅格化生成。
+- **40 道问答题库**、**20 条每日问题**、**24 条冷知识**，均与文章内容互相引用。
+- **81 个原创 SVG**：Hero 主视觉、8 个分类图标、36 张文章封面、36 张知识图解。
+- **37 张 OG 分享图**（PNG），由原创 SVG 封面本地栅格化生成。
 
 ## 技术栈
 
@@ -116,30 +122,32 @@ wonderpedia/
 │   │   ├── daily.js            # 每日知识
 │   │   └── quiz.js             # 趣味问答
 │   ├── images/
-│   │   └── og/                 # 29 张 OG 分享图（PNG）
-│   └── svg/                    # 66 个原创 SVG（Logo/Hero/图标/封面/图解）
+│   │   ├── brand/              # Zideer 知鹿品牌图标与横幅（PNG）
+│   │   └── og/                 # 37 张 OG 分享图（PNG）
+│   └── svg/                    # 81 个原创 SVG（Hero/图标/封面/图解）
 ├── data/
 │   ├── categories.js           # 8 大分类
-│   ├── articles-space.js       # 宇宙与科学（4 篇）
-│   ├── articles-nature.js      # 自然与生命（5 篇）
-│   ├── articles-earth.js       # 地球与地理（4 篇）
-│   ├── articles-history.js     # 历史与文明（3 篇）
-│   ├── articles-tech.js        # 科技与发明（3 篇）
-│   ├── articles-art.js         # 人文与艺术（3 篇）
-│   ├── articles-life.js        # 生活与社会（3 篇）
-│   ├── articles-fun.js         # 趣味知识（3 篇）
+│   ├── articles-space.js       # 宇宙与科学（5 篇）
+│   ├── articles-nature.js      # 自然与生命（6 篇）
+│   ├── articles-earth.js       # 地球与地理（5 篇）
+│   ├── articles-history.js     # 历史与文明（4 篇）
+│   ├── articles-tech.js        # 科技与发明（4 篇）
+│   ├── articles-art.js         # 人文与艺术（4 篇）
+│   ├── articles-life.js        # 生活与社会（4 篇）
+│   ├── articles-fun.js         # 趣味知识（4 篇）
 │   ├── facts.js                # 每日问题与冷知识
 │   └── quizzes.js              # 问答题库
 ├── docs/
 │   └── screenshots/            # README 真实截图
 ├── tools/
 │   ├── validate-data.js        # 数据完整性校验（Node）
-│   └── check-pages.js          # 页面静态检查（Node）
+│   ├── check-pages.js          # 页面静态检查（Node）
+│   └── build-og.js             # 由 SVG 封面生成 OG 分享图（Node + Chrome）
 ├── .github/
 │   └── workflows/
 │       └── deploy.yml          # GitHub Pages 自动部署
 ├── .nojekyll                   # 跳过 Jekyll 处理
-├── sitemap.xml                 # 8 个页面 + 28 篇文章
+├── sitemap.xml                 # 8 个页面 + 36 篇文章
 ├── robots.txt
 ├── README.md
 └── ASSET_SOURCES.md            # 资源来源与授权说明
@@ -168,8 +176,15 @@ npx serve -l 5173 .
 修改内容后建议跑一遍校验（仅开发时需要 Node 18+，不是网站运行依赖）：
 
 ```bash
-node tools/validate-data.js   # 检查 28 篇文章结构、字数、题库引用、SVG 是否存在
+node tools/validate-data.js   # 检查 36 篇文章结构、字数、题库引用、SVG 是否存在
 node tools/check-pages.js     # 检查 8 个页面的 id、本地资源、SEO 标签与必备文件
+```
+
+新增或替换文章封面后，可以重新生成对应的社交分享图（需要本机安装 Chrome）：
+
+```bash
+node tools/build-og.js        # 只补缺失的 PNG
+node tools/build-og.js --force  # 全部重新生成
 ```
 
 ## 本地构建
@@ -185,7 +200,7 @@ node tools/check-pages.js     # 检查 8 个页面的 id、本地资源、SEO �
 1. 打开仓库 **Settings → Pages**；
 2. 在 **Build and deployment → Source** 选择 **GitHub Actions**；
 3. 把代码推送到 `main` 分支，等待 **Actions** 页签中的 `Deploy Wonderpedia to GitHub Pages` 工作流变绿；
-4. 访问 <https://yuxinrun.github.io/wonderpedia/>。
+4. 访问 <https://zideer.github.io/wonderpedia/>。
 
 工作流使用官方推荐动作：`actions/checkout@v4` → `actions/configure-pages@v5` → `actions/upload-pages-artifact@v3` → `actions/deploy-pages@v4`，并声明了 `pages: write`、`id-token: write` 权限与 `pages` 并发组。
 
@@ -196,7 +211,7 @@ node tools/check-pages.js     # 检查 8 个页面的 id、本地资源、SEO �
 
 ### 子路径处理说明
 
-站点部署在 `https://yuxinrun.github.io/wonderpedia/` 子路径下，为此做了以下处理：
+站点部署在 `https://zideer.github.io/wonderpedia/` 子路径下，为此做了以下处理：
 
 - 页面之间的跳转、CSS/JS/SVG 引用**全部使用相对路径**，不含任何根路径 `/` 绝对引用；
 - 文章与分类通过查询参数传递，**不存在需要服务端回退的 SPA 路由**，刷新任一文章页都不会 404；
@@ -212,7 +227,7 @@ cd wonderpedia
 # 2. 初始化仓库（本仓库已完成，仅第一次需要）
 git init
 git branch -M main
-git remote add origin https://github.com/yuxinrun/wonderpedia.git
+git remote add origin https://github.com/zideer/wonderpedia.git
 
 # 3. 提交
 git add .
@@ -222,11 +237,11 @@ git commit -m "feat: Wonderpedia 奇妙知识百科 v1.0"
 git push -u origin main
 ```
 
-推送后按上文「自动部署」开启 Pages，几分钟后即可访问 <https://yuxinrun.github.io/wonderpedia/>。
+推送后按上文「自动部署」开启 Pages，几分钟后即可访问 <https://zideer.github.io/wonderpedia/>。
 
 ## 内容与图片说明
 
-- **全部视觉资源为原创**：66 个 SVG（含 Hero、分类图标、28 张封面、28 张知识图解）均为手写绘制；29 张 OG PNG 由封面 SVG 本地栅格化生成。
+- **全部视觉资源为原创**：81 个 SVG（含 Hero、分类图标、36 张封面、36 张知识图解）均为手写绘制；37 张 OG PNG 由封面 SVG 本地栅格化生成；品牌图标与横幅由项目方提供并在本地适配。
 - **没有远程图片**：站内所有图片都在 `assets/` 内，断网也能完整浏览。
 - **授权**：代码与插画随项目开源；文字内容原创撰写，事实参考公开科学共识，对仍有争议的问题在正文中明确标注。详见 [ASSET_SOURCES.md](ASSET_SOURCES.md)。
 - **新增文章**：在 `data/articles-<分类>.js` 中追加对象（结构照抄现有文章），在 `assets/svg/` 添加同名封面与 `plate-` 图解，然后运行 `node tools/validate-data.js` 校验即可，无需改动页面代码。

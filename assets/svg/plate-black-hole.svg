@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="黑洞结构示意图：事件视界、吸积盘与喷流">
+  <rect width="800" height="400" fill="#fdfaf3"/>
+  <g stroke="#e2dccd" stroke-width="1"><path d="M0 100h800M0 200h800M0 300h800M200 0v400M400 0v400M600 0v400"/></g>
+  <text x="400" y="40" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" fill="#33455f">黑洞的“解剖图”（示意图，未按比例）</text>
+  <g transform="rotate(-14 400 210)">
+    <ellipse cx="400" cy="210" rx="210" ry="58" fill="#f5b429" opacity=".22"/>
+    <ellipse cx="400" cy="210" rx="170" ry="44" fill="#f5b429" opacity=".5"/>
+    <ellipse cx="400" cy="210" rx="140" ry="33" fill="#ffd166"/>
+    <ellipse cx="400" cy="210" rx="118" ry="26" fill="#ea6a4b" opacity=".8"/>
+    <ellipse cx="400" cy="210" rx="94" ry="19" fill="#10233d"/>
+  </g>
+  <circle cx="400" cy="210" r="80" fill="#10233d"/>
+  <circle cx="400" cy="210" r="80" fill="none" stroke="#f5b429" stroke-width="3"/>
+  <path d="M400 130V70M400 290v60" stroke="#8fd0f5" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#33455f">
+    <path d="M268 210h-58" stroke="#6a7d95" stroke-width="1.4" stroke-dasharray="4 4"/>
+    <text x="120" y="214">事件视界（光出不来）</text>
+    <path d="M540 250l70 26" stroke="#6a7d95" stroke-width="1.4" stroke-dasharray="4 4"/>
+    <text x="612" y="290">吸积盘（摩擦发光）</text>
+    <path d="M430 120l52-30" stroke="#6a7d95" stroke-width="1.4" stroke-dasharray="4 4"/>
+    <text x="488" y="82">喷流</text>
+    <text x="120" y="350" fill="#8b98a8">黑洞本身不发光，靠周围物质的运动和辐射被我们发现。</text>
+  </g>
+</svg>
